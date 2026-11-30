@@ -98,8 +98,11 @@ export async function GET(_req: NextRequest, { params }: Params) {
     headers: {
       ...NO_INDEX,
       'Content-Type': type,
-      // Signed-in visitors' browsers may cache files; shared caches may not.
-      'Cache-Control': parts.length === 0 || ext === '.json' ? 'private, no-store' : 'private, max-age=3600',
+      // Page, scripts, styles and content always load fresh so updates show straight away;
+      // images and fonts may be cached by the visitor's browser (never by shared caches).
+      'Cache-Control': ['.html', '.js', '.css', '.json'].includes(ext) || parts.length === 0
+        ? 'private, no-cache'
+        : 'private, max-age=3600',
     },
   })
 }
