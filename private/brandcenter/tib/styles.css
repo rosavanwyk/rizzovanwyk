@@ -106,8 +106,10 @@ main{min-width:0}
 .tester .sample .pg{margin-top:48px;color:var(--text-2);font-size:20px}
 
 /* Feature cards */
-.fcard .box{background:var(--panel);height:240px;display:flex;align-items:center;padding:0 24px;font-size:56px;margin-bottom:16px}
-.fcard .box .ar{font-size:56px}
+.fcard{container-type:inline-size;min-width:0}
+/* Sample scales down with the card so long samples (e.g. 1,234.50) never spill into the next card */
+.fcard .box{background:var(--panel);height:240px;display:flex;align-items:center;padding:0 24px;font-size:clamp(24px,calc((100cqi - 48px) / 4.4),56px);margin-bottom:16px;overflow:hidden;white-space:nowrap}
+.fcard .box .ar{font-size:inherit}
 
 /* Buttons */
 .btns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gutter)}
