@@ -1926,123 +1926,131 @@
         "photography/tips-and-techniques",
         "photography/cultural-references"
       ],
-      "lead": "Our photography is set in the Gulf and speaks to Muslim investors. These references keep every image true to the people we serve and respectful of their faith.",
+      "lead": "Real UAE life, caught mid-moment and cast from our personas.",
       "blocks": [
         {
           "type": "rules",
-          "id": "visual-references",
-          "heading": "Visual references",
-          "body": "Where our images come from. Use them as meaning and setting, never as decoration.",
+          "id": "real-life",
+          "heading": "Real life, mid-moment",
+          "body": "Every frame should look like it would have happened without us there. We catch people between things, never posing.",
           "items": [
             {
-              "title": "The majlis",
-              "body": "People sit together, listen and decide. We photograph at eye level, close enough to join the conversation."
+              "title": "A verb, not a pose",
+              "body": "The karak run at a roadside cafeteria, splitting the bill after padel, a glance at the app in the lift, the school-run queue."
             },
             {
-              "title": "Gulf light",
-              "body": "Late sun, long shadows and warm walls: the desert at the end of the day. Never midday glare or cold studio light."
+              "title": "Eyes off the lens",
+              "body": "On the task, the phone or each other."
             },
             {
-              "title": "Materials",
-              "body": "Wood, stone, linen, brass and paper. Coffee in a finjan or dates on a tray: objects of hospitality, used naturally."
+              "title": "One real detail per frame",
+              "body": "A half-finished karak, car keys, a shopping bag, a kid half out of frame."
             },
             {
-              "title": "Architecture",
-              "body": "Courtyards, arches and the patterned shade of a mashrabiya. Homes and offices, never places of worship."
-            },
-            {
-              "title": "The modern Gulf",
-              "body": "Offices, cafés and homes in Dubai, Abu Dhabi or Riyadh as they are today, not a desert postcard."
-            },
-            {
-              "title": "Family and community",
-              "body": "Generations together, friends and colleagues. Investing as something shared and passed on."
+              "title": "Real UAE places",
+              "body": "Cafeterias, villas, offices, the metro, the corniche, the padel court. No studios."
             }
           ]
         },
         {
           "type": "compare",
           "id": "faith",
-          "heading": "Faith, with respect",
-          "body": "Faith is why many customers choose TIB. It shows in everyday life, never as a prop.",
-          "left": "We do",
-          "right": "We don’t",
+          "heading": "Faith, felt not shown",
+          "body": "The Shariah side lives in the product and the copy. The photos just show the life of people who care about it.",
+          "left": "Yes",
+          "right": "No",
           "rows": [
             [
-              "Show faith through everyday life and modest dress",
-              "Use mosques, the Kaaba or people at prayer as a backdrop"
+              "The iftar table minutes before sunset",
+              "Prayer"
             ],
             [
-              "Let Arabic appear naturally: a book, a sign, a screen",
-              "Show Quranic verses or the name of God in any image"
+              "Friday lunch at the grandparents’",
+              "Mosques as a backdrop"
             ],
             [
-              "Photograph Ramadan as family, evening light and generosity",
-              "Use iftar or prayer to sell a product"
+              "Eid visits in new clothes",
+              "The Quran"
             ],
             [
-              "Keep pattern and ornament as part of the setting",
-              "Turn the crescent, calligraphy or arabesques into graphics"
+              "Arabic coffee (gahwa) in the majlis",
+              "Prayer mats as decoration"
             ],
             [
-              "Check every image for alcohol, gambling or pork, even in the background",
-              "Leave a wine glass, playing cards or a casino sign in frame"
+              "Modest dress",
+              "Calligraphy as decoration"
             ]
           ]
         },
         {
           "type": "rules",
-          "id": "people-and-gestures",
-          "heading": "People and gestures",
-          "body": "Our customers are diverse; every image is respectful of all of them.",
+          "id": "dress",
+          "heading": "Dress done right",
+          "body": "Dress is the fastest way to look local, and the fastest way to look fake.",
           "items": [
             {
-              "title": "Dress",
-              "body": "Modest, well cut and real. Hijab, abaya, kandura and western dress all belong, styled with the same care."
+              "title": "Emirati men",
+              "body": "White kandura, collarless with the tassel at the neck. White ghutra, with the black agal or tied up as a hamdaniya."
             },
             {
-              "title": "Hands and feet",
-              "body": "Objects are given and received with the right hand. Never show the soles of the feet towards the camera or another person."
+              "title": "One country per person",
+              "body": "Other Gulf dress differs: a Saudi thobe has a collar, and the shemagh is often red and white. Never mix pieces."
             },
             {
-              "title": "Men and women",
-              "body": "Unrelated men and women keep a natural distance in the same image and do not touch. Families are shown as families."
+              "title": "Emirati women",
+              "body": "Abaya in black or soft neutrals, with a shayla."
+            },
+            {
+              "title": "Hijab is common, not required",
+              "body": "Women with and without it, always modest. Styles differ by background, so match the wrap to the woman."
+            },
+            {
+              "title": "Everyone else",
+              "body": "Smart casual and modest, sportswear included. Shoulders covered, nothing sheer, tight or short. Shalwar kameez, kurtas or sarees fit family and festive moments."
             }
           ]
         },
         {
           "type": "table",
-          "id": "seasons-and-moments",
-          "heading": "Seasons and moments",
-          "body": "Dates follow the Hijri calendar and move every year. Shoot seasonal images ahead and check them with the Sharia team.",
+          "id": "who-we-cast",
+          "heading": "Who we cast",
+          "body": "Each frame’s lead comes from Sam’s three personas. The rest of the UAE fills the frame around them.",
           "columns": [
-            "Moment",
-            "When",
-            "What we photograph"
+            "Persona",
+            "Who leads the frame"
           ],
           "rows": [
             [
-              "Ramadan",
-              "Ninth month of the Hijri calendar",
-              "Evening light, families at the table after sunset, lanterns. No eating or drinking in daylight scenes."
+              "Savers",
+              "Arab and South Asian residents, often families"
             ],
             [
-              "Eid al-Fitr",
-              "End of Ramadan",
-              "New clothes, visits and children with their families."
+              "Traders",
+              "Mostly Arab"
             ],
             [
-              "Eid al-Adha",
-              "10th of Dhul Hijjah",
-              "Gathering and giving. No animals or sacrifice."
-            ],
-            [
-              "National days",
-              "UAE 2 December · Saudi Arabia 23 September",
-              "Cities and people with quiet pride. Flags only in campaign pieces, never next to the logo."
+              "Stock pickers",
+              "Expat professionals, often Indian"
             ]
-          ],
-          "caption": "Hijri dates are announced by moon sighting; publish seasonal images on the confirmed day."
+          ]
+        },
+        {
+          "type": "rules",
+          "tight": true,
+          "items": [
+            {
+              "title": "Women in every persona",
+              "body": "With and without hijab, as the lead, not the plus-one."
+            },
+            {
+              "title": "The whole UAE around them",
+              "body": "African, East and Southeast Asian and Western residents as colleagues, teammates, friends and neighbours, in the same frames. Mixed groups are everyday life here, not a statement."
+            },
+            {
+              "title": "Real range, never one look",
+              "body": "Emiratis alone range widely in skin tone and features. Across a set, no single look should take over."
+            }
+          ]
         }
       ],
       "hero": {
