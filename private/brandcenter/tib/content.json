@@ -115,7 +115,8 @@
         "ux/layout",
         "ux/components"
       ],
-      "area": "foundations"
+      "area": "foundations",
+      "comingSoon": true
     },
     {
       "area": "product",

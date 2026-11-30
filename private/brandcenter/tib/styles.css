@@ -37,6 +37,8 @@ img{display:block;max-width:100%}
 .side li.sub a{padding-left:40px;color:var(--text-2)}
 .side li a.on{background:var(--panel-active);font-weight:500;color:var(--deep-green)}
 .side li a.on::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--deep-green)}
+.side li.soon{display:flex;align-items:center;gap:8px;height:32px;padding-left:24px;font-size:14px;color:var(--text-2);cursor:default}
+.side li.soon small{font-size:11px;line-height:16px;padding:0 6px;border:1px solid var(--line);border-radius:999px}
 .side .updated{margin-top:auto;padding:0 24px;font-size:12px;line-height:16px;color:var(--text-2)}
 
 main{min-width:0}
