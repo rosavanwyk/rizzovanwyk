@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIB Design Language</title>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header" id="header"></header>
+<div class="shell">
+  <aside class="side" id="side"></aside>
+  <main id="main"></main>
+</div>
+<!-- Vector assets (symbol, lockups, icons) -->
+<script src="build/svgs.js"></script>
+<!-- Embedded copy of content.json, used only when content.json / the CMS cannot be fetched (e.g. opened from disk) -->
+<script src="build/content.js"></script>
+<!-- To connect a CMS: set window.TIB_CONTENT_URL = "https://your-cms/endpoint" before app.js -->
+<script src="app.js"></script>
+</body>
+</html>
