@@ -35,7 +35,8 @@ videos under about 15 MB.
 
 - Live at `/clients/<client>/brandcenter`, e.g. `/clients/tib/brandcenter`.
 - Files live in `private/brandcenter/<client>/` (not `public/`, so nothing loads without the password).
-- Each client's password is a Vercel environment variable, `BRANDCENTER_PASSWORD_<CLIENT>`
-  (e.g. `BRANDCENTER_PASSWORD_TIB`). No variable means the page returns 404. Changing it signs everyone out
-  after the next deploy; a sign-in lasts 30 days.
+- Set or change a password with `node scripts/brandcenter-password.mjs <client> <password>`, then commit and push.
+  Only a one-way hash is stored (`private/brandcenter/passwords.json`). A Vercel env var
+  `BRANDCENTER_PASSWORD_<CLIENT>` overrides it if set. No password means the page returns 404.
+  Changing it signs everyone out; a sign-in lasts 30 days.
 - To update a brand book, replace the files in its folder and push.

@@ -1,34 +1,49 @@
 import 'server-only'
-import { createHmac, timingSafeEqual } from 'node:crypto'
-import { existsSync } from 'node:fs'
+import { createHash, timingSafeEqual } from 'node:crypto'
+import { existsSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 
 // Password-protected client brand centers, served at /clients/<client>/brandcenter.
-//
 // Files live in private/brandcenter/<client>/ (outside public/, so nothing is
-// reachable without signing in). Each client's password is a Vercel environment
-// variable: BRANDCENTER_PASSWORD_<CLIENT>, e.g. BRANDCENTER_PASSWORD_TIB.
-// If that variable isn't set, the brand center returns 404.
-// Changing the password signs everyone out.
+// reachable without signing in).
 
 export const BRANDCENTER_ROOT = path.join(process.cwd(), 'private', 'brandcenter')
 
 const COOKIE_DAYS = 30
 
-export function clientPassword(client: string): string | null {
+// How the password is checked: the sign-in cookie is a hash of the password,
+// and the site stores only a hash *of that hash* (private/brandcenter/passwords.json).
+// So the stored value can't be turned back into the password or a valid cookie,
+// even if someone reads the code. An environment variable
+// BRANDCENTER_PASSWORD_<CLIENT> (e.g. BRANDCENTER_PASSWORD_TIB), if set, takes
+// priority. With neither, the brand center returns 404.
+// Changing the password signs everyone out.
+//
+// New password:  node scripts/brandcenter-password.mjs <client> <password>
+
+const sha256 = (s: string) => createHash('sha256').update(s).digest('hex')
+const cookieToken = (client: string, password: string) => sha256(`brandcenter:${client}:${password}`)
+
+function storedVerifiers(): Record<string, string> {
+  try {
+    return JSON.parse(readFileSync(path.join(BRANDCENTER_ROOT, 'passwords.json'), 'utf8'))
+  } catch {
+    return {}
+  }
+}
+
+/** The value a valid sign-in must hash to, or null if this brand center doesn't exist. */
+export function clientVerifier(client: string): string | null {
   if (!/^[a-z0-9-]+$/.test(client)) return null
   if (!existsSync(path.join(BRANDCENTER_ROOT, client, 'index.html'))) return null
-  const value = process.env[`BRANDCENTER_PASSWORD_${client.toUpperCase().replace(/-/g, '_')}`]
-  return value && value.length > 0 ? value : null
+  const fromEnv = process.env[`BRANDCENTER_PASSWORD_${client.toUpperCase().replace(/-/g, '_')}`]
+  if (fromEnv) return sha256(cookieToken(client, fromEnv))
+  const stored = storedVerifiers()[client]
+  return typeof stored === 'string' && /^[0-9a-f]{64}$/.test(stored) ? stored : null
 }
 
 export const basePath = (client: string) => `/clients/${client}/brandcenter`
 export const cookieName = (client: string) => `brandcenter_${client}`
-
-// The cookie holds a signature derived from the password, never the password itself.
-function token(client: string, password: string) {
-  return createHmac('sha256', password).update(`brandcenter:${client}`).digest('hex')
-}
 
 function safeEqual(a: string, b: string) {
   const x = Buffer.from(a)
@@ -36,20 +51,20 @@ function safeEqual(a: string, b: string) {
   return x.length === y.length && timingSafeEqual(x, y)
 }
 
-export function isSignedIn(client: string, password: string, cookieValue: string | undefined) {
-  return !!cookieValue && safeEqual(cookieValue, token(client, password))
+export function isSignedIn(verifier: string, cookieValue: string | undefined) {
+  return !!cookieValue && safeEqual(sha256(cookieValue), verifier)
 }
 
-export function passwordMatches(password: string, attempt: string) {
-  // Compare hashes so the comparison takes the same time whatever the length.
-  const h = (s: string) => createHmac('sha256', 'brandcenter').update(s).digest('hex')
-  return safeEqual(h(attempt), h(password))
+/** Returns the cookie value if the password is right, otherwise null. */
+export function signIn(client: string, verifier: string, attempt: string) {
+  const token = cookieToken(client, attempt)
+  return safeEqual(sha256(token), verifier) ? token : null
 }
 
-export function sessionCookie(client: string, password: string) {
+export function sessionCookie(client: string, token: string) {
   return {
     name: cookieName(client),
-    value: token(client, password),
+    value: token,
     httpOnly: true,
     secure: process.env.NODE_ENV === 'production',
     sameSite: 'lax' as const,

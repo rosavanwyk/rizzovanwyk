@@ -5,12 +5,12 @@ import { NextResponse, type NextRequest } from 'next/server'
 import {
   BRANDCENTER_ROOT,
   basePath,
-  clientPassword,
+  clientVerifier,
   cookieName,
   isSignedIn,
   loginPage,
-  passwordMatches,
   sessionCookie,
+  signIn,
 } from '@/lib/brandcenter'
 
 // Serves a client's brand center (a static site in private/brandcenter/<client>/)
@@ -66,10 +66,10 @@ function indexHtml(source: string, base: string) {
 
 export async function GET(_req: NextRequest, { params }: Params) {
   const { client, path: parts = [] } = await params
-  const password = clientPassword(client)
-  if (!password) return notFound()
+  const verifier = clientVerifier(client)
+  if (!verifier) return notFound()
 
-  const signedIn = isSignedIn(client, password, (await cookies()).get(cookieName(client))?.value)
+  const signedIn = isSignedIn(verifier, (await cookies()).get(cookieName(client))?.value)
   if (!signedIn) {
     return parts.length === 0 ? html(loginPage(client), 401) : new NextResponse('Unauthorized', { status: 401, headers: NO_INDEX })
   }
@@ -106,18 +106,19 @@ export async function GET(_req: NextRequest, { params }: Params) {
 
 export async function POST(req: NextRequest, { params }: Params) {
   const { client, path: parts = [] } = await params
-  const password = clientPassword(client)
-  if (!password || parts.length > 0) return notFound()
+  const verifier = clientVerifier(client)
+  if (!verifier || parts.length > 0) return notFound()
 
   const form = await req.formData().catch(() => null)
   const attempt = form?.get('password')
-  if (typeof attempt !== 'string' || !passwordMatches(password, attempt)) {
+  const token = typeof attempt === 'string' ? signIn(client, verifier, attempt) : null
+  if (!token) {
     // Small pause to slow down guessing.
     await new Promise((r) => setTimeout(r, 800))
     return html(loginPage(client, true), 401)
   }
 
   const res = NextResponse.redirect(new URL(basePath(client), req.url), 303)
-  res.cookies.set(sessionCookie(client, password))
+  res.cookies.set(sessionCookie(client, token))
   return res
 }
