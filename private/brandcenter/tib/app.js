@@ -1,0 +1,271 @@
+/* TIB Design Language — renderer.
+   All copy, colours and images come from content.json (or a CMS endpoint returning the same shape).
+   Set window.TIB_CONTENT_URL to point at your CMS; otherwise content.json, then the embedded copy, is used. */
+(function () {
+  const SVG = window.TIB_SVG || {};
+  const $ = (s, r = document) => r.querySelector(s);
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const AR = /[؀-ۿ]/;
+  const txt = s => esc(s).replace(/&lt;ar&gt;(.*?)&lt;\/ar&gt;/g, '<span class="ar">$1</span>');
+  const fontVar = { readex: 'var(--f-text)', markazi: 'var(--f-ar)', marcellus: 'var(--f-display)', 'marcellus-sc': 'var(--f-sc)' };
+
+  // colour maths
+  const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+  const lum = h => { const f = v => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; const [r, g, b] = rgb(h); return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
+  const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+  const ink = h => lum(h) > 0.28 ? '#051B0E' : '#F2EEE8';
+  const cmyk = h => { const [r, g, b] = rgb(h).map(v => v / 255); const k = 1 - Math.max(r, g, b); if (k >= 1) return '0 0 0 100'; const q = v => Math.round((1 - v - k) / (1 - k) * 100); return `${q(r)} ${q(g)} ${q(b)} ${Math.round(k * 100)}`; };
+
+  const svg = (name, color, height, extra = '') => {
+    const s = SVG[name]; if (!s) return '';
+    return s.replace('<svg ', `<svg style="height:${height}px;width:auto;color:${color};${extra}" aria-hidden="true" `);
+  };
+  const icon = (name, h, value) => {
+    if (name === 'linear-progress') {
+      const w = h * 4.3, v = value ?? 63;
+      return `<svg viewBox="0 0 225 53" style="height:${h}px;width:${w}px" aria-hidden="true"><text x="225" y="36" text-anchor="end" font-size="30" class="pct">${v}%</text><path d="M0 51H225" stroke="var(--icon-line)" stroke-width="1"/><path d="M0 51H${(225 * v / 100).toFixed(1)}" stroke="var(--icon-line)" stroke-width="4"/></svg>`;
+    }
+    if (name === 'radial-progress') {
+      const v = value ?? 92; let d = '';
+      for (let i = 0; i < 40; i++) { const a = i / 40 * Math.PI * 2 - Math.PI / 2; const c = Math.cos(a), s = Math.sin(a); d += `M${114.5 + c * 60} ${114.5 + s * 60}L${114.5 + c * 112.5} ${114.5 + s * 112.5}`; }
+      return `<svg viewBox="0 0 229 229" style="height:${h}px;width:${h}px" aria-hidden="true"><path d="${d}" stroke="var(--icon-line)" stroke-width=".92"/><text x="114.5" y="127" text-anchor="middle" font-size="36" class="pct">${v}%</text></svg>`;
+    }
+    return svg('icon-' + name, 'currentColor', h);
+  };
+
+  // ---------- blocks
+  const head = b => `${b.heading ? `<h2 id="${b.id}">${esc(b.heading)}</h2>` : (b.id ? `<span id="${b.id}"></span>` : '')}${b.body ? `<p class="body">${txt(b.body)}</p>` : ''}`;
+  const cap = (s, cls = '') => s ? `<p class="cap ${cls}">${txt(s)}</p>` : '';
+  const verdict = (ok, label) => `<div class="verdict ${ok ? 'do' : 'dont'}"></div><p class="cap">${ok ? 'Do' : 'Don’t'} · ${esc(label)}</p>`;
+
+  const B = {
+    text: b => head(b),
+    resources: b => `<h3 id="${b.id}">${esc(b.heading)}</h3><p class="t2" style="margin-top:8px">${txt(b.body)}</p>`,
+    link: b => `<a id="${b.id}" class="anchors" style="display:inline-block;margin:0" href="${esc(b.href)}"><span style="display:block;padding:8px 16px;font-weight:500">${esc(b.label)}  →</span></a>`,
+
+    'specimen-columns': b => head(b) + `<div class="content cols c4">${b.columns.map(c => `<div class="spec-col ${c.dir === 'rtl' ? 'rtl' : ''}"><h3>${esc(c.family)}</h3><p class="cap role">${esc(c.role)}</p>${c.items.map(i => `<div class="row" ${c.dir ? 'dir="rtl"' : ''} style="font-family:${fontVar[c.font]};font-weight:${i.weight || 400};${c.font === 'marcellus-sc' ? 'letter-spacing:.06em' : ''}">${esc(i.text)}</div>`).join('')}</div>`).join('')}</div>`,
+
+    'type-tester': b => head(b) + `<div class="content tester" data-tester>
+      <div class="controls">
+        <select data-k="family"><option value="var(--f-text)">Readex Pro</option><option value="var(--f-display)">Marcellus</option></select>
+        <span class="t2">Weight</span><input type="range" min="200" max="700" step="100" value="400" data-k="weight"><b data-out>Regular · 400</b>
+        <span class="t2">Size</span><input type="number" value="64" min="16" max="160" data-k="size">
+        <div class="seg"><button class="on" data-script="lat">Latin</button><button data-script="ar" class="ar">العربية</button></div>
+      </div>
+      <div class="sample" contenteditable="true" spellcheck="false"><div class="lat">${esc(b.latin)}</div><div class="ar" dir="rtl">${esc(b.arabic)}</div><div class="pg">${esc(b.pangram)}</div></div>
+    </div>${cap(b.caption)}`,
+
+    'feature-cards': b => head(b) + `<div class="content cols c4">${b.items.map(i => `<div class="fcard"><div class="box" style="font-family:${fontVar[i.font]};font-weight:${i.weight || 400};${i.font === 'marcellus-sc' ? 'letter-spacing:.08em' : ''}">${txt(i.sample)}</div><h3>${esc(i.title)}</h3><p>${esc(i.body)}</p></div>`).join('')}</div>`,
+
+    lists: b => head(b) + `<div class="content cols c4">${b.columns.map(c => `<div class="rule"><h3>${esc(c.title)}</h3>${c.items.map(i => `<p class="t2">${esc(i)}</p>`).join('')}</div>`).join('')}</div>`,
+
+    buttons: b => head(b) + `<div class="content btns">${b.items.map(i => `<a class="btn" href="${esc(i.href)}" target="_blank" rel="noopener"><span>${esc(i.label)}</span><span>→</span></a>`).join('')}</div>`,
+
+    rules: b => head(b) + `<div class="content cols c3" style="row-gap:64px">${b.items.map((i, n) => `<div>${b.numbered ? `<div style="font:400 80px/80px var(--f-display);color:var(--sand);margin-bottom:32px">0${n + 1}</div>` : ''}<div class="rule"><h3>${esc(i.title)}</h3><p>${txt(i.body)}</p></div></div>`).join('')}</div>`,
+
+    'type-scale': b => `<table class="scale"><tr><th>Token</th><th>Size / line height</th><th>Family</th><th>Example</th></tr>${b.rows.map(r => `<tr><td class="tk">${esc(r.token)}</td><td class="t2">${esc(r.spec)}</td><td class="t2">${esc(r.family)}</td><td style="font:400 ${r.size}px/${r.lh}px ${fontVar[r.font]};${r.tracking ? `letter-spacing:${r.tracking}em` : ''}">Fair finance</td></tr>`).join('')}</table>${b.note ? `<p class="t2" style="margin-top:24px;font-size:14px">${esc(b.note)}</p>` : ''}`,
+
+    theory: b => head(b) + `<div class="content">${b.items.map(i => `<div class="theory-row"><div class="img" style="background-image:url('${esc(i.image)}')" role="img" aria-label="${esc(i.title)}"></div><div class="txt"><h3>${esc(i.title)}</h3><p>${esc(i.body)}</p><div class="chips">${(i.chips || []).map(c => `<span class="chip"><i style="background:${c.hex}"></i>${esc(c.label)}  ${c.hex}</span>`).join('')}</div></div></div>`).join('')}</div>`,
+
+    'palette-grid': b => {
+      const st = b.steps || [10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
+      const cols = [['Core', b.core], ...Object.entries(b.families).map(([n, a]) => [(b.headers || {})[n] || n, a.map((h, i) => [`${n} ${st[i]}`, h])])];
+      return head(b) + `<div class="content palette2" style="grid-template-columns:304fr repeat(${cols.length - 1},240fr)">${cols.map(([n, items]) => `<div class="pcol"><div class="ph">${esc(n)}</div><div class="pcells">${items.map(([nm, h]) => `<div class="cell" style="background:${h};color:${ink(h)}"><span>${esc(nm)}</span><span>${h}</span></div>`).join('')}</div></div>`).join('')}</div>${cap(b.caption, 'mt')}`;
+    },
+
+    'spec-tables': (b, ctx) => {
+      const fam = ctx.families || {};
+      return head(b) + `<div class="content cols c2">${b.families.map(n => `<table><tr><th></th><th>Name</th><th>HEX</th><th>RGB</th><th>CMYK</th></tr>${(fam[n] || []).map((h, i) => `<tr><td style="width:64px"><span class="sw lg" style="background:${h}"></span></td><td>${n} ${ctx.steps[i]}</td><td>${h}</td><td>${rgb(h).join(' ')}</td><td>${cmyk(h)}</td></tr>`).join('')}</table>`).join('')}</div>${cap(b.caption)}`;
+    },
+
+    'proportion-bars': b => head(b) + `<div class="content">${b.bars.map(r => `<div class="bar-row"><div class="meta"><h3>${esc(r.name)}</h3><span class="cap">${esc(r.caption)}</span></div><div class="bar">${r.segments.map(([h, w]) => `<div style="flex:${w};background:${h};${h === '#F2EEE8' ? 'box-shadow:inset 0 0 0 1px var(--line)' : ''}"></div>`).join('')}</div></div>`).join('')}</div>
+      <h3 class="sub-h">${esc(b.avoidHeading)}</h3><div class="cols c4 avoid">${b.avoid.map(a => `<div><div class="tile" style="background:${a.bg};color:${a.fg}">Aa<small style="color:${ink(a.bg)}">${ratio(a.bg, a.fg).toFixed(1)}:1</small></div>${verdict(false, a.label)}</div>`).join('')}</div>`,
+
+    gradient: b => head(b) + `<div class="content grid"><div style="grid-column:1/span 10"><div class="img-tile" style="aspect-ratio:1004/603;background-image:url('${esc(b.image)}')"></div>${cap(b.caption)}</div>
+      <div style="grid-column:12/span 5"><div class="gradient-bar" style="background:linear-gradient(90deg,${b.stops.map(s => `${s.hex} ${s.pos}%`).join(',')})"></div>
+      <table class="stops" style="margin-top:16px">${b.stops.map(s => `<tr><td style="width:40px"><span class="sw" style="width:20px;height:20px;background:${s.hex}"></span></td><td><b>${s.pos}%</b></td><td class="t2">${esc(s.name)}  ${s.hex}</td></tr>`).join('')}</table>
+      ${b.rules.map(r => `<div class="rule" style="margin-top:40px"><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p></div>`).join('')}</div></div>`,
+
+    'token-table': b => head(b) + `<table class="content"><tr><th>Token</th><th>Role</th><th>Dark theme</th><th>Light theme</th></tr>${b.tokens.map(([t, r, d, l]) => `<tr><td><b style="font-weight:500">${esc(t)}</b></td><td class="t2">${esc(r)}</td><td><span class="sw" style="background:${d}"></span>${d}</td><td><span class="sw" style="background:${l}"></span>${l}</td></tr>`).join('')}</table>${cap(b.caption)}`,
+
+    contrast: (b, ctx) => {
+      const fam = ctx.families || {};
+      const minStep = (a, bg, min) => { const s = a.map((h, i) => [ctx.steps[i], ratio(h, bg)]).filter(([, c]) => c >= min).map(([s]) => s); return s.length ? `step ${Math.min(...s)} and darker` : '—'; };
+      const maxStep = (a, bg, min) => { let last = null; for (let i = 0; i < a.length; i++) { if (ratio(a[i], bg) >= min) last = ctx.steps[i]; else break; } return last ? `step ${last} and lighter` : '—'; };
+      return head(b) + `<h3 class="sub-h">Contrast ratios</h3><table><tr><th>Family</th><th>On Cream · 4.5:1</th><th>On Cream · 3:1</th><th>On Deep Green · 4.5:1</th><th>On Deep Green · 3:1</th></tr>${Object.entries(fam).map(([n, a]) => `<tr><td>${esc(n)}</td><td>${minStep(a, b.light, 4.5)}</td><td>${minStep(a, b.light, 3)}</td><td>${maxStep(a, b.dark, 4.5)}</td><td>${maxStep(a, b.dark, 3)}</td></tr>`).join('')}</table>
+      <h3 class="sub-h">${esc(b.blindnessHeading)}</h3><p class="body">${esc(b.blindness)}</p><div style="display:flex;gap:32px;margin-top:24px">${b.chips.map(c => `<span style="background:#0C2515;border-radius:12px;height:56px;width:256px;display:flex;align-items:center;padding:0 20px;font:600 20px var(--f-text);color:${c.color}">${esc(c.text)}</span>`).join('')}</div><p class="cap" style="margin-top:8px">Do · sign, arrow and colour together</p>`;
+    },
+
+    figure: b => head(b) + `<figure class="figure content"><div class="img-tile" style="aspect-ratio:${b.aspect || '16 / 9'};background-image:url('${esc(b.src)}')" role="img" aria-label="${esc(b.alt || b.caption || '')}"></div>${cap(b.caption)}</figure>`,
+
+    'image-grid': b => head(b) + `<div class="content cols ${b.columns === 3 ? 'c3 tight' : 'c2'}">${b.items.map(i => `<figure class="figure"><div class="img-tile" style="aspect-ratio:${b.aspect || '1003 / 603'};background-image:url('${esc(i.src)}');background-position:${i.position || 'center'};${i.zoom ? `background-size:${i.zoom * 100}%` : ''}" role="img" aria-label="${esc(i.caption || b.heading)}"></div>${cap(i.caption)}</figure>`).join('')}</div>${cap(b.caption)}`,
+
+    'photo-cards': b => head(b) + `<div class="content cols c4">${b.items.map(i => `<div><div class="img-tile" style="aspect-ratio:352/400;background-image:url('${esc(i.src)}');background-position:${i.position || 'center'};${i.zoom ? `background-size:${i.zoom * 100}% auto` : ''}"></div><h3 style="margin-top:16px">${esc(i.title)}</h3><p class="t2">${esc(i.body)}</p></div>`).join('')}</div>`,
+
+    'photo-palette': b => head(b) + `<div class="content grid"><div style="grid-column:1/span 7">${b.families.map(f => `<p style="font-size:14px;font-weight:500;margin:0 0 8px">${esc(f.name)}</p><div style="display:flex;margin-bottom:24px">${f.swatches.map((h, i) => `<div title="${f.name} 0${i + 1} · ${h}" style="flex:1;height:72px;background:${h}"></div>`).join('')}</div>`).join('')}${cap(b.caption)}</div><div style="grid-column:9/span 8"><div class="img-tile" style="aspect-ratio:736/440;background-image:url('${esc(b.image)}')"></div></div></div>`,
+
+    composition: b => `<div class="grid"><div style="grid-column:1/span 8">${head(b)}<div class="content img-tile" style="aspect-ratio:736/560;background-image:url('${esc(b.image)}');background-position:${b.position}">
+      <div style="position:absolute;inset:0;background:linear-gradient(90deg,transparent calc(33.33% - .5px),rgba(242,238,232,.5) 0 calc(33.33% + .5px),transparent 0 calc(66.66% - .5px),rgba(242,238,232,.5) 0 calc(66.66% + .5px),transparent 0),linear-gradient(transparent calc(33.33% - .5px),rgba(242,238,232,.5) 0 calc(33.33% + .5px),transparent 0 calc(66.66% - .5px),rgba(242,238,232,.5) 0 calc(66.66% + .5px),transparent 0)"></div></div>${cap(b.caption)}</div>
+      <div style="grid-column:9/span 8"><h2>${esc(b.aside.heading)}</h2><p>${esc(b.aside.body)}</p><table style="margin-top:48px">${b.aside.table.map(([a, v]) => `<tr><td style="font-weight:500;width:40%">${esc(a)}</td><td class="t2">${esc(v)}</td></tr>`).join('')}</table></div></div>`,
+
+    'do-dont': b => head(b) + `<div class="content cols c2" style="row-gap:48px">${b.items.map(i => {
+      const tint = i.tint === 'cold' ? '<div style="position:absolute;inset:0;background:#2D5B9A;mix-blend-mode:color;opacity:.85"></div>' : i.tint === 'flat' ? '<div style="position:absolute;inset:0;background:#000;opacity:.45"></div>' : '';
+      const pos = i.logo ? (i.logo.position === 'bottom-left' ? 'left:48px;bottom:48px' : 'left:50%;top:18%;transform:translateX(-50%)') : '';
+      return `<figure><div class="img-tile" style="aspect-ratio:736/${i.logo ? 460 : 300};background-image:url('${esc(i.src)}')">${tint}${i.logo ? `<div style="position:absolute;${pos}">${svg('lockup', i.logo.fg, 48)}</div>` : ''}</div>${verdict(i.do, i.caption)}</figure>`;
+    }).join('')}</div>`,
+
+    'logo-tiles': b => `${head(b)}${b.subheading ? `<h3 class="sub-h">${esc(b.subheading)}</h3>` : ''}<div class="${b.heading || b.body ? 'content ' : ''}cols c${b.columns}">${b.items.map(i => `<div><div class="ltile ${i.bg === '#F2EEE8' ? 'cl' : ''}" style="height:${b.height}px;background:${i.bg}">${svg(i.logo, i.fg, i.logoHeight || b.logoHeight)}</div>${b.verdict ? verdict(false, i.caption) : cap(i.caption)}</div>`).join('')}</div>`,
+
+    'clear-space': b => head(b) + `<div class="content grid"><div style="grid-column:1/span 10"><h3 style="margin-bottom:16px">Clear space</h3><div class="clear"><div class="box" style="padding:60px">${svg('lockup', '#051B0E', 180)}
+      <span class="x" style="left:0;top:60px;width:60px;height:60px">x</span><span class="x" style="right:0;top:60px;width:60px;height:60px">x</span><span class="x" style="left:60px;top:0;width:60px;height:60px">x</span><span class="x" style="left:60px;bottom:0;width:60px;height:60px">x</span></div></div>${cap(b.caption)}</div>
+      <div style="grid-column:12/span 5">${b.side.map(s => `<h3>${esc(s.title)}</h3><p style="margin:8px 0 48px">${esc(s.body)}</p>`).join('')}<h3>${esc(b.tableTitle)}</h3><table style="margin-top:12px">${b.table.map(([a, v]) => `<tr><td>${esc(a)}</td><td style="text-align:right;font-weight:500">${esc(v)}</td></tr>`).join('')}</table>${cap(b.tableCaption)}</div></div>`,
+
+    misuse: b => head(b) + `<div class="content cols c4 misuse" style="row-gap:48px">${b.items.map((i, n) => {
+      const dark = n % 2 === 0, bg = i.effect === 'recolour' ? '#5A3560' : dark ? '#051B0E' : '#ECE5D8', fg = i.effect === 'recolour' ? '#49B974' : dark ? '#D2C5B5' : '#051B0E';
+      let art = svg('lockup', fg, 64);
+      if (i.effect === 'stretch') art = svg('lockup', fg, 45, 'transform:scaleX(1.55)');
+      if (i.effect === 'rotate') art = svg('lockup', fg, 64, 'transform:rotate(15deg)');
+      if (i.effect === 'shadow') art = svg('lockup', fg, 64, 'filter:drop-shadow(6px 8px 6px rgba(0,0,0,.5))');
+      if (i.effect === 'outline') art = svg('lockup', 'transparent', 64, `stroke:${fg};stroke-width:2`);
+      if (i.effect === 'respace') art = `<span style="display:flex;align-items:center;gap:56px">${svg('symbol', fg, 64)}<b style="font:500 76px/1 var(--f-text);color:${fg}">TIB</b></span>`;
+      if (i.effect === 'retype') art = `<span style="display:flex;align-items:center;gap:16px">${svg('symbol', fg, 64)}<span style="font:400 72px/1 var(--f-display);color:${fg}">TIB</span></span>`;
+      if (i.effect === 'rebuild') art = `<span style="display:flex;align-items:flex-end;gap:40px">${svg('symbol', fg, 64)}<b style="font:500 52px/1 var(--f-text);color:${fg}">TIB</b></span>`;
+      return `<div><div class="ltile" style="background:${bg}">${art}</div>${verdict(false, i.label)}</div>`;
+    }).join('')}</div>`,
+
+    construction: b => head(b) + `<div class="content grid"><div style="grid-column:1/span 10"><div class="construct">${svg('symbol', '#051B0E', 576 * 0.7)}</div></div><div style="grid-column:12/span 5"><table>${b.metrics.map(([a, v]) => `<tr><td>${esc(a)}</td><td style="text-align:right;font-weight:500">${esc(v)}</td></tr>`).join('')}</table>${cap(b.caption)}</div></div>`,
+
+    'app-icon': b => head(b) + `<div class="content" style="display:flex;align-items:flex-end;gap:48px">${b.sizes.map(s => `<div><div style="width:${s}px;height:${s}px;border-radius:${Math.round(s * 0.22)}px;background:${b.bg};display:flex;align-items:center;justify-content:center">${svg('symbol', b.fg, Math.round(s * 0.5))}</div><p class="cap" style="margin-top:8px">${s} px</p></div>`).join('')}</div>`,
+
+    avatar: b => head(b) + `<div class="content cols c2">${b.contexts.map(c => `<figure><div class="img-tile" style="aspect-ratio:1003/603;background-image:url('${esc(c.src)}')"></div>${cap(c.caption)}</figure>`).join('')}</div>
+      <div style="display:flex;align-items:flex-end;gap:32px;margin-top:48px">${b.variants.map(v => b.sizes.map(s => `<div style="width:${s}px;height:${s}px;border-radius:50%;background:${v.circle};display:flex;align-items:center;justify-content:center">${svg('symbol', v.symbol, Math.round(s * 0.42))}</div>`).join('')).join('')}</div>`,
+
+    'icon-grid': b => head(b) + `<div class="content cols c3 tight">${b.items.map(i => `<div class="icon-tile">${icon(i.icon, i.icon.includes('progress') ? (i.icon === 'radial-progress' ? 180 : 52) : 120, i.value)}<span class="nm">${esc(i.name)}</span><span class="ds">${esc(i.desc)}</span></div>`).join('')}</div>`,
+
+    'icon-construction': b => `<div class="grid"><div style="grid-column:1/span 10"><div class="icon-grid16">${icon(b.icon, 460)}</div>${cap(b.caption)}</div><div style="grid-column:12/span 5">${b.rules.map(r => `<div class="rule" style="margin-bottom:48px"><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p></div>`).join('')}
+      <div style="display:flex">${[['#F2EEE8', 'Top'], ['#6A4C1A', 'Line'], ['#886835', 'Accent'], ['#A79885', 'Figures']].map(([h, n]) => `<div style="flex:1"><div style="height:80px;background:${h};${h === '#F2EEE8' ? 'box-shadow:inset 0 0 0 1px var(--line)' : ''}"></div><p class="cap" style="margin-top:8px">${n}</p></div>`).join('')}</div></div></div>`,
+
+    'icon-sizes': b => head(b) + `<div class="content" style="display:flex;align-items:flex-end;gap:32px">${b.sizes.map(s => `<div><div class="icon-tile" style="width:${s * 2 + 64}px;height:${s * 2 + 64}px">${icon(b.icon, s * 1.4)}</div><p class="cap" style="margin-top:8px">${s} px</p></div>`).join('')}</div>`,
+
+    'icon-backgrounds': b => head(b) + `<div class="content cols c3 tight">${b.items.map(i => `<div><div class="icon-tile" style="background:${i.bg};height:280px;${i.bg === '#F2EEE8' ? 'box-shadow:inset 0 0 0 1px var(--line)' : ''}">${icon(b.icon, 180)}</div>${cap(i.label)}</div>`).join('')}</div>`,
+
+    'icon-set-block': b => head(b) + `<div class="content">${iconSet(1.3)}</div>`,
+
+    phones: b => head(b) + `<div class="content" style="display:grid;grid-template-columns:${b.items.length > 3 ? 'repeat(6,minmax(0,1fr))' : 'repeat(3,minmax(0,320px))'};gap:${b.items.length > 3 ? 32 : 64}px">${b.items.map(i => `<figure><div class="phone" style="aspect-ratio:${b.items.length > 3 ? '224/560' : '320/640'}"><img src="${esc(i.src)}" alt="${esc(i.caption)}" loading="lazy"></div>${cap(i.caption)}</figure>`).join('')}</div>`,
+
+    cards: b => head(b) + `<div class="content cols c${b.columns || 3}">${b.items.map(i => `<${i.href ? `a href="${esc(i.href)}"` : 'div'} class="card"><h4>${esc(i.title)}</h4><p>${esc(i.body)}</p>${i.meta ? `<p class="cap">${esc(i.meta)}</p>` : ''}${i.href ? '<span class="arrow">→</span>' : ''}</${i.href ? 'a' : 'div'}>`).join('')}</div>`,
+
+    table: b => head(b) + `<div class="content tbl-wrap"><table class="gen"><tr>${b.columns.map((c, j) => `<th style="width:${j === 0 ? 2 : 1}fr">${esc(c)}</th>`).join('')}</tr>${b.rows.map(r => `<tr>${r.map((v, j) => `<td class="${j ? 't2' : 'k'}">${esc(v)}</td>`).join('')}</tr>`).join('')}</table></div>${cap(b.caption)}`,
+
+    compare: b => head(b) + `<div class="content cols c2">${[[b.left, 0, 'do'], [b.right, 1, 'dont']].map(([lab, k, cls]) => `<div><div class="verdict ${cls}"></div><p style="font-size:14px;font-weight:500;margin:8px 0 12px">${esc(lab)}</p>${b.rows.map(r => `<p class="cmp ${k ? 't2' : ''}">${esc(r[k])}</p>`).join('')}</div>`).join('')}</div>`,
+
+    statement: b => `<div class="statement"><p class="lat">${esc(b.text)}</p>${b.arabic ? `<p class="ar" dir="rtl">${esc(b.arabic)}</p>` : ''}<span class="sym">${svg('symbol', '#886835', 56)}</span></div>${cap(b.caption)}`,
+
+    faq: b => head(b) + `<div class="content">${b.items.map(i => `<div class="faq grid"><h3>${esc(i.q)}</h3><p>${esc(i.a)}</p></div>`).join('')}</div>`,
+
+    timeline: b => head(b) + `<div class="content">${b.items.map(i => `<div class="tl grid"><p class="date">${esc(i.date)}</p><div><h3>${esc(i.title)}</h3><ul>${i.items.map(s => `<li>${esc(s)}</li>`).join('')}</ul></div></div>`).join('')}</div>`,
+
+    downloads: b => head(b) + `<div class="content cols c${b.columns || 3}">${b.items.map(i => `<a class="card dl" href="${esc(i.href || '#')}" ${i.href && i.href.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}><h4>${esc(i.title)}</h4><p>${esc(i.body)}</p><div class="fmts">${i.formats.map(f => `<span>${esc(f)}</span>`).join('')}</div><b>Download  →</b></a>`).join('')}</div>`,
+
+    'ux-layout': b => `<div class="grid"><div style="grid-column:1/span 6"><div style="background:var(--sand);padding:0 0 0;aspect-ratio:544/660;display:flex;justify-content:center;overflow:hidden"><div class="phone" style="width:68.9%;aspect-ratio:375/660;position:relative;border-radius:0"><img src="${esc(b.phone)}" alt=""><div class="cgrid"><span></span><span></span><span></span><span></span></div></div></div>${cap(b.caption)}</div>
+      <div style="grid-column:8/span 9"><h3 id="${b.id}">Grid</h3><table style="margin-top:16px"><tr><th>Breakpoint</th><th>Columns</th><th>Margin</th><th>Gutter</th></tr>${b.grid.map(r => `<tr>${r.map((v, j) => `<td ${j ? 'class="t2"' : 'style="font-weight:500"'}>${esc(v)}</td>`).join('')}</tr>`).join('')}</table>
+      <h3 style="margin:56px 0 16px">Spacing</h3>${b.spacing.map(([n, v]) => `<div class="spacing-row"><b>${n}</b><i style="width:${v * 4}px"></i><span class="t2">${v} px</span></div>`).join('')}${cap(b.note)}</div></div>`,
+
+    'ux-components': b => `<div class="grid"><div style="grid-column:1/span 10"><div class="comp-panel">
+      <div><div class="ubtn" style="background:var(--gold);color:var(--deep-green)">Start investing</div><div class="ubtn" style="border:1px solid #ECE5D8;margin-top:16px">Learn how it works</div><p style="color:var(--gold);font-weight:500;margin:24px 0">Ghost action  →</p>
+      <div><span class="uchip" style="background:#ECE5D8;color:var(--deep-green)">All</span><span class="uchip">Stocks</span><span class="uchip">Sukuk</span><span class="uchip">Gold</span></div>
+      <div class="ubtn" style="background:var(--layer-02);justify-content:flex-start;padding:0 20px;color:var(--taupe);font-weight:400;margin-top:32px">Search stocks, ETFs, markets</div></div>
+      <div><div class="ucard"><p style="font:400 12px var(--f-sc);letter-spacing:.08em;color:var(--gold)">HALAL · SCREENED</p><p style="font:400 22px/28px var(--f-display);margin:8px 0 72px">Global Sukuk Fund</p><p><b style="font:600 28px var(--f-text);color:var(--success)">+4.2%</b> <span style="color:var(--taupe);font-size:13px;margin-left:16px">12 months · low risk</span></p></div>
+      <div class="ucard" style="margin-top:32px"><p style="font:400 12px var(--f-sc);letter-spacing:.08em;color:var(--gold)">✦  TIB AI · BRIEFING</p><p style="font:400 22px/28px var(--f-display);margin:8px 0 16px">What moved and why</p><p style="border-left:2px solid var(--gold);padding-left:14px;font-size:15px;line-height:22px">Sukuk yields eased after the central bank decision.</p><p style="color:var(--taupe);font-size:12px;margin-top:40px">AI summary · not investment advice</p></div></div>
+      </div>${cap(b.note)}</div><div style="grid-column:12/span 5">${b.specs.map(([a, v]) => `<div class="rule" style="margin-bottom:24px"><h3>${esc(a)}</h3><p class="t2">${esc(v)}</p></div>`).join('')}</div></div>`
+  };
+
+  function iconSet(scale = 0.6) {
+    const items = [['switch', 62], ['documents', 130], ['linear-progress', 53, 63], ['bloom', 180], ['exchange', 160], ['radial-progress', 225, 92]];
+    return `<div style="background:var(--deep-green);display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;aspect-ratio:1003/603;align-items:center;justify-items:center;padding:3% 4%">${items.map(([n, h, v]) => `<div style="color:var(--cream-text)">${icon(n, Math.round(h * scale), v)}</div>`).join('')}</div>`;
+  }
+
+  // ---------- hero
+  function hero(h) {
+    if (!h) return '';
+    let inner = '';
+    if (h.type === 'specimen') inner = `<div class="hero-specimen"><span class="lat">${esc(h.latin)}</span><span class="ar" dir="rtl">${esc(h.arabic)}</span></div>`;
+    if (h.type === 'bands') inner = `<div class="hero-bands">${h.bands.map(b => `<div style="flex:${b.weight};background:${b.hex}">${b.symbol ? svg('symbol', b.symbol, 120) : ''}</div>`).join('')}</div>`;
+    if (h.type === 'logo') inner = `<div class="hero-logo" style="background:${h.bg}">${svg(h.logo, h.fg, h.logoHeight || 96)}</div>`;
+    if (h.type === 'image') inner = `<div class="hero-image" style="background-image:url('${esc(h.src)}');background-position:${h.position || 'center'};${h.aspect ? `aspect-ratio:${h.aspect}` : ''}"></div>`;
+    if (h.type === 'phone') inner = `<div class="hero-phone" style="background:${h.bg}"><div class="phone"><img src="${esc(h.src)}" alt=""></div></div>`;
+    if (h.type === 'icon-set') inner = iconSet();
+    return `<div class="hero">${inner}${cap(h.caption)}</div>`;
+  }
+
+  // ---------- page
+  function render(data, slug) {
+    const H = s => s.replace(/\//g, '-');
+    const pages = data.pages, page = pages.find(p => p.slug === slug) || pages[0];
+    const idx = pages.indexOf(page), prev = pages[(idx - 1 + pages.length) % pages.length], next = pages[(idx + 1) % pages.length];
+    const bySlug = s => pages.find(p => p.slug === s);
+    const pgb = pages.find(p => p.slug === 'color')?.blocks.find(b => b.type === 'palette-grid') || {}; const ctx = { families: pgb.families, steps: pgb.steps || [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] };
+    const site = data.site;
+
+    const area = page.area || 'foundations';
+    $('#header').innerHTML = `<a class="brand" href="#typography-typeface">${svg('symbol', '#A87835', 19)}<span><b>${esc(site.brand)}</b> ${esc(site.name)}</span></a>
+      <nav>${site.topNav.map(n => `<a href="${esc(n.href)}" class="${n.area === area ? 'on' : ''}">${esc(n.label)}</a>`).join('')}</nav>
+      <div class="lang">${site.languages.map((l, i) => `${i ? '<span>·</span>' : ''}<a href="#" class="${l.lang === 'ar' ? 'ar' : ''}" lang="${l.lang}">${esc(l.label)}</a>`).join('')}</div>`;
+
+    $('#side').innerHTML = `<div class="titular">${esc(site.sidebarTitle)}</div><ul>${data.navigation.filter(s => (s.area || 'foundations') === area).map(s => {
+      const on = s.section === page.section, single = s.pages.length === 1;
+      return `<li class="sec ${on ? 'on' : ''}"><a href="#${H(s.pages[0])}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a></li>${on && !single ? s.pages.map(p => `<li class="sub"><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}</a></li>`).join('') : ''}`;
+    }).join('')}</ul><p class="updated">${esc(site.updated)}</p>`;
+
+    const anchors = page.blocks.filter(b => b.heading && b.id).map(b => `<li><a href="#${H(page.slug)}" data-s="${b.id}">${esc(b.heading)}</a></li>`).join('');
+    const tabs = page.tabs ? `<div class="tabs">${page.tabs.map(t => `<a href="#${H(t)}" class="${t === page.slug ? 'on' : ''}">${esc(bySlug(t)?.navLabel || t)}</a>`).join('')}</div>` : '';
+    const lead = page.lead ? `<p class="lead">${txt(page.lead)}</p>` : '';
+
+    const heroFull = page.hero && page.hero.type === 'image'
+      ? `<figure class="hero-full"><img src="${esc(page.hero.src)}" alt="${esc(page.hero.alt || '')}" style="object-position:${page.hero.position || 'center'}"></figure>`
+      : (page.hero ? `<div class="hero-full legacy">${hero(page.hero)}</div>` : '');
+    $('#main').innerHTML = `<div class="page page-top"><header class="page-head"><h1>${esc(page.title)}</h1>${tabs || '<div class="tabs"></div>'}</header></div>${heroFull}<div class="page page-body">${lead ? `<div class="grid head-body">${lead}${anchors ? `<ul class="anchors">${anchors}</ul>` : ''}</div>` : ''}
+      ${page.blocks.map((b, i) => `<section class="section" ${b.tight ? 'style="margin-top:48px"' : ''} ${i === 0 && !lead ? 'style="margin-top:0"' : (i === 0 && page.firstGap != null ? `style="margin-top:${page.firstGap}px"` : '')} data-block="${b.type}">${(B[b.type] || (() => `<p>Unknown block: ${b.type}</p>`))(b, ctx)}</section>`).join('')}
+      </div><nav class="pager"><a class="prev" href="#${H(prev.slug)}"><small>Previous</small><span>←  ${esc(prev.section)}${prev.section !== prev.navLabel ? ' · ' + esc(prev.navLabel) : ''}</span></a><a class="next" href="#${H(next.slug)}"><small>Next</small><span>${esc(next.section)}${next.section !== next.navLabel ? ' · ' + esc(next.navLabel) : ''}  →</span></a></nav>`;
+
+    document.title = `${page.title} · ${site.brand} ${site.name}`;
+    wireTester();
+  }
+
+  function wireTester() {
+    const t = $('[data-tester]'); if (!t) return;
+    const sample = $('.sample', t), out = $('[data-out]', t);
+    const names = { 200: 'ExtraLight', 300: 'Light', 400: 'Regular', 500: 'Medium', 600: 'SemiBold', 700: 'Bold' };
+    const apply = () => {
+      const fam = $('[data-k=family]', t).value, w = $('[data-k=weight]', t).value, s = $('[data-k=size]', t).value;
+      const lat = $('.lat', sample); lat.style.fontFamily = fam; lat.style.fontWeight = w; lat.style.fontSize = s + 'px'; lat.style.lineHeight = Math.round(s * 1.25) + 'px';
+      const ar = $('.ar', sample); ar.style.fontWeight = Math.max(400, Math.min(700, w)); ar.style.fontSize = Math.round(s * 0.875) + 'px'; ar.style.lineHeight = Math.round(s * 1.375) + 'px';
+      out.textContent = `${names[w]} · ${w}`;
+    };
+    t.addEventListener('input', apply);
+    t.querySelectorAll('[data-script]').forEach(btn => btn.addEventListener('click', () => {
+      t.querySelectorAll('[data-script]').forEach(b => b.classList.toggle('on', b === btn));
+      $('.lat', sample).style.display = btn.dataset.script === 'lat' ? '' : 'none';
+      $('.ar', sample).style.display = btn.dataset.script === 'ar' ? '' : 'none';
+    }));
+  }
+
+  // ---------- boot
+  function route(data) {
+    const h = location.hash.replace(/^#\/?/, '');
+    const page = data.pages.find(p => p.slug.replace(/\//g, '-') === h || p.slug === h);
+    render(data, page ? page.slug : data.pages[0].slug);
+    window.scrollTo(0, 0);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-s]'); if (!a) return;
+    e.preventDefault(); document.getElementById(a.dataset.s)?.scrollIntoView({ behavior: 'smooth' });
+  });
+  async function load() {
+    const url = window.TIB_CONTENT_URL || 'content.json';
+    if (url === '__embedded__') return window.TIB_CONTENT;
+    try { const r = await fetch(url, { cache: 'no-store' }); if (r.ok) return await r.json(); } catch (e) { /* file:// or offline */ }
+    return window.TIB_CONTENT;
+  }
+  load().then(data => { if (!data) { document.body.innerHTML = '<p style="padding:40px">No content found.</p>'; return; } window.addEventListener('hashchange', () => route(data)); route(data); });
+})();

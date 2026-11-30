@@ -30,3 +30,12 @@ videos under about 15 MB.
 - `npm run build` measures media (`content/media-dimensions.json`), builds the Tina admin when
   `NEXT_PUBLIC_TINA_CLIENT_ID` and `TINA_TOKEN` are set, then builds the site.
 - `/case-study-1` redirects to `/mangopay`.
+
+## Client brand centers (password-protected)
+
+- Live at `/clients/<client>/brandcenter`, e.g. `/clients/tib/brandcenter`.
+- Files live in `private/brandcenter/<client>/` (not `public/`, so nothing loads without the password).
+- Each client's password is a Vercel environment variable, `BRANDCENTER_PASSWORD_<CLIENT>`
+  (e.g. `BRANDCENTER_PASSWORD_TIB`). No variable means the page returns 404. Changing it signs everyone out
+  after the next deploy; a sign-in lasts 30 days.
+- To update a brand book, replace the files in its folder and push.

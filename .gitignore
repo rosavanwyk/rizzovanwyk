@@ -3,6 +3,8 @@ node_modules/
 out/
 dist/
 build/
+# …except the scripts a client brand center needs
+!/private/brandcenter/*/build/
 .cache/
 .env*
 next-env.d.ts
