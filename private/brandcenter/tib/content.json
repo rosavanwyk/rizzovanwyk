@@ -1559,13 +1559,13 @@
               "logo": "lockup",
               "bg": "#F2EEE8",
               "fg": "#051B0E",
-              "caption": "The TIB lockup"
+              "caption": "TIB lockup · English"
             },
             {
-              "logo": "lockup",
+              "src": "assets/logo-tib-arabic.png",
               "bg": "#051B0E",
-              "fg": "#D2C5B5",
-              "caption": "Reversed TIB lockup"
+              "caption": "TIB lockup · Arabic",
+              "alt": "The TIB symbol with تِب in Arabic, reversed on Deep Green"
             }
           ]
         },
