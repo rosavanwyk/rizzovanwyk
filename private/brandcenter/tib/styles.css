@@ -23,6 +23,7 @@ img{display:block;max-width:100%}
 .site-header nav{position:absolute;left:var(--side-w);margin-left:64px;display:flex;gap:32px;height:100%}
 .site-header nav a{display:flex;align-items:center;height:100%;opacity:.62;position:relative}
 .site-header nav a.on{opacity:1}
+.site-header nav a .badge{margin-left:8px;font-size:11px;line-height:16px;padding:0 6px;border:1px solid currentColor;border-radius:999px}
 .site-header nav .soon{display:flex;align-items:center;gap:8px;height:100%;opacity:.45;cursor:default}
 .site-header nav .soon small{font-size:11px;line-height:16px;padding:0 6px;border:1px solid currentColor;border-radius:999px}
 .site-header nav a.on::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--sand)}

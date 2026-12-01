@@ -98,7 +98,7 @@
 
     figure: b => head(b) + `<figure class="figure content"><div class="img-tile" style="aspect-ratio:${b.aspect || '16 / 9'};background-image:url('${esc(b.src)}')" role="img" aria-label="${esc(b.alt || b.caption || '')}"></div>${cap(b.caption)}</figure>`,
 
-    'image-grid': b => head(b) + `<div class="content cols ${b.columns === 3 ? 'c3 tight' : 'c2'}">${b.items.map(i => `<figure class="figure"><div class="img-tile" style="aspect-ratio:${b.aspect || '1003 / 603'};background-image:url('${esc(i.src)}');background-position:${i.position || 'center'};${i.zoom ? `background-size:${i.zoom * 100}%` : ''}" role="img" aria-label="${esc(i.caption || b.heading)}"></div>${cap(i.caption)}</figure>`).join('')}</div>${cap(b.caption)}`,
+    'image-grid': b => head(b) + `<div class="content cols ${b.columns === 4 ? 'c4 tight' : b.columns === 3 ? 'c3 tight' : 'c2'}">${b.items.map(i => `<figure class="figure"><div class="img-tile" style="aspect-ratio:${b.aspect || '1003 / 603'};background-image:url('${esc(i.src)}');background-position:${i.position || 'center'};${i.zoom ? `background-size:${i.zoom * 100}%` : ''}" role="img" aria-label="${esc(i.caption || b.heading)}"></div>${cap(i.caption)}</figure>`).join('')}</div>${cap(b.caption)}`,
 
     'photo-cards': b => head(b) + `<div class="content cols c4">${b.items.map(i => `<div><div class="img-tile" style="aspect-ratio:352/400;background-image:url('${esc(i.src)}');background-position:${i.position || 'center'};${i.zoom ? `background-size:${i.zoom * 100}% auto` : ''}"></div><h3 style="margin-top:16px">${esc(i.title)}</h3><p class="t2">${esc(i.body)}</p></div>`).join('')}</div>`,
 
@@ -209,7 +209,7 @@
 
     const area = page.area || 'foundations';
     $('#header').innerHTML = `<a class="brand" href="#brand-who-we-are">${svg('symbol', '#A87835', 19)}<span><b>${esc(site.brand)}</b> ${esc(site.name)}</span></a>
-      <nav>${site.topNav.map(n => n.comingSoon ? `<span class="soon" aria-disabled="true">${esc(n.label)}<small>Coming soon</small></span>` : `<a href="${esc(n.href)}" class="${n.area === area ? 'on' : ''}">${esc(n.label)}</a>`).join('')}</nav>
+      <nav>${site.topNav.map(n => n.comingSoon ? `<span class="soon" aria-disabled="true">${esc(n.label)}<small>Coming soon</small></span>` : `<a href="${esc(n.href)}" class="${n.area === area ? 'on' : ''}">${esc(n.label)}${n.badge ? `<small class="badge">${esc(n.badge)}</small>` : ''}</a>`).join('')}</nav>
       <div class="lang">${site.languages.map((l, i) => `${i ? '<span>·</span>' : ''}<a href="#" class="${l.lang === 'ar' ? 'ar' : ''}" lang="${l.lang}">${esc(l.label)}</a>`).join('')}</div>`;
 
     let lastGroup = null;
