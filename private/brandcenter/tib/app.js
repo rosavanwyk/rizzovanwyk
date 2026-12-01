@@ -203,7 +203,9 @@
   function render(data, slug) {
     const H = s => s.replace(/\//g, '-');
     const pages = data.pages, page = pages.find(p => p.slug === slug) || pages[0];
-    const idx = pages.indexOf(page), prev = pages[(idx - 1 + pages.length) % pages.length], next = pages[(idx + 1) % pages.length];
+    // Previous / next follow the sidebar order, within the current top-level area, with no wrap-around
+    const seq = data.navigation.filter(n => (n.area || 'foundations') === (page.area || 'foundations') && !n.comingSoon).flatMap(n => n.pages).map(sl => pages.find(p => p.slug === sl)).filter(Boolean);
+    const idx = seq.indexOf(page), prev = idx > 0 ? seq[idx - 1] : null, next = idx >= 0 && idx < seq.length - 1 ? seq[idx + 1] : null;
     const bySlug = s => pages.find(p => p.slug === s);
     const pgb = pages.find(p => p.slug === 'color')?.blocks.find(b => b.type === 'palette-grid') || {}; const ctx = { families: pgb.families, steps: pgb.steps || [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] };
     const site = data.site;
@@ -233,7 +235,7 @@
       : (page.hero ? `<div class="hero-full legacy">${hero(page.hero)}</div>` : '');
     $('#main').innerHTML = `<div class="page page-top"><header class="page-head"><h1>${esc(page.title)}</h1>${tabs || '<div class="tabs"></div>'}</header></div>${heroFull}<div class="page page-body">${lead ? `<div class="grid head-body">${lead}${anchors ? `<ul class="anchors">${anchors}</ul>` : ''}</div>` : ''}
       ${page.blocks.map((b, i) => `<section class="section" ${b.tight ? 'style="margin-top:48px"' : ''} ${i === 0 && !lead ? 'style="margin-top:0"' : (i === 0 && page.firstGap != null ? `style="margin-top:${page.firstGap}px"` : '')} data-block="${b.type}">${(B[b.type] || (() => `<p>Unknown block: ${b.type}</p>`))(b, ctx)}</section>`).join('')}
-      </div><nav class="pager"><a class="prev" href="#${H(prev.slug)}"><small>Previous</small><span>←  ${esc(prev.section)}${prev.section !== prev.navLabel ? ' · ' + esc(prev.navLabel) : ''}</span></a><a class="next" href="#${H(next.slug)}"><small>Next</small><span>${esc(next.section)}${next.section !== next.navLabel ? ' · ' + esc(next.navLabel) : ''}  →</span></a></nav>`;
+      </div><nav class="pager">${prev ? `<a class="prev" href="#${H(prev.slug)}"><small>Previous</small><span>←  ${esc(prev.navLabel || prev.title)}</span></a>` : '<span class="prev"></span>'}${next ? `<a class="next" href="#${H(next.slug)}"><small>Next</small><span>${esc(next.navLabel || next.title)}  →</span></a>` : '<span class="next"></span>'}</nav>`;
 
     document.title = `${page.title} · ${site.brand} ${site.name}`;
     wireTester();

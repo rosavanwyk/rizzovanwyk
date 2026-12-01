@@ -219,6 +219,7 @@ td{border-bottom:1px solid var(--line);padding:12px 0;vertical-align:middle}
 .pager a small{display:block;font-size:14px;color:var(--sand);margin-bottom:4px}
 .pager a span{font-size:24px;line-height:32px}
 .pager a.prev{background:var(--deep-green)}.pager a.next{background:var(--layer-02)}
+.pager span:empty{display:none}.pager:has(span:empty) a{grid-column:1/-1}.pager a.next{text-align:right}
 
 @media (max-width:1200px){
   .lead,.anchors{grid-column:1/-1}

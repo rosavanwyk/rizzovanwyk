@@ -1444,79 +1444,10 @@
           ]
         },
         {
-          "type": "token-table",
+          "type": "text",
           "id": "color-in-ui",
           "heading": "Color in UI",
-          "body": "Product colour is applied through tokens, never raw values. Dark is the default theme; light inverts surfaces and text and keeps everything else.",
-          "tokens": [
-            [
-              "background",
-              "Page background",
-              "#051B0E",
-              "#F2EEE8"
-            ],
-            [
-              "layer-01",
-              "Cards, sheets",
-              "#0C2515",
-              "#ECE5D8"
-            ],
-            [
-              "layer-02",
-              "Inputs, nested cards",
-              "#14311D",
-              "#E3DAD3"
-            ],
-            [
-              "border-subtle",
-              "Dividers",
-              "#27423A",
-              "#CFC5B8"
-            ],
-            [
-              "text-primary",
-              "Titles, body",
-              "#ECE5D8",
-              "#051B0E"
-            ],
-            [
-              "text-secondary",
-              "Meta, helper text",
-              "#A79885",
-              "#685D54"
-            ],
-            [
-              "interactive",
-              "Links, primary accents",
-              "#C7AA7E",
-              "#4E3A67"
-            ],
-            [
-              "focus",
-              "Focus ring",
-              "#E3DAD3",
-              "#051B0E"
-            ],
-            [
-              "support-success",
-              "Gains, confirmations",
-              "#91BE9F",
-              "#326445"
-            ],
-            [
-              "support-error",
-              "Losses, errors",
-              "#D29886",
-              "#8A4432"
-            ],
-            [
-              "support-warning",
-              "Pending, caution",
-              "#C7AA7E",
-              "#7F5C25"
-            ]
-          ],
-          "caption": "Dark values are taken from the current app screens. Light values for support colours are proposals to validate with product."
+          "body": "Coming soon."
         },
         {
           "type": "contrast",
@@ -1593,8 +1524,8 @@
         {
           "type": "resources",
           "id": "resources",
-          "heading": "Resources",
-          "body": "TIB_03 colour styles in Figma  ·  Palette as .ase and .clr on request"
+          "heading": "Files",
+          "body": "The colour palette is in the TIB Figma library. Swatch files for Adobe apps and macOS are available from the brand team."
         }
       ],
       "area": "brand"
@@ -1635,29 +1566,6 @@
               "bg": "#051B0E",
               "fg": "#D2C5B5",
               "caption": "Reversed TIB lockup"
-            }
-          ]
-        },
-        {
-          "type": "logo-tiles",
-          "id": "versions",
-          "subheading": "Full name and Arabic lockups",
-          "columns": 2,
-          "height": 220,
-          "logoHeight": 56,
-          "items": [
-            {
-              "logo": "lockup-fullname",
-              "bg": "#ECE5D8",
-              "fg": "#051B0E",
-              "caption": "Full name · formal and legal use"
-            },
-            {
-              "logo": "lockup-arabic",
-              "bg": "#ECE5D8",
-              "fg": "#051B0E",
-              "caption": "Arabic lockup · Arabic-first layouts",
-              "logoHeight": 72
             }
           ]
         },
@@ -1944,8 +1852,8 @@
         {
           "type": "resources",
           "id": "resources",
-          "heading": "Resources",
-          "body": "Master artwork: lockup, full name, Arabic lockup and symbol in SVG, PDF and PNG, positive and reversed."
+          "heading": "Files",
+          "body": "Master artwork: the TIB lockup and symbol in SVG, PDF and PNG, positive and reversed."
         }
       ],
       "area": "brand"
@@ -2039,8 +1947,8 @@
         {
           "type": "resources",
           "id": "resources",
-          "heading": "Resources",
-          "body": "Master artwork: lockup, full name, Arabic lockup and symbol in SVG, PDF and PNG, positive and reversed. Ask the TIB brand team for the latest files."
+          "heading": "Files",
+          "body": "Master artwork: the TIB lockup and symbol in SVG, PDF and PNG, positive and reversed. Ask the TIB brand team for the latest files."
         }
       ],
       "area": "brand"
@@ -2600,8 +2508,8 @@
     {
       "slug": "iconography/library",
       "section": "Iconography",
-      "navLabel": "Library",
-      "title": "Iconography",
+      "navLabel": "Icon set",
+      "title": "Icon set",
       "tabs": [
         "iconography/library",
         "iconography/design",
@@ -2672,8 +2580,8 @@
     {
       "slug": "iconography/design",
       "section": "Iconography",
-      "navLabel": "Design",
-      "title": "Design",
+      "navLabel": "Drawing icons",
+      "title": "Drawing icons",
       "tabs": [
         "iconography/library",
         "iconography/design",
@@ -2715,8 +2623,8 @@
     {
       "slug": "iconography/usage",
       "section": "Iconography",
-      "navLabel": "Usage",
-      "title": "Usage",
+      "navLabel": "Using icons",
+      "title": "Using icons",
       "tabs": [
         "iconography/library",
         "iconography/design",
@@ -3132,7 +3040,7 @@
           "items": [
             {
               "title": "Logos",
-              "body": "Lockup, full name, Arabic lockup and symbol, positive and reversed.",
+              "body": "The TIB lockup and symbol, positive and reversed.",
               "formats": [
                 "SVG",
                 "PDF",
