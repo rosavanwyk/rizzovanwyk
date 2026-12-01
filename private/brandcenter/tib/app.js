@@ -214,7 +214,7 @@
       <div class="lang">${site.languages.map((l, i) => `${i ? '<span>·</span>' : ''}<a href="#" class="${l.lang === 'ar' ? 'ar' : ''}" lang="${l.lang}">${esc(l.label)}</a>`).join('')}</div>`;
 
     let lastGroup = null;
-    $('#side').innerHTML = `<div class="titular">${esc(site.sidebarTitle)}</div><ul>${data.navigation.filter(s => (s.area || 'foundations') === area).map(s => {
+    $('#side').innerHTML = `<a class="titular" href="#${H(data.pages[0].slug)}" aria-label="Home: ${esc(data.pages[0].title)}">${esc(site.sidebarTitle)}</a><ul>${data.navigation.filter(s => (s.area || 'foundations') === area).map(s => {
       const grp = s.group && s.group !== lastGroup ? `<li class="grp">${esc(s.group)}</li>` : ''; lastGroup = s.group || lastGroup;
       const ind = s.group ? ' in' : '';
       if (s.comingSoon) return grp + `<li class="sec soon${ind}" aria-disabled="true"><span>${esc(s.section)}</span><small>Coming soon</small></li>`;
