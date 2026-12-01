@@ -116,8 +116,8 @@
 
     'logo-tiles': b => `${head(b)}${b.subheading ? `<h3 class="sub-h">${esc(b.subheading)}</h3>` : ''}<div class="${b.heading || b.body ? 'content ' : ''}cols c${b.columns}">${b.items.map(i => `<div><div class="ltile ${i.bg === '#F2EEE8' ? 'cl' : ''}" style="height:${b.height}px;background:${i.bg}">${i.src ? `<img src="${esc(i.src)}" alt="${esc(i.alt || i.caption || '')}" style="width:100%;height:100%;object-fit:cover">` : svg(i.logo, i.fg, i.logoHeight || b.logoHeight)}</div>${b.verdict ? verdict(false, i.caption) : cap(i.caption)}</div>`).join('')}</div>`,
 
-    'clear-space': b => head(b) + `<div class="content grid"><div style="grid-column:1/span 10"><h3 style="margin-bottom:16px">Clear space</h3><div class="clear"><div class="box" style="padding:60px">${svg('lockup', '#051B0E', 180)}
-      <span class="x" style="left:0;top:60px;width:60px;height:60px">x</span><span class="x" style="right:0;top:60px;width:60px;height:60px">x</span><span class="x" style="left:60px;top:0;width:60px;height:60px">x</span><span class="x" style="left:60px;bottom:0;width:60px;height:60px">x</span></div></div>${cap(b.caption)}</div>
+    'clear-space': b => head(b) + `<div class="content grid"><div style="grid-column:1/span 10"><h3 style="margin-bottom:16px">Clear space</h3><div class="clear"><div class="box" style="padding:var(--x)">${svg('lockup', '#051B0E', 0).replace('height:0px', 'height:var(--h)')}
+      <span class="x" style="left:0;top:var(--x)">x</span><span class="x" style="right:0;top:var(--x)">x</span><span class="x" style="left:var(--x);top:0">x</span><span class="x" style="left:var(--x);bottom:0">x</span></div></div>${cap(b.caption)}</div>
       <div style="grid-column:12/span 5">${b.side.map(s => `<h3>${esc(s.title)}</h3><p style="margin:8px 0 48px">${esc(s.body)}</p>`).join('')}<h3>${esc(b.tableTitle)}</h3><table style="margin-top:12px">${b.table.map(([a, v]) => `<tr><td>${esc(a)}</td><td style="text-align:right;font-weight:500">${esc(v)}</td></tr>`).join('')}</table>${cap(b.tableCaption)}</div></div>`,
 
     misuse: b => head(b) + `<div class="content cols c4 misuse" style="row-gap:48px">${b.items.map((i, n) => {

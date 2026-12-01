@@ -183,9 +183,12 @@ td{border-bottom:1px solid var(--line);padding:12px 0;vertical-align:middle}
 .misuse .ltile{height:280px}
 
 /* Clear space */
-.clear{background:var(--panel);aspect-ratio:928/600;display:flex;align-items:center;justify-content:center}
+.clear{background:var(--panel);aspect-ratio:928/600;display:flex;align-items:center;justify-content:center;container-type:inline-size}
+/* Lockup height H and clear space x (= boom height, 31.75/101 of H) scale with the panel */
+.clear .box{--h:18cqi;--x:calc(var(--h) * 31.75 / 101)}
+.clear .box svg{display:block}
 .clear .box{position:relative;outline:1px dashed var(--deep-green)}
-.clear .x{position:absolute;background:rgba(192,154,91,.45);display:flex;align-items:center;justify-content:center;font:400 20px var(--f-display)}
+.clear .x{position:absolute;width:var(--x);height:var(--x);background:rgba(192,154,91,.45);display:flex;align-items:center;justify-content:center;font:400 20px var(--f-display)}
 
 /* Construction */
 .construct{background:var(--panel);aspect-ratio:928/704;background-image:linear-gradient(rgba(5,27,14,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(5,27,14,.1) 1px,transparent 1px);background-size:24px 24px;display:flex;align-items:center;justify-content:center}
