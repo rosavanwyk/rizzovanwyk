@@ -209,7 +209,7 @@
 
     const area = page.area || 'foundations';
     $('#header').innerHTML = `<a class="brand" href="#typography-typeface">${svg('symbol', '#A87835', 19)}<span><b>${esc(site.brand)}</b> ${esc(site.name)}</span></a>
-      <nav>${site.topNav.map(n => `<a href="${esc(n.href)}" class="${n.area === area ? 'on' : ''}">${esc(n.label)}</a>`).join('')}</nav>
+      <nav>${site.topNav.map(n => n.comingSoon ? `<span class="soon" aria-disabled="true">${esc(n.label)}<small>Coming soon</small></span>` : `<a href="${esc(n.href)}" class="${n.area === area ? 'on' : ''}">${esc(n.label)}</a>`).join('')}</nav>
       <div class="lang">${site.languages.map((l, i) => `${i ? '<span>·</span>' : ''}<a href="#" class="${l.lang === 'ar' ? 'ar' : ''}" lang="${l.lang}">${esc(l.label)}</a>`).join('')}</div>`;
 
     $('#side').innerHTML = `<div class="titular">${esc(site.sidebarTitle)}</div><ul>${data.navigation.filter(s => (s.area || 'foundations') === area).map(s => {
@@ -255,7 +255,8 @@
   function route(all) {
     // Sections marked comingSoon stay in the menu but their pages can't be opened.
     const hidden = new Set(all.navigation.filter(s => s.comingSoon).flatMap(s => s.pages));
-    const data = { ...all, pages: all.pages.filter(p => !hidden.has(p.slug)) };
+    const hiddenAreas = new Set(all.site.topNav.filter(n => n.comingSoon).map(n => n.area));
+    const data = { ...all, pages: all.pages.filter(p => !hidden.has(p.slug) && !hiddenAreas.has(p.area || 'foundations')) };
     const h = location.hash.replace(/^#\/?/, '');
     const page = data.pages.find(p => p.slug.replace(/\//g, '-') === h || p.slug === h);
     render(data, page ? page.slug : data.pages[0].slug);

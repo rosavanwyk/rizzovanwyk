@@ -2,8 +2,8 @@
   "site": {
     "brand": "TIB",
     "name": "Design Language",
-    "sidebarTitle": "Tabadulat\nIslamic\nBrokerage",
-    "updated": "Last updated 29 November 2026",
+    "sidebarTitle": "The\nIslamic\nBrokerage",
+    "updated": "Last updated 1 December 2026",
     "topNav": [
       {
         "label": "Foundations",
@@ -13,12 +13,13 @@
       {
         "label": "Product",
         "area": "product",
-        "href": "#product-overview"
+        "href": "#product-overview",
+        "comingSoon": true
       },
       {
         "label": "Brand center",
         "area": "brand",
-        "href": "#brand-story"
+        "href": "#brand-who-we-are"
       },
       {
         "label": "Resources",
@@ -148,6 +149,13 @@
     },
     {
       "area": "brand",
+      "section": "Who we are",
+      "pages": [
+        "brand/who-we-are"
+      ]
+    },
+    {
+      "area": "brand",
       "section": "Brand story",
       "pages": [
         "brand/story"
@@ -214,7 +222,7 @@
         "typography/type-basics",
         "typography/type-scale"
       ],
-      "lead": "Tabadulat speaks with three voices. Marcellus, a flared serif rooted in classical inscriptions, gives the brand its calm authority. Readex Pro carries everything people read in Latin, and Markazi Text, a contemporary Naskh, gives Arabic the same warmth and dignity.",
+      "lead": "TIB speaks with three voices. Marcellus, a flared serif rooted in classical inscriptions, gives the brand its calm authority. Readex Pro carries everything people read in Latin, and Markazi Text, a contemporary Naskh, gives Arabic the same warmth and dignity.",
       "hero": {
         "type": "image",
         "src": "assets/hero/typography-typeface.jpg",
@@ -319,7 +327,7 @@
                   "text": "Halal · screened"
                 },
                 {
-                  "text": "Fair finance"
+                  "text": "Trade. Invest. Build."
                 },
                 {
                   "text": "Since 2026"
@@ -342,7 +350,7 @@
           "type": "feature-cards",
           "id": "typeface-features",
           "heading": "Typeface features",
-          "body": "Both families are open source and built for screens. A few features do most of the work in Tabadulat layouts.",
+          "body": "Both families are open source and built for screens. A few features do most of the work in TIB layouts.",
           "items": [
             {
               "sample": "1,234.50",
@@ -1421,7 +1429,7 @@
         "logo/tib-lockup",
         "logo/symbol"
       ],
-      "lead": "The sail is our shortest signature. A mast and a boom form a T for Tabadulat, and the curved sail suggests movement and exchange. Use it alone when the brand is already clear.",
+      "lead": "The sail is our shortest signature. A mast and a boom form a T for TIB, and the curved sail suggests movement and exchange. Use it alone when the brand is already clear.",
       "hero": {
         "type": "image",
         "src": "assets/hero/logo-symbol.jpg",
@@ -1681,7 +1689,7 @@
         "photography/tips-and-techniques",
         "photography/cultural-references"
       ],
-      "lead": "We photograph the people Tabadulat serves: close, calm and sure of themselves. Warm, low light and real moments make every image feel private and premium, never staged or sold.",
+      "lead": "We photograph the people TIB serves: close, calm and sure of themselves. Warm, low light and real moments make every image feel private and premium, never staged or sold.",
       "hero": {
         "type": "image",
         "src": "assets/hero/photography-overview.jpg",
@@ -2112,7 +2120,7 @@
               "icon": "radial-progress",
               "value": 92,
               "name": "Radial progress",
-              "desc": "Scores, Sharia screening, milestones"
+              "desc": "Scores, Shariah screening, milestones"
             }
           ]
         },
@@ -2242,7 +2250,7 @@
         "ux/layout",
         "ux/components"
       ],
-      "lead": "Tabadulat interfaces explain money instead of selling it. They are calm, clear and fair, in Arabic and English alike, so that investing feels like a considered decision, not a game.",
+      "lead": "TIB interfaces explain money instead of selling it. They are calm, clear and fair, in Arabic and English alike, so that investing feels like a considered decision, not a game.",
       "hero": {
         "type": "image",
         "src": "assets/hero/ux-principles.jpg",
@@ -2266,7 +2274,7 @@
             },
             {
               "title": "Explain the halal",
-              "body": "Every product says why it is Sharia compliant and who reviewed it, one tap away."
+              "body": "Every product says why it is Shariah compliant and who reviewed it, one tap away."
             },
             {
               "title": "Calm, not urgent",
@@ -2929,7 +2937,7 @@
             },
             {
               "title": "Lists and watchlists",
-              "body": "Segmented lists (Following, Tech, Long term) with price and change; Sharia-screened assets carry the diamond mark."
+              "body": "Segmented lists (Following, Tech, Long term) with price and change; Shariah-screened assets carry the diamond mark."
             },
             {
               "title": "Results calendar",
@@ -3053,7 +3061,7 @@
               "body": "‘AI summary · generated [time] · not investment advice’ under every generated text."
             },
             {
-              "title": "Sharia screening",
+              "title": "Shariah screening",
               "body": "A diamond mark on screened assets, with a tap-through to who screened it and when."
             },
             {
@@ -3102,12 +3110,100 @@
       }
     },
     {
+      "slug": "brand/who-we-are",
+      "area": "brand",
+      "section": "Who we are",
+      "navLabel": "Who we are",
+      "title": "Who we are",
+      "lead": "The new generation of finance will be built on timeless principles that put fairness, transparency and responsible ways to spend and build wealth at the heart of everything.",
+      "blocks": [
+        {
+          "type": "statement",
+          "id": "line",
+          "text": "Trade. Invest. Build.",
+          "caption": "Our line. Use it as written, once per piece."
+        },
+        {
+          "type": "rules",
+          "id": "foundations",
+          "heading": "Purpose, vision and mission",
+          "body": "Why TIB exists, where it is going and how it gets there.",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Purpose",
+              "body": "To build wealth in good faith."
+            },
+            {
+              "title": "Vision",
+              "body": "Wealth built in good faith."
+            },
+            {
+              "title": "Mission",
+              "body": "To make faith-guided finance available to those who believe wealth should be built in good faith."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "positioning",
+          "heading": "Positioning",
+          "body": "TIB makes it possible to build wealth in line with faith. That means intelligent financial tools, global opportunities and complete transparency that put the value back in people’s hands."
+        },
+        {
+          "type": "cards",
+          "id": "promise",
+          "heading": "Promise",
+          "body": "Two options, for review with TIB.",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Build your future, grounded in timeless principles.",
+              "body": "Speaks to the person and their long-term goals.",
+              "meta": "Option 1"
+            },
+            {
+              "title": "Financial possibilities grounded in timeless principles.",
+              "body": "Speaks to the range of what TIB makes possible.",
+              "meta": "Option 2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "territory",
+          "heading": "Territory",
+          "body": "Principled financial progress, or principled financial freedom. The space TIB owns in every piece of communication; the final word is to be chosen with TIB."
+        },
+        {
+          "type": "rules",
+          "id": "audience",
+          "heading": "Who we’re here for",
+          "body": "People who want to make more of their money, build wealth and pursue their ambitions without compromising their values. What unites them isn’t age, nationality or religion. Our first market is the UAE, where expatriates are around 88.5% of the population.",
+          "items": [
+            {
+              "title": "Long-term wealth builders",
+              "body": "Growing their wealth through Shariah-compliant ETFs, with clear information about holdings, costs, screening and risk."
+            },
+            {
+              "title": "Active investors",
+              "body": "Self-directed investors seeking global stocks, reliable execution, transparent fees and straightforward Shariah screening."
+            },
+            {
+              "title": "Goal-oriented savers",
+              "body": "Individuals and families looking for Murabaha savings plans with a clear expected profit, flexible options and transparent terms."
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "brand/story",
       "area": "brand",
       "section": "Brand story",
       "navLabel": "Brand story",
       "title": "Brand story",
-      "lead": "Tabadulat means exchange. We exist to make investing fair, clear and faithful to Islamic principles, so that more people can grow their wealth with a clear conscience.",
+      "lead": "TIB stands for The Islamic Brokerage: one place for all your investments and savings, wherever you are on your financial journey.",
       "hero": {
         "type": "image",
         "src": "assets/hero/brand-story.jpg",
@@ -3115,65 +3211,89 @@
       },
       "blocks": [
         {
-          "type": "statement",
-          "id": "promise",
-          "text": "Fair finance. Finally.",
-          "arabic": "مالٌ عادل أخيراً.",
-          "caption": "Our promise, in both languages."
-        },
-        {
           "type": "rules",
-          "id": "values",
-          "heading": "What we stand for",
-          "body": "Four values decide what we build and how we speak.",
-          "numbered": true,
+          "id": "name",
+          "heading": "Our name",
+          "body": "One consumer brand, with the company behind it.",
           "items": [
             {
-              "title": "Fair",
-              "body": "No interest, no hidden fees and the same price for everyone. If it is not fair, we do not offer it."
+              "title": "TIB",
+              "body": "The consumer brand. Always three capitals, never TIBB or TAIB. It stays in Latin letters in Arabic copy."
             },
             {
-              "title": "Clear",
-              "body": "We explain before we sell. Every product says what it is, what it costs and why it is halal."
+              "title": "The Islamic Brokerage",
+              "body": "What TIB stands for. Use it as the descriptor, after the name or under the lockup."
             },
             {
-              "title": "Faithful",
-              "body": "Every product is screened against Sharia principles, and we show who screened it."
-            },
-            {
-              "title": "Calm",
-              "body": "Investing is a long journey. We celebrate steady habits, not excitement."
+              "title": "TIB by Tabadulat",
+              "body": "For corporate and B2B materials. Tabadulat, meaning exchange, is the company and the infrastructure behind TIB."
             }
           ]
         },
         {
-          "type": "compare",
+          "type": "rules",
+          "id": "why",
+          "heading": "Why people choose TIB",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Simplicity",
+              "body": "Everything you need, in one place."
+            },
+            {
+              "title": "Intelligence",
+              "body": "Expert insights, made accessible."
+            },
+            {
+              "title": "Value",
+              "body": "Do more with your money."
+            },
+            {
+              "title": "Opportunity",
+              "body": "More ways to build wealth, globally."
+            },
+            {
+              "title": "Principles",
+              "body": "Stay true to your values."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "principle",
+          "heading": "Shariah through proof, not decoration",
+          "body": "Shariah compliance is shown through transparent screening, governance, product design and evidence, never through decorative cultural or religious references. This guides the brand, the product and every piece of communication."
+        },
+        {
+          "type": "rules",
           "id": "personality",
           "heading": "Personality",
-          "body": "How TIB feels, and the line we never cross.",
-          "left": "We are",
-          "right": "We are not",
-          "rows": [
-            [
-              "Confident",
-              "Arrogant"
-            ],
-            [
-              "Warm",
-              "Casual"
-            ],
-            [
-              "Expert",
-              "Technical"
-            ],
-            [
-              "Premium",
-              "Exclusive"
-            ],
-            [
-              "Respectful of faith",
-              "Preachy"
-            ]
+          "body": "How we want to be perceived: comfortable alongside established banks and global asset managers, with a distinctive, contemporary identity.",
+          "items": [
+            {
+              "title": "Confident",
+              "body": "We know our subject and speak with conviction. Never arrogant or intimidating."
+            },
+            {
+              "title": "Human",
+              "body": "Approachable, warm and relatable. We speak to people as individuals, not financial experts."
+            },
+            {
+              "title": "Clear",
+              "body": "We make complex financial information easy to understand, without jargon."
+            },
+            {
+              "title": "Forward-thinking",
+              "body": "Modern, ambitious and intelligent. Modern, never trend-driven."
+            },
+            {
+              "title": "Trustworthy",
+              "body": "Dependable and consistent. We take people’s money seriously and are built for permanence."
+            },
+            {
+              "title": "Principled",
+              "body": "We hold ourselves to clear rules and explain them openly. Premium in our standards, never exclusive in who we serve."
+            }
           ]
         }
       ]
@@ -3184,7 +3304,7 @@
       "section": "Voice and tone",
       "navLabel": "Voice and tone",
       "title": "Voice and tone",
-      "lead": "One voice in two languages: calm, clear and quietly confident. The tone shifts with the moment; the voice never does.",
+      "lead": "We speak with honesty, confidence and clarity. We say what we mean, back up what we say and never promise what we can’t deliver.",
       "blocks": [
         {
           "type": "rules",
@@ -3192,20 +3312,28 @@
           "heading": "Our voice",
           "items": [
             {
-              "title": "Plain words",
-              "body": "Short sentences and everyday words. If a term is needed, we explain it once, in context."
+              "title": "Honest, not misleading",
+              "body": "We’re transparent about costs, risks and benefits. We back up our claims and don’t hide behind the small print."
             },
             {
-              "title": "Honest about risk",
-              "body": "We never promise returns. Risk is said as clearly as reward, at the same size."
+              "title": "Warm, not overly casual",
+              "body": "Human, approachable and encouraging, with the credibility people expect from a financial platform."
             },
             {
-              "title": "Respectful of faith",
-              "body": "We speak about Sharia with care and precision, and we name the scholars behind our screening."
+              "title": "Clear, not complicated",
+              "body": "Straightforward language. We explain financial concepts simply and avoid jargon."
             },
             {
-              "title": "Bilingual by design",
-              "body": "Arabic is written, not translated. Each language finds its own natural phrasing for the same idea."
+              "title": "Optimistic, not unrealistic",
+              "body": "We focus on possibilities and ambitions, while staying honest about risks and outcomes."
+            },
+            {
+              "title": "Inclusive, not exclusive",
+              "body": "We make our principles clear without assuming everyone shares the same reasons for being here."
+            },
+            {
+              "title": "Confident, not arrogant",
+              "body": "We speak with authority and conviction, without exaggerating or talking down to people."
             }
           ]
         },
@@ -3217,25 +3345,65 @@
           "right": "We don’t say",
           "rows": [
             [
-              "Sharia-screened by our scholars",
-              "100% halal guaranteed"
+              "0% commission on US stock and ETF trades",
+              "Zero commission, free"
             ],
             [
-              "Your investment can go down as well as up",
-              "Risk-free returns"
+              "No TIB fees on deposits and withdrawals",
+              "Instant (only open banking and card top-ups are)"
             ],
             [
-              "Invest monthly from AED 50",
-              "Get rich fast"
+              "Murabaha savings plans",
+              "Deposits"
             ],
             [
-              "No interest, ever",
-              "Free money"
+              "Expected profit of up to [x]%, T&Cs apply",
+              "Interest, guaranteed returns"
             ],
             [
-              "Here is what moved and why",
-              "You won’t believe what happened"
+              "Every stock shows its Shariah status and screening date",
+              "100% halal, guaranteed"
+            ],
+            [
+              "Payments and everyday banking: coming soon",
+              "Available now"
+            ],
+            [
+              "Shariah",
+              "Shariah, Shari’ah"
             ]
+          ],
+          "body": "Our word bonfire: what we say, and what goes on the fire."
+        },
+        {
+          "type": "rules",
+          "id": "writing",
+          "heading": "Writing rules",
+          "items": [
+            {
+              "title": "Sentence case",
+              "body": "For headlines, buttons and navigation: “Start investing”, not “Start Investing”."
+            },
+            {
+              "title": "Short and active",
+              "body": "One idea per sentence. Talk to “you”, speak as “we”."
+            },
+            {
+              "title": "Numbers as numerals",
+              "body": "“3 ways to save”, “0%”. No space before %. AED 1,000. Dates as 25 November 2026."
+            },
+            {
+              "title": "Explain on first use",
+              "body": "Murabaha, sukuk, zakat and purification get a plain-English line the first time."
+            },
+            {
+              "title": "No hype",
+              "body": "No exclamation marks, no emojis and no superlatives we can’t prove, like “best” or “cheapest”."
+            },
+            {
+              "title": "Arabic, written natively",
+              "body": "Arabic copy is written by a native writer, never translated from English, with the same voice and claims rules."
+            }
           ]
         },
         {
@@ -3273,8 +3441,8 @@
       ],
       "hero": {
         "type": "image",
-        "src": "assets/hero/brand-voice-and-tone.jpg",
-        "alt": "Fair finance. Finally. set large in Gold, with the Arabic line"
+        "src": "assets/hero/brand-voice-and-tone-v2.jpg",
+        "alt": "Trade. Invest. Build. set large in Gold on Deep Green"
       }
     },
     {
@@ -3288,9 +3456,8 @@
         {
           "type": "statement",
           "id": "tagline",
-          "text": "Fair finance. Finally.",
-          "arabic": "مالٌ عادل أخيراً.",
-          "caption": "Tagline. Use it once per piece, never with another line."
+          "text": "Trade. Invest. Build.",
+          "caption": "Our line. Use it once per piece, never with another line."
         },
         {
           "type": "rules",
@@ -3299,15 +3466,15 @@
           "items": [
             {
               "title": "One line",
-              "body": "TIB is the Islamic brokerage that makes investing fair, clear and halal."
+              "body": "TIB makes it possible to build wealth in line with faith."
             },
             {
               "title": "Short",
-              "body": "Tabadulat Islamic Brokerage (TIB) lets anyone invest in Sharia-screened stocks and ETFs, with no interest, clear fees and plain explanations, in Arabic and English."
+              "body": "TIB, The Islamic Brokerage, is one place for all your investments and savings, wherever you are on your financial journey."
             },
             {
               "title": "Long",
-              "body": "Tabadulat means exchange. TIB was created so that people who care about Islamic principles never have to choose between their faith and their future. Every asset is screened by Sharia scholars, every fee is shown upfront, and every decision is explained in plain words. Investing should be fair, and now it is."
+              "body": "TIB makes it possible to build wealth in line with faith. That means intelligent financial tools, global opportunities and complete transparency that put the value back in people’s hands. Invest in global stocks and ETFs, save with Murabaha savings plans, and see the Shariah status of everything you hold. TIB is built by Tabadulat."
             }
           ]
         },
@@ -3315,37 +3482,68 @@
           "type": "cards",
           "id": "key-messages",
           "heading": "Key messages",
-          "body": "Three messages, each with the proof that makes it true.",
-          "columns": 3,
+          "body": "What we prove, and the question each one answers.",
+          "columns": 2,
           "items": [
             {
-              "title": "Halal you can check",
-              "body": "Every asset is screened against Sharia principles, and we show who screened it and when.",
-              "meta": "Proof · screening mark on every asset"
+              "title": "Fairness",
+              "body": "Am I getting good value? 0% commission on US stock and ETF trades. No TIB fees on deposits and withdrawals. Murabaha savings plans with an expected profit of up to [x]%, T&Cs apply.",
+              "meta": "Proof · fees and terms shown upfront"
             },
             {
-              "title": "Fair from the first dirham",
-              "body": "No interest, clear fees and the same price for everyone.",
-              "meta": "Proof · fees shown before every order"
-            },
-            {
-              "title": "Explained, not sold",
-              "body": "Briefings and lessons explain what moved and why, without pressure.",
-              "meta": "Proof · AI briefing and Learn"
+              "title": "Completeness",
+              "body": "Can I manage more of my financial life in one place? Invest in stocks, ETFs and global markets. Save with Murabaha savings plans. Advanced stock analysis and AI insights. Payments, everyday banking and spending coming soon.",
+              "meta": "Proof · one app for investing and saving"
             }
+          ]
+        },
+        {
+          "type": "table",
+          "id": "guardrails",
+          "heading": "Claims guardrails",
+          "body": "These apply to the app, marketing and every template.",
+          "columns": [
+            "Topic",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Shariah status",
+              "Every stock and ETF shows a Shariah status badge with its screening date."
+            ],
+            [
+              "Prices",
+              "Show a delayed-price label and an “as of” date and time."
+            ],
+            [
+              "Regulator",
+              "No FSRA logo, and nothing that implies regulator endorsement."
+            ],
+            [
+              "FX",
+              "No “competitive FX rates” until Product confirms the FX position."
+            ],
+            [
+              "Coming soon",
+              "Everyday banking, payments and spending appear only as “coming soon”."
+            ],
+            [
+              "Risk",
+              "Every template has a fixed space for “Capital at risk. Not investment advice.”, never smaller than the main claim."
+            ]
           ]
         },
         {
           "type": "text",
           "id": "status",
           "heading": "Status",
-          "body": "This copy is a draft for review by the TIB brand, compliance and Sharia teams."
+          "body": "Draft for review by the TIB brand, compliance and Shariah teams. Figures marked [x] are to be confirmed by Product."
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/hero/brand-messaging.jpg",
-        "alt": "Symbol, tagline and Arabic line on Mahogany"
+        "src": "assets/hero/brand-messaging-v2.jpg",
+        "alt": "The sail with Trade. Invest. Build. in Cream on Mahogany"
       }
     },
     {
@@ -3450,7 +3648,7 @@
       "section": "Approvals",
       "navLabel": "Approvals",
       "title": "Approvals",
-      "lead": "Anything that leaves TIB passes through the same short path. Financial promotions also need compliance, and anything that talks about Sharia needs the Sharia team.",
+      "lead": "Anything that leaves TIB passes through the same short path. Financial promotions also need compliance, and anything that talks about Shariah needs the Shariah team.",
       "blocks": [
         {
           "type": "rules",
@@ -3471,7 +3669,7 @@
               "body": "The brand team checks logo, colour, type and voice."
             },
             {
-              "title": "Sharia review",
+              "title": "Shariah review",
               "body": "Needed whenever a piece talks about halal, screening or Islamic principles."
             },
             {
@@ -3696,7 +3894,7 @@
             },
             {
               "q": "Who approves a piece that mentions halal?",
-              "a": "The Sharia team, after the brand review. See Approvals."
+              "a": "The Shariah team, after the brand review. See Approvals."
             }
           ]
         },
