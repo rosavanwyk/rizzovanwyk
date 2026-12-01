@@ -57,52 +57,13 @@
   "navigation": [
     {
       "area": "brand",
-      "section": "Who we are",
+      "section": "Positioning",
       "pages": [
-        "brand/who-we-are"
-      ],
-      "group": "Brand"
-    },
-    {
-      "area": "brand",
-      "section": "Brand story",
-      "pages": [
-        "brand/story"
-      ],
-      "group": "Brand"
-    },
-    {
-      "area": "brand",
-      "section": "Messaging",
-      "pages": [
-        "brand/messaging"
-      ],
-      "group": "Brand"
-    },
-    {
-      "area": "brand",
-      "section": "Voice and tone",
-      "pages": [
+        "brand/who-we-are",
+        "brand/story",
+        "brand/messaging",
         "brand/voice-and-tone"
-      ],
-      "group": "Brand"
-    },
-    {
-      "section": "Logo",
-      "pages": [
-        "logo/tib-lockup",
-        "logo/symbol"
-      ],
-      "area": "brand",
-      "group": "Identity"
-    },
-    {
-      "section": "Color",
-      "pages": [
-        "color"
-      ],
-      "area": "brand",
-      "group": "Identity"
+      ]
     },
     {
       "section": "Typography",
@@ -112,7 +73,24 @@
         "typography/type-scale"
       ],
       "area": "brand",
-      "group": "Identity"
+      "group": "Brand foundations"
+    },
+    {
+      "section": "Color",
+      "pages": [
+        "color"
+      ],
+      "area": "brand",
+      "group": "Brand foundations"
+    },
+    {
+      "section": "Logo",
+      "pages": [
+        "logo/tib-lockup",
+        "logo/symbol"
+      ],
+      "area": "brand",
+      "group": "Brand foundations"
     },
     {
       "area": "brand",
@@ -120,7 +98,7 @@
       "pages": [
         "patterns"
       ],
-      "group": "Identity"
+      "group": "Brand foundations"
     },
     {
       "section": "Photography",
@@ -130,7 +108,7 @@
         "photography/cultural-references"
       ],
       "area": "brand",
-      "group": "Identity"
+      "group": "Brand foundations"
     },
     {
       "section": "Iconography",
@@ -140,26 +118,38 @@
         "iconography/usage"
       ],
       "area": "brand",
-      "group": "Identity"
+      "group": "Brand foundations"
     },
     {
       "area": "brand",
-      "section": "Templates",
+      "section": "Social",
       "pages": [
-        "brand/templates"
+        "brand/social"
       ],
-      "group": "In use"
+      "group": "Brand applications"
     },
     {
-      "section": "UX",
-      "pages": [
-        "ux/principles",
-        "ux/layout",
-        "ux/components"
-      ],
       "area": "brand",
-      "comingSoon": true,
-      "group": "In use"
+      "section": "Print",
+      "pages": [
+        "brand/print"
+      ],
+      "group": "Brand applications"
+    },
+    {
+      "area": "brand",
+      "section": "Swag",
+      "pages": [],
+      "group": "Brand applications",
+      "comingSoon": true
+    },
+    {
+      "area": "brand",
+      "section": "Misc",
+      "pages": [
+        "brand/misc"
+      ],
+      "group": "Brand applications"
     },
     {
       "area": "resources",
@@ -181,6 +171,16 @@
       "pages": [
         "resources/help"
       ]
+    },
+    {
+      "section": "UX",
+      "pages": [
+        "ux/principles",
+        "ux/layout",
+        "ux/components"
+      ],
+      "area": "product",
+      "comingSoon": true
     },
     {
       "area": "product",
@@ -209,13 +209,23 @@
       "pages": [
         "product/content-and-accessibility"
       ]
+    },
+    {
+      "section": "UX",
+      "pages": [
+        "ux/principles",
+        "ux/layout",
+        "ux/components"
+      ],
+      "area": "product",
+      "comingSoon": true
     }
   ],
   "pages": [
     {
       "slug": "brand/who-we-are",
       "area": "brand",
-      "section": "Who we are",
+      "section": "Positioning",
       "navLabel": "Who we are",
       "title": "Who we are",
       "lead": "The new generation of finance will be built on timeless principles that put fairness, transparency and responsible ways to spend and build wealth at the heart of everything.",
@@ -298,12 +308,18 @@
             }
           ]
         }
+      ],
+      "tabs": [
+        "brand/who-we-are",
+        "brand/story",
+        "brand/messaging",
+        "brand/voice-and-tone"
       ]
     },
     {
       "slug": "brand/story",
       "area": "brand",
-      "section": "Brand story",
+      "section": "Positioning",
       "navLabel": "Brand story",
       "title": "Brand story",
       "lead": "TIB stands for The Islamic Brokerage: one place for all your investments and savings, wherever you are on your financial journey.",
@@ -399,12 +415,18 @@
             }
           ]
         }
+      ],
+      "tabs": [
+        "brand/who-we-are",
+        "brand/story",
+        "brand/messaging",
+        "brand/voice-and-tone"
       ]
     },
     {
       "slug": "brand/messaging",
       "area": "brand",
-      "section": "Messaging",
+      "section": "Positioning",
       "navLabel": "Messaging",
       "title": "Messaging",
       "lead": "Everything we say grows from one positioning: TIB makes it possible to build wealth in line with faith.",
@@ -506,12 +528,18 @@
         "type": "image",
         "src": "assets/hero/brand-messaging-v2.jpg",
         "alt": "The sail with Trade. Invest. Build. in Cream on Mahogany"
-      }
+      },
+      "tabs": [
+        "brand/who-we-are",
+        "brand/story",
+        "brand/messaging",
+        "brand/voice-and-tone"
+      ]
     },
     {
       "slug": "brand/voice-and-tone",
       "area": "brand",
-      "section": "Voice and tone",
+      "section": "Positioning",
       "navLabel": "Voice and tone",
       "title": "Voice and tone",
       "lead": "We speak with honesty, confidence and clarity. We say what we mean, back up what we say and never promise what we can’t deliver.",
@@ -653,453 +681,404 @@
         "type": "image",
         "src": "assets/hero/brand-voice-and-tone-v2.jpg",
         "alt": "Trade. Invest. Build. set large in Gold on Deep Green"
-      }
+      },
+      "tabs": [
+        "brand/who-we-are",
+        "brand/story",
+        "brand/messaging",
+        "brand/voice-and-tone"
+      ]
     },
     {
-      "slug": "logo/tib-lockup",
-      "section": "Logo",
-      "navLabel": "TIB lockup",
-      "title": "TIB lockup",
+      "slug": "typography/typeface",
+      "section": "Typography",
+      "navLabel": "Typeface",
+      "title": "Typeface",
       "tabs": [
-        "logo/tib-lockup",
-        "logo/symbol"
+        "typography/typeface",
+        "typography/type-basics",
+        "typography/type-scale"
       ],
-      "lead": "The lockup joins the sail, whose mast and boom form a T, with the TIB wordmark. It is our signature on everything we make: always the same drawing, the same spacing and one colour.",
+      "lead": "TIB speaks with three voices. Marcellus, a flared serif rooted in classical inscriptions, gives the brand its calm authority. Readex Pro carries everything people read in Latin, and Markazi Text, a contemporary Naskh, gives Arabic the same warmth and dignity.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/logo-tib-lockup.jpg",
-        "alt": "TIB lockup in Gold on Deep Green"
+        "src": "assets/hero/typography-typeface.jpg",
+        "alt": "Aa in Marcellus and أب in Markazi Text, cropped large"
       },
       "blocks": [
         {
-          "type": "logo-tiles",
-          "id": "the-lockup",
-          "heading": "The lockup",
-          "body": "Symbol and wordmark share one height and one baseline. Use the positive lockup on light backgrounds and the reversed lockup on dark ones. Never redraw, re-space or retype it.",
-          "columns": 2,
-          "height": 360,
-          "logoHeight": 88,
-          "items": [
+          "type": "text",
+          "id": "our-typefaces",
+          "heading": "Our typefaces",
+          "body": "Marcellus is used for display only: headlines, titles and short statements. Readex Pro does the work of reading in Latin: body text, interface and data. Markazi Text sets every line of Arabic, from headlines to body. Three families, three jobs, never swapped."
+        },
+        {
+          "type": "specimen-columns",
+          "id": "subfamilies",
+          "heading": "Subfamilies",
+          "body": "Readex Pro is a variable family with six named weights. Markazi Text has four weights for Arabic. Marcellus comes in one weight with a small-caps companion for labels.",
+          "columns": [
             {
-              "logo": "lockup",
-              "bg": "#F2EEE8",
-              "fg": "#051B0E",
-              "caption": "The TIB lockup"
+              "family": "Readex Pro",
+              "role": "Latin · Text",
+              "font": "readex",
+              "items": [
+                {
+                  "text": "Readex Pro ExtraLight",
+                  "weight": 200
+                },
+                {
+                  "text": "Readex Pro Light",
+                  "weight": 300
+                },
+                {
+                  "text": "Readex Pro Regular",
+                  "weight": 400
+                },
+                {
+                  "text": "Readex Pro Medium",
+                  "weight": 500
+                },
+                {
+                  "text": "Readex Pro SemiBold",
+                  "weight": 600
+                },
+                {
+                  "text": "Readex Pro Bold",
+                  "weight": 700
+                }
+              ]
             },
             {
-              "logo": "lockup",
-              "bg": "#051B0E",
-              "fg": "#D2C5B5",
-              "caption": "Reversed TIB lockup"
+              "family": "Markazi Text",
+              "role": "Arabic · Display and text",
+              "font": "markazi",
+              "dir": "rtl",
+              "items": [
+                {
+                  "text": "مركزي عادي",
+                  "weight": 400
+                },
+                {
+                  "text": "مركزي متوسط",
+                  "weight": 500
+                },
+                {
+                  "text": "مركزي شبه عريض",
+                  "weight": 600
+                },
+                {
+                  "text": "مركزي عريض",
+                  "weight": 700
+                }
+              ]
+            },
+            {
+              "family": "Marcellus",
+              "role": "Latin · Display",
+              "font": "marcellus",
+              "items": [
+                {
+                  "text": "Marcellus Regular"
+                },
+                {
+                  "text": "Aa Bb Cc Dd Ee"
+                },
+                {
+                  "text": "0123456789"
+                },
+                {
+                  "text": "& ? ! @ % €"
+                }
+              ]
+            },
+            {
+              "family": "Marcellus SC",
+              "role": "Latin · Labels",
+              "font": "marcellus-sc",
+              "items": [
+                {
+                  "text": "Marcellus SC Regular"
+                },
+                {
+                  "text": "Halal · screened"
+                },
+                {
+                  "text": "Trade. Invest. Build."
+                },
+                {
+                  "text": "Since 2026"
+                }
+              ]
             }
           ]
         },
         {
-          "type": "logo-tiles",
-          "id": "versions",
-          "subheading": "Full name and Arabic lockups",
-          "columns": 2,
-          "height": 220,
-          "logoHeight": 56,
+          "type": "type-tester",
+          "id": "type-tester",
+          "heading": "Type tester",
+          "body": "Try the families at real sizes. Readex Pro and Markazi Text are paired by size and weight, so a line in either script feels the same.",
+          "latin": "Invest with a clear conscience. Halal portfolios, explained in plain words.",
+          "arabic": "استثمر بضميرٍ مرتاح. محافظ حلال نشرحها بكلمات بسيطة.",
+          "pangram": "The quick brown fox jumps over the lazy dog  0123456789",
+          "caption": "Latin: Readex Pro Regular at 64 px. Arabic: Markazi Text Regular at 56 px."
+        },
+        {
+          "type": "feature-cards",
+          "id": "typeface-features",
+          "heading": "Typeface features",
+          "body": "Both families are open source and built for screens. A few features do most of the work in TIB layouts.",
           "items": [
             {
-              "logo": "lockup-fullname",
-              "bg": "#ECE5D8",
-              "fg": "#051B0E",
-              "caption": "Full name · formal and legal use"
+              "sample": "1,234.50",
+              "font": "readex",
+              "weight": 500,
+              "title": "Tabular figures",
+              "body": "Balances and returns line up in tables."
             },
             {
-              "logo": "lockup-arabic",
-              "bg": "#ECE5D8",
-              "fg": "#051B0E",
-              "caption": "Arabic lockup · Arabic-first layouts",
-              "logoHeight": 72
+              "sample": "Aa",
+              "font": "readex",
+              "weight": 200,
+              "title": "Variable weight",
+              "body": "One axis from 200 to 700 for fine hierarchy."
+            },
+            {
+              "sample": "Aa <ar>أب</ar>",
+              "font": "readex",
+              "weight": 600,
+              "title": "Arabic pairing",
+              "body": "Markazi Text sets Arabic next to Readex Pro."
+            },
+            {
+              "sample": "Halal",
+              "font": "marcellus-sc",
+              "title": "Small caps labels",
+              "body": "Marcellus SC, tracked +80, for short labels."
+            }
+          ]
+        },
+        {
+          "type": "lists",
+          "id": "language-support",
+          "heading": "Language support",
+          "body": "Readex Pro covers Latin, Latin Extended and Vietnamese. Markazi Text covers Arabic and Latin and sets every Arabic line. Marcellus and Marcellus SC cover Latin and Latin Extended for display.",
+          "columns": [
+            {
+              "title": "Readex Pro",
+              "items": [
+                "Latin",
+                "Latin Extended",
+                "Vietnamese"
+              ]
+            },
+            {
+              "title": "Marcellus · Marcellus SC",
+              "items": [
+                "Latin",
+                "Latin Extended"
+              ]
+            },
+            {
+              "title": "Markazi Text",
+              "items": [
+                "Arabic",
+                "Latin"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "buttons",
+          "id": "where-to-get-them",
+          "heading": "Where to get them",
+          "body": "All four families are free and open source under the SIL Open Font License 1.1. Download them from Google Fonts for print, web and app work. Product teams load them from the app bundle, never from a CDN.",
+          "items": [
+            {
+              "label": "Readex Pro on Google Fonts",
+              "href": "https://fonts.google.com/specimen/Readex+Pro"
+            },
+            {
+              "label": "Marcellus on Google Fonts",
+              "href": "https://fonts.google.com/specimen/Marcellus"
+            },
+            {
+              "label": "Marcellus SC on Google Fonts",
+              "href": "https://fonts.google.com/specimen/Marcellus+SC"
+            },
+            {
+              "label": "Markazi Text on Google Fonts",
+              "href": "https://fonts.google.com/specimen/Markazi+Text"
             }
           ]
         },
         {
           "type": "text",
-          "id": "legal-requirements",
-          "heading": "Legal requirements",
-          "body": "The TIB name, symbol and lockup are trademarks of Tabadulat Islamic Brokerage. Always use the master artwork from the brand library; add a registration mark only once registration is granted in that market."
+          "id": "licenses",
+          "heading": "Open-source licenses",
+          "body": "The SIL Open Font License lets us use, embed and redistribute the fonts. It does not allow selling the font files on their own."
         },
         {
-          "type": "logo-tiles",
-          "id": "color",
-          "heading": "Color",
-          "body": "The lockup is always one colour, taken from the core palette. Deep Green, Night Plum and Gold are the signatures; Sand and Cream reverse them on dark fields.",
-          "subheading": "Positive logo",
-          "columns": 4,
-          "height": 180,
-          "logoHeight": 48,
-          "items": [
-            {
-              "logo": "lockup",
-              "bg": "#F2EEE8",
-              "fg": "#051B0E",
-              "caption": "Deep Green on Cream"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#F2EEE8",
-              "fg": "#2F2141",
-              "caption": "Night Plum on Cream"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#F2EEE8",
-              "fg": "#886835",
-              "caption": "Gold on Cream"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#F2EEE8",
-              "fg": "#4E3A67",
-              "caption": "Plum 70 on Cream"
-            }
-          ]
-        },
-        {
-          "type": "logo-tiles",
-          "id": "color-reversed",
-          "subheading": "Reversed logo",
-          "columns": 4,
-          "height": 180,
-          "logoHeight": 48,
-          "items": [
-            {
-              "logo": "lockup",
-              "bg": "#452311",
-              "fg": "#886835",
-              "caption": "Gold on Ochre 100"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#0F3820",
-              "fg": "#886835",
-              "caption": "Gold on Green 70"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#051B0E",
-              "fg": "#886835",
-              "caption": "Gold on Deep Green"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#2F2141",
-              "fg": "#886835",
-              "caption": "Gold on Night Plum"
-            }
-          ]
-        },
-        {
-          "type": "logo-tiles",
-          "id": "background-colors",
-          "heading": "Background colors",
-          "body": "Any background from the palette works if there are at least five steps between logo and background. When in doubt, use Deep Green or Cream.",
-          "subheading": "Positive logo",
-          "columns": 4,
-          "height": 160,
-          "logoHeight": 44,
-          "items": [
-            {
-              "logo": "lockup",
-              "bg": "#C5DACD",
-              "fg": "#051B0E",
-              "caption": "Deep Green on Green 10"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#D2C5B5",
-              "fg": "#051B0E",
-              "caption": "Deep Green on Sand"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#C7AA7E",
-              "fg": "#051B0E",
-              "caption": "Deep Green on Gold 30"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#C1B3D3",
-              "fg": "#2F2141",
-              "caption": "Night Plum on Plum 30"
-            }
-          ]
-        },
-        {
-          "type": "logo-tiles",
-          "id": "background-reversed",
-          "subheading": "Reversed logo",
-          "columns": 4,
-          "height": 160,
-          "logoHeight": 44,
-          "items": [
-            {
-              "logo": "lockup",
-              "bg": "#0F3820",
-              "fg": "#886835",
-              "caption": "Gold on Green 70"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#452311",
-              "fg": "#D2C5B5",
-              "caption": "Sand on Ochre 100"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#6A4C1A",
-              "fg": "#D2C5B5",
-              "caption": "Sand on Gold 70"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#4E3A67",
-              "fg": "#D2C5B5",
-              "caption": "Sand on Plum 70"
-            }
-          ]
-        },
-        {
-          "type": "logo-tiles",
-          "id": "colors-to-avoid",
-          "subheading": "Colors to avoid",
-          "columns": 4,
-          "height": 120,
-          "logoHeight": 36,
-          "verdict": "dont",
-          "items": [
-            {
-              "logo": "lockup",
-              "bg": "#D2C5B5",
-              "fg": "#C5DACD",
-              "caption": "Green 10 on Sand"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#0F3820",
-              "fg": "#673B24",
-              "caption": "Ochre 70 on Green 70"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#051B0E",
-              "fg": "#2F2141",
-              "caption": "Night Plum on Deep Green"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#886835",
-              "fg": "#78654D",
-              "caption": "Sand 70 on Gold"
-            }
-          ]
-        },
-        {
-          "type": "clear-space",
-          "id": "usage",
-          "heading": "Usage",
-          "body": "Clear space equals x, the height of the boom: about a third of the logo height. Nothing enters it, not even photography edges or text.",
-          "caption": "x = height of the boom ≈ 7.6u, about a third of H (u = H / 24)",
-          "side": [
-            {
-              "title": "Alignment",
-              "body": "Align the lockup to the left margin of the grid, never centre it in body layouts. On covers and app icons it may be centred."
-            }
-          ],
-          "tableTitle": "Scale relationships",
-          "table": [
-            [
-              "Digital lockup",
-              "24 px"
-            ],
-            [
-              "Digital symbol",
-              "16 px"
-            ],
-            [
-              "Print lockup",
-              "6 mm"
-            ],
-            [
-              "Print symbol",
-              "4 mm"
-            ]
-          ],
-          "tableCaption": "Minimum heights. Below these, use the symbol alone."
-        },
-        {
-          "type": "do-dont",
-          "id": "usage-on-photography",
-          "heading": "Usage on photography",
-          "body": "Place the lockup in the calmest, darkest area of the image, in Sand or Cream. Keep clear space from faces and from the frame edge.",
-          "items": [
-            {
-              "src": "assets/photo-hijab-wide.jpg",
-              "do": true,
-              "caption": "lockup in a quiet, dark area with full clear space",
-              "logo": {
-                "fg": "#D2C5B5",
-                "position": "bottom-left"
-              }
-            },
-            {
-              "src": "assets/photo-bangs.jpg",
-              "do": false,
-              "caption": "lockup over a face or a busy, light area",
-              "logo": {
-                "fg": "#A79885",
-                "position": "top-center"
-              }
-            }
-          ]
-        },
-        {
-          "type": "misuse",
-          "id": "things-to-avoid",
-          "heading": "Things to avoid",
-          "body": "Protect the lockup. Use the supplied files and never alter them.",
-          "items": [
-            {
-              "effect": "stretch",
-              "label": "stretch or squash"
-            },
-            {
-              "effect": "rotate",
-              "label": "rotate"
-            },
-            {
-              "effect": "recolour",
-              "label": "change colours"
-            },
-            {
-              "effect": "shadow",
-              "label": "add effects"
-            },
-            {
-              "effect": "outline",
-              "label": "outline"
-            },
-            {
-              "effect": "respace",
-              "label": "re-space the wordmark"
-            },
-            {
-              "effect": "retype",
-              "label": "retype in another font"
-            },
-            {
-              "effect": "rebuild",
-              "label": "rebuild with other parts"
-            }
-          ]
-        },
-        {
-          "type": "resources",
-          "id": "resources",
-          "heading": "Resources",
-          "body": "Master artwork: lockup, full name, Arabic lockup and symbol in SVG, PDF and PNG, positive and reversed."
+          "type": "text",
+          "id": "feedback",
+          "heading": "Feedback and questions",
+          "body": "Missing a weight, a glyph or a language? Talk to the TIB brand team before using a substitute font."
         }
       ],
       "area": "brand"
     },
     {
-      "slug": "logo/symbol",
-      "section": "Logo",
-      "navLabel": "Symbol",
-      "title": "Symbol",
+      "slug": "typography/type-basics",
+      "section": "Typography",
+      "navLabel": "Type basics",
+      "title": "Type basics",
       "tabs": [
-        "logo/tib-lockup",
-        "logo/symbol"
+        "typography/typeface",
+        "typography/type-basics",
+        "typography/type-scale"
       ],
-      "lead": "The sail is our shortest signature. A mast and a boom form a T for TIB, and the curved sail suggests movement and exchange. Use it alone when the brand is already clear.",
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/logo-symbol.jpg",
-        "alt": "The sail symbol in Deep Green on Bronze"
-      },
+      "lead": "A few rules keep every layout calm and consistent, in both scripts.",
       "blocks": [
         {
-          "type": "construction",
-          "id": "construction",
-          "heading": "Construction",
-          "body": "The symbol is drawn on a square grid of 24 modules. Every height in the brand, from clear space to the wordmark, is a multiple of the module u.",
-          "metrics": [
-            [
-              "Height",
-              "24u"
-            ],
-            [
-              "Width",
-              "26.3u"
-            ],
-            [
-              "Boom height (x)",
-              "7.6u"
-            ],
-            [
-              "Sail base",
-              "17.5u"
-            ]
-          ],
-          "caption": "Measured on the master artwork at H = 24u."
-        },
-        {
-          "type": "app-icon",
-          "id": "app-icon",
-          "heading": "App icon",
-          "body": "The app icon is the symbol in Sand on Deep Green, centred, at 50% of the icon height. No gradients, no outline, no wordmark.",
-          "sizes": [
-            256,
-            180,
-            120,
-            60
-          ],
-          "bg": "#051B0E",
-          "fg": "#D2C5B5"
-        },
-        {
-          "type": "avatar",
-          "id": "avatar",
-          "heading": "Avatar",
-          "body": "For social profiles and contacts, the symbol sits in Gold inside a circle. Use the Deep Green circle on plum surfaces and the Night Plum circle on green ones.",
-          "contexts": [
+          "type": "rules",
+          "id": "principles",
+          "heading": "Typesetting principles",
+          "numbered": true,
+          "items": [
             {
-              "src": "assets/avatar-on-plum.jpg",
-              "caption": "Deep Green avatar on Plum #291E37"
+              "title": "Sentence case",
+              "body": "Headlines and buttons use sentence case. Marcellus SC is reserved for short labels and is always tracked +80."
             },
             {
-              "src": "assets/avatar-on-green.jpg",
-              "caption": "Plum avatar on Deep Green #01170A"
-            }
-          ],
-          "variants": [
-            {
-              "circle": "#051B0E",
-              "symbol": "#886835"
+              "title": "Align to the start",
+              "body": "Latin aligns left, Arabic aligns right. Never centre long text; centre only short statements on covers."
             },
             {
-              "circle": "#291E37",
-              "symbol": "#886835"
+              "title": "One display line",
+              "body": "Use one Marcellus statement per page. Everything else is Readex Pro or Markazi Text, so the voice stays special."
+            },
+            {
+              "title": "Comfortable measure",
+              "body": "Keep 45–75 characters per line in Latin and 40–60 in Arabic. Body never goes below 16 px on screen or 9 pt in print."
+            },
+            {
+              "title": "Numbers are data",
+              "body": "Set figures in Readex Pro with tabular numerals. Use Medium or SemiBold for balances and returns."
+            },
+            {
+              "title": "Mirror, don’t mix",
+              "body": "In Arabic layouts mirror the whole grid. Do not mix both scripts in one line unless it is a name or a number."
             }
-          ],
-          "sizes": [
-            160,
-            96,
-            48
           ]
-        },
-        {
-          "type": "resources",
-          "id": "resources",
-          "heading": "Resources",
-          "body": "Master artwork: lockup, full name, Arabic lockup and symbol in SVG, PDF and PNG, positive and reversed. Ask the TIB brand team for the latest files."
         }
       ],
-      "area": "brand"
+      "area": "brand",
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/typography-type-basics.jpg",
+        "alt": "A paragraph in Readex Pro and Markazi Text set on a 56 px rhythm"
+      }
+    },
+    {
+      "slug": "typography/type-scale",
+      "section": "Typography",
+      "navLabel": "Type scale",
+      "title": "Type scale",
+      "tabs": [
+        "typography/typeface",
+        "typography/type-basics",
+        "typography/type-scale"
+      ],
+      "lead": "One scale for product and brand. Product sizes come from the app; display sizes step up for marketing.",
+      "blocks": [
+        {
+          "type": "type-scale",
+          "id": "scale",
+          "rows": [
+            {
+              "token": "caption-01",
+              "spec": "12 / 16",
+              "family": "Readex Pro Regular",
+              "font": "readex",
+              "size": 12,
+              "lh": 16
+            },
+            {
+              "token": "label-01",
+              "spec": "12 / 16 · +80",
+              "family": "Marcellus SC",
+              "font": "marcellus-sc",
+              "size": 12,
+              "lh": 16,
+              "tracking": 0.08
+            },
+            {
+              "token": "body-compact-01",
+              "spec": "13 / 18",
+              "family": "Readex Pro Regular",
+              "font": "readex",
+              "size": 13,
+              "lh": 18
+            },
+            {
+              "token": "body-01",
+              "spec": "15 / 22",
+              "family": "Readex Pro Regular",
+              "font": "readex",
+              "size": 15,
+              "lh": 22
+            },
+            {
+              "token": "title-01",
+              "spec": "22 / 28",
+              "family": "Marcellus",
+              "font": "marcellus",
+              "size": 22,
+              "lh": 28
+            },
+            {
+              "token": "heading-01",
+              "spec": "32 / 40",
+              "family": "Readex Pro Regular",
+              "font": "readex",
+              "size": 32,
+              "lh": 40
+            },
+            {
+              "token": "display-01",
+              "spec": "48 / 56",
+              "family": "Marcellus",
+              "font": "marcellus",
+              "size": 48,
+              "lh": 56
+            },
+            {
+              "token": "display-02",
+              "spec": "72 / 80",
+              "family": "Marcellus",
+              "font": "marcellus",
+              "size": 72,
+              "lh": 80
+            },
+            {
+              "token": "display-03",
+              "spec": "112 / 112",
+              "family": "Marcellus",
+              "font": "marcellus",
+              "size": 112,
+              "lh": 112
+            }
+          ],
+          "note": "Arabic lines use Markazi Text on the same tokens: title and display in Markazi Text Medium, body and captions in Markazi Text Regular."
+        }
+      ],
+      "area": "brand",
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/typography-type-scale.jpg",
+        "alt": "Aa in Marcellus at decreasing sizes, cropped, on Mahogany"
+      },
+      "firstGap": 32
     },
     {
       "slug": "color",
@@ -1568,395 +1547,450 @@
       "area": "brand"
     },
     {
-      "slug": "typography/typeface",
-      "section": "Typography",
-      "navLabel": "Typeface",
-      "title": "Typeface",
+      "slug": "logo/tib-lockup",
+      "section": "Logo",
+      "navLabel": "TIB lockup",
+      "title": "TIB lockup",
       "tabs": [
-        "typography/typeface",
-        "typography/type-basics",
-        "typography/type-scale"
+        "logo/tib-lockup",
+        "logo/symbol"
       ],
-      "lead": "TIB speaks with three voices. Marcellus, a flared serif rooted in classical inscriptions, gives the brand its calm authority. Readex Pro carries everything people read in Latin, and Markazi Text, a contemporary Naskh, gives Arabic the same warmth and dignity.",
+      "lead": "The lockup joins the sail, whose mast and boom form a T, with the TIB wordmark. It is our signature on everything we make: always the same drawing, the same spacing and one colour.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/typography-typeface.jpg",
-        "alt": "Aa in Marcellus and أب in Markazi Text, cropped large"
+        "src": "assets/hero/logo-tib-lockup.jpg",
+        "alt": "TIB lockup in Gold on Deep Green"
       },
       "blocks": [
         {
-          "type": "text",
-          "id": "our-typefaces",
-          "heading": "Our typefaces",
-          "body": "Marcellus is used for display only: headlines, titles and short statements. Readex Pro does the work of reading in Latin: body text, interface and data. Markazi Text sets every line of Arabic, from headlines to body. Three families, three jobs, never swapped."
-        },
-        {
-          "type": "specimen-columns",
-          "id": "subfamilies",
-          "heading": "Subfamilies",
-          "body": "Readex Pro is a variable family with six named weights. Markazi Text has four weights for Arabic. Marcellus comes in one weight with a small-caps companion for labels.",
-          "columns": [
-            {
-              "family": "Readex Pro",
-              "role": "Latin · Text",
-              "font": "readex",
-              "items": [
-                {
-                  "text": "Readex Pro ExtraLight",
-                  "weight": 200
-                },
-                {
-                  "text": "Readex Pro Light",
-                  "weight": 300
-                },
-                {
-                  "text": "Readex Pro Regular",
-                  "weight": 400
-                },
-                {
-                  "text": "Readex Pro Medium",
-                  "weight": 500
-                },
-                {
-                  "text": "Readex Pro SemiBold",
-                  "weight": 600
-                },
-                {
-                  "text": "Readex Pro Bold",
-                  "weight": 700
-                }
-              ]
-            },
-            {
-              "family": "Markazi Text",
-              "role": "Arabic · Display and text",
-              "font": "markazi",
-              "dir": "rtl",
-              "items": [
-                {
-                  "text": "مركزي عادي",
-                  "weight": 400
-                },
-                {
-                  "text": "مركزي متوسط",
-                  "weight": 500
-                },
-                {
-                  "text": "مركزي شبه عريض",
-                  "weight": 600
-                },
-                {
-                  "text": "مركزي عريض",
-                  "weight": 700
-                }
-              ]
-            },
-            {
-              "family": "Marcellus",
-              "role": "Latin · Display",
-              "font": "marcellus",
-              "items": [
-                {
-                  "text": "Marcellus Regular"
-                },
-                {
-                  "text": "Aa Bb Cc Dd Ee"
-                },
-                {
-                  "text": "0123456789"
-                },
-                {
-                  "text": "& ? ! @ % €"
-                }
-              ]
-            },
-            {
-              "family": "Marcellus SC",
-              "role": "Latin · Labels",
-              "font": "marcellus-sc",
-              "items": [
-                {
-                  "text": "Marcellus SC Regular"
-                },
-                {
-                  "text": "Halal · screened"
-                },
-                {
-                  "text": "Trade. Invest. Build."
-                },
-                {
-                  "text": "Since 2026"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "type-tester",
-          "id": "type-tester",
-          "heading": "Type tester",
-          "body": "Try the families at real sizes. Readex Pro and Markazi Text are paired by size and weight, so a line in either script feels the same.",
-          "latin": "Invest with a clear conscience. Halal portfolios, explained in plain words.",
-          "arabic": "استثمر بضميرٍ مرتاح. محافظ حلال نشرحها بكلمات بسيطة.",
-          "pangram": "The quick brown fox jumps over the lazy dog  0123456789",
-          "caption": "Latin: Readex Pro Regular at 64 px. Arabic: Markazi Text Regular at 56 px."
-        },
-        {
-          "type": "feature-cards",
-          "id": "typeface-features",
-          "heading": "Typeface features",
-          "body": "Both families are open source and built for screens. A few features do most of the work in TIB layouts.",
+          "type": "logo-tiles",
+          "id": "the-lockup",
+          "heading": "The lockup",
+          "body": "Symbol and wordmark share one height and one baseline. Use the positive lockup on light backgrounds and the reversed lockup on dark ones. Never redraw, re-space or retype it.",
+          "columns": 2,
+          "height": 360,
+          "logoHeight": 88,
           "items": [
             {
-              "sample": "1,234.50",
-              "font": "readex",
-              "weight": 500,
-              "title": "Tabular figures",
-              "body": "Balances and returns line up in tables."
+              "logo": "lockup",
+              "bg": "#F2EEE8",
+              "fg": "#051B0E",
+              "caption": "The TIB lockup"
             },
             {
-              "sample": "Aa",
-              "font": "readex",
-              "weight": 200,
-              "title": "Variable weight",
-              "body": "One axis from 200 to 700 for fine hierarchy."
-            },
-            {
-              "sample": "Aa <ar>أب</ar>",
-              "font": "readex",
-              "weight": 600,
-              "title": "Arabic pairing",
-              "body": "Markazi Text sets Arabic next to Readex Pro."
-            },
-            {
-              "sample": "Halal",
-              "font": "marcellus-sc",
-              "title": "Small caps labels",
-              "body": "Marcellus SC, tracked +80, for short labels."
+              "logo": "lockup",
+              "bg": "#051B0E",
+              "fg": "#D2C5B5",
+              "caption": "Reversed TIB lockup"
             }
           ]
         },
         {
-          "type": "lists",
-          "id": "language-support",
-          "heading": "Language support",
-          "body": "Readex Pro covers Latin, Latin Extended and Vietnamese. Markazi Text covers Arabic and Latin and sets every Arabic line. Marcellus and Marcellus SC cover Latin and Latin Extended for display.",
-          "columns": [
-            {
-              "title": "Readex Pro",
-              "items": [
-                "Latin",
-                "Latin Extended",
-                "Vietnamese"
-              ]
-            },
-            {
-              "title": "Marcellus · Marcellus SC",
-              "items": [
-                "Latin",
-                "Latin Extended"
-              ]
-            },
-            {
-              "title": "Markazi Text",
-              "items": [
-                "Arabic",
-                "Latin"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "buttons",
-          "id": "where-to-get-them",
-          "heading": "Where to get them",
-          "body": "All four families are free and open source under the SIL Open Font License 1.1. Download them from Google Fonts for print, web and app work. Product teams load them from the app bundle, never from a CDN.",
+          "type": "logo-tiles",
+          "id": "versions",
+          "subheading": "Full name and Arabic lockups",
+          "columns": 2,
+          "height": 220,
+          "logoHeight": 56,
           "items": [
             {
-              "label": "Readex Pro on Google Fonts",
-              "href": "https://fonts.google.com/specimen/Readex+Pro"
+              "logo": "lockup-fullname",
+              "bg": "#ECE5D8",
+              "fg": "#051B0E",
+              "caption": "Full name · formal and legal use"
             },
             {
-              "label": "Marcellus on Google Fonts",
-              "href": "https://fonts.google.com/specimen/Marcellus"
-            },
-            {
-              "label": "Marcellus SC on Google Fonts",
-              "href": "https://fonts.google.com/specimen/Marcellus+SC"
-            },
-            {
-              "label": "Markazi Text on Google Fonts",
-              "href": "https://fonts.google.com/specimen/Markazi+Text"
+              "logo": "lockup-arabic",
+              "bg": "#ECE5D8",
+              "fg": "#051B0E",
+              "caption": "Arabic lockup · Arabic-first layouts",
+              "logoHeight": 72
             }
           ]
         },
         {
           "type": "text",
-          "id": "licenses",
-          "heading": "Open-source licenses",
-          "body": "The SIL Open Font License lets us use, embed and redistribute the fonts. It does not allow selling the font files on their own."
+          "id": "legal-requirements",
+          "heading": "Legal requirements",
+          "body": "The TIB name, symbol and lockup are trademarks of Tabadulat Islamic Brokerage. Always use the master artwork from the brand library; add a registration mark only once registration is granted in that market."
         },
         {
-          "type": "text",
-          "id": "feedback",
-          "heading": "Feedback and questions",
-          "body": "Missing a weight, a glyph or a language? Talk to the TIB brand team before using a substitute font."
+          "type": "logo-tiles",
+          "id": "color",
+          "heading": "Color",
+          "body": "The lockup is always one colour, taken from the core palette. Deep Green, Night Plum and Gold are the signatures; Sand and Cream reverse them on dark fields.",
+          "subheading": "Positive logo",
+          "columns": 4,
+          "height": 180,
+          "logoHeight": 48,
+          "items": [
+            {
+              "logo": "lockup",
+              "bg": "#F2EEE8",
+              "fg": "#051B0E",
+              "caption": "Deep Green on Cream"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#F2EEE8",
+              "fg": "#2F2141",
+              "caption": "Night Plum on Cream"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#F2EEE8",
+              "fg": "#886835",
+              "caption": "Gold on Cream"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#F2EEE8",
+              "fg": "#4E3A67",
+              "caption": "Plum 70 on Cream"
+            }
+          ]
+        },
+        {
+          "type": "logo-tiles",
+          "id": "color-reversed",
+          "subheading": "Reversed logo",
+          "columns": 4,
+          "height": 180,
+          "logoHeight": 48,
+          "items": [
+            {
+              "logo": "lockup",
+              "bg": "#452311",
+              "fg": "#886835",
+              "caption": "Gold on Ochre 100"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#0F3820",
+              "fg": "#886835",
+              "caption": "Gold on Green 70"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#051B0E",
+              "fg": "#886835",
+              "caption": "Gold on Deep Green"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#2F2141",
+              "fg": "#886835",
+              "caption": "Gold on Night Plum"
+            }
+          ]
+        },
+        {
+          "type": "logo-tiles",
+          "id": "background-colors",
+          "heading": "Background colors",
+          "body": "Any background from the palette works if there are at least five steps between logo and background. When in doubt, use Deep Green or Cream.",
+          "subheading": "Positive logo",
+          "columns": 4,
+          "height": 160,
+          "logoHeight": 44,
+          "items": [
+            {
+              "logo": "lockup",
+              "bg": "#C5DACD",
+              "fg": "#051B0E",
+              "caption": "Deep Green on Green 10"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#D2C5B5",
+              "fg": "#051B0E",
+              "caption": "Deep Green on Sand"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#C7AA7E",
+              "fg": "#051B0E",
+              "caption": "Deep Green on Gold 30"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#C1B3D3",
+              "fg": "#2F2141",
+              "caption": "Night Plum on Plum 30"
+            }
+          ]
+        },
+        {
+          "type": "logo-tiles",
+          "id": "background-reversed",
+          "subheading": "Reversed logo",
+          "columns": 4,
+          "height": 160,
+          "logoHeight": 44,
+          "items": [
+            {
+              "logo": "lockup",
+              "bg": "#0F3820",
+              "fg": "#886835",
+              "caption": "Gold on Green 70"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#452311",
+              "fg": "#D2C5B5",
+              "caption": "Sand on Ochre 100"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#6A4C1A",
+              "fg": "#D2C5B5",
+              "caption": "Sand on Gold 70"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#4E3A67",
+              "fg": "#D2C5B5",
+              "caption": "Sand on Plum 70"
+            }
+          ]
+        },
+        {
+          "type": "logo-tiles",
+          "id": "colors-to-avoid",
+          "subheading": "Colors to avoid",
+          "columns": 4,
+          "height": 120,
+          "logoHeight": 36,
+          "verdict": "dont",
+          "items": [
+            {
+              "logo": "lockup",
+              "bg": "#D2C5B5",
+              "fg": "#C5DACD",
+              "caption": "Green 10 on Sand"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#0F3820",
+              "fg": "#673B24",
+              "caption": "Ochre 70 on Green 70"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#051B0E",
+              "fg": "#2F2141",
+              "caption": "Night Plum on Deep Green"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#886835",
+              "fg": "#78654D",
+              "caption": "Sand 70 on Gold"
+            }
+          ]
+        },
+        {
+          "type": "clear-space",
+          "id": "usage",
+          "heading": "Usage",
+          "body": "Clear space equals x, the height of the boom: about a third of the logo height. Nothing enters it, not even photography edges or text.",
+          "caption": "x = height of the boom ≈ 7.6u, about a third of H (u = H / 24)",
+          "side": [
+            {
+              "title": "Alignment",
+              "body": "Align the lockup to the left margin of the grid, never centre it in body layouts. On covers and app icons it may be centred."
+            }
+          ],
+          "tableTitle": "Scale relationships",
+          "table": [
+            [
+              "Digital lockup",
+              "24 px"
+            ],
+            [
+              "Digital symbol",
+              "16 px"
+            ],
+            [
+              "Print lockup",
+              "6 mm"
+            ],
+            [
+              "Print symbol",
+              "4 mm"
+            ]
+          ],
+          "tableCaption": "Minimum heights. Below these, use the symbol alone."
+        },
+        {
+          "type": "do-dont",
+          "id": "usage-on-photography",
+          "heading": "Usage on photography",
+          "body": "Place the lockup in the calmest, darkest area of the image, in Sand or Cream. Keep clear space from faces and from the frame edge.",
+          "items": [
+            {
+              "src": "assets/photo-hijab-wide.jpg",
+              "do": true,
+              "caption": "lockup in a quiet, dark area with full clear space",
+              "logo": {
+                "fg": "#D2C5B5",
+                "position": "bottom-left"
+              }
+            },
+            {
+              "src": "assets/photo-bangs.jpg",
+              "do": false,
+              "caption": "lockup over a face or a busy, light area",
+              "logo": {
+                "fg": "#A79885",
+                "position": "top-center"
+              }
+            }
+          ]
+        },
+        {
+          "type": "misuse",
+          "id": "things-to-avoid",
+          "heading": "Things to avoid",
+          "body": "Protect the lockup. Use the supplied files and never alter them.",
+          "items": [
+            {
+              "effect": "stretch",
+              "label": "stretch or squash"
+            },
+            {
+              "effect": "rotate",
+              "label": "rotate"
+            },
+            {
+              "effect": "recolour",
+              "label": "change colours"
+            },
+            {
+              "effect": "shadow",
+              "label": "add effects"
+            },
+            {
+              "effect": "outline",
+              "label": "outline"
+            },
+            {
+              "effect": "respace",
+              "label": "re-space the wordmark"
+            },
+            {
+              "effect": "retype",
+              "label": "retype in another font"
+            },
+            {
+              "effect": "rebuild",
+              "label": "rebuild with other parts"
+            }
+          ]
+        },
+        {
+          "type": "resources",
+          "id": "resources",
+          "heading": "Resources",
+          "body": "Master artwork: lockup, full name, Arabic lockup and symbol in SVG, PDF and PNG, positive and reversed."
         }
       ],
       "area": "brand"
     },
     {
-      "slug": "typography/type-basics",
-      "section": "Typography",
-      "navLabel": "Type basics",
-      "title": "Type basics",
+      "slug": "logo/symbol",
+      "section": "Logo",
+      "navLabel": "Symbol",
+      "title": "Symbol",
       "tabs": [
-        "typography/typeface",
-        "typography/type-basics",
-        "typography/type-scale"
+        "logo/tib-lockup",
+        "logo/symbol"
       ],
-      "lead": "A few rules keep every layout calm and consistent, in both scripts.",
-      "blocks": [
-        {
-          "type": "rules",
-          "id": "principles",
-          "heading": "Typesetting principles",
-          "numbered": true,
-          "items": [
-            {
-              "title": "Sentence case",
-              "body": "Headlines and buttons use sentence case. Marcellus SC is reserved for short labels and is always tracked +80."
-            },
-            {
-              "title": "Align to the start",
-              "body": "Latin aligns left, Arabic aligns right. Never centre long text; centre only short statements on covers."
-            },
-            {
-              "title": "One display line",
-              "body": "Use one Marcellus statement per page. Everything else is Readex Pro or Markazi Text, so the voice stays special."
-            },
-            {
-              "title": "Comfortable measure",
-              "body": "Keep 45–75 characters per line in Latin and 40–60 in Arabic. Body never goes below 16 px on screen or 9 pt in print."
-            },
-            {
-              "title": "Numbers are data",
-              "body": "Set figures in Readex Pro with tabular numerals. Use Medium or SemiBold for balances and returns."
-            },
-            {
-              "title": "Mirror, don’t mix",
-              "body": "In Arabic layouts mirror the whole grid. Do not mix both scripts in one line unless it is a name or a number."
-            }
-          ]
-        }
-      ],
-      "area": "brand",
+      "lead": "The sail is our shortest signature. A mast and a boom form a T for TIB, and the curved sail suggests movement and exchange. Use it alone when the brand is already clear.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/typography-type-basics.jpg",
-        "alt": "A paragraph in Readex Pro and Markazi Text set on a 56 px rhythm"
-      }
-    },
-    {
-      "slug": "typography/type-scale",
-      "section": "Typography",
-      "navLabel": "Type scale",
-      "title": "Type scale",
-      "tabs": [
-        "typography/typeface",
-        "typography/type-basics",
-        "typography/type-scale"
-      ],
-      "lead": "One scale for product and brand. Product sizes come from the app; display sizes step up for marketing.",
+        "src": "assets/hero/logo-symbol.jpg",
+        "alt": "The sail symbol in Deep Green on Bronze"
+      },
       "blocks": [
         {
-          "type": "type-scale",
-          "id": "scale",
-          "rows": [
+          "type": "construction",
+          "id": "construction",
+          "heading": "Construction",
+          "body": "The symbol is drawn on a square grid of 24 modules. Every height in the brand, from clear space to the wordmark, is a multiple of the module u.",
+          "metrics": [
+            [
+              "Height",
+              "24u"
+            ],
+            [
+              "Width",
+              "26.3u"
+            ],
+            [
+              "Boom height (x)",
+              "7.6u"
+            ],
+            [
+              "Sail base",
+              "17.5u"
+            ]
+          ],
+          "caption": "Measured on the master artwork at H = 24u."
+        },
+        {
+          "type": "app-icon",
+          "id": "app-icon",
+          "heading": "App icon",
+          "body": "The app icon is the symbol in Sand on Deep Green, centred, at 50% of the icon height. No gradients, no outline, no wordmark.",
+          "sizes": [
+            256,
+            180,
+            120,
+            60
+          ],
+          "bg": "#051B0E",
+          "fg": "#D2C5B5"
+        },
+        {
+          "type": "avatar",
+          "id": "avatar",
+          "heading": "Avatar",
+          "body": "For social profiles and contacts, the symbol sits in Gold inside a circle. Use the Deep Green circle on plum surfaces and the Night Plum circle on green ones.",
+          "contexts": [
             {
-              "token": "caption-01",
-              "spec": "12 / 16",
-              "family": "Readex Pro Regular",
-              "font": "readex",
-              "size": 12,
-              "lh": 16
+              "src": "assets/avatar-on-plum.jpg",
+              "caption": "Deep Green avatar on Plum #291E37"
             },
             {
-              "token": "label-01",
-              "spec": "12 / 16 · +80",
-              "family": "Marcellus SC",
-              "font": "marcellus-sc",
-              "size": 12,
-              "lh": 16,
-              "tracking": 0.08
-            },
-            {
-              "token": "body-compact-01",
-              "spec": "13 / 18",
-              "family": "Readex Pro Regular",
-              "font": "readex",
-              "size": 13,
-              "lh": 18
-            },
-            {
-              "token": "body-01",
-              "spec": "15 / 22",
-              "family": "Readex Pro Regular",
-              "font": "readex",
-              "size": 15,
-              "lh": 22
-            },
-            {
-              "token": "title-01",
-              "spec": "22 / 28",
-              "family": "Marcellus",
-              "font": "marcellus",
-              "size": 22,
-              "lh": 28
-            },
-            {
-              "token": "heading-01",
-              "spec": "32 / 40",
-              "family": "Readex Pro Regular",
-              "font": "readex",
-              "size": 32,
-              "lh": 40
-            },
-            {
-              "token": "display-01",
-              "spec": "48 / 56",
-              "family": "Marcellus",
-              "font": "marcellus",
-              "size": 48,
-              "lh": 56
-            },
-            {
-              "token": "display-02",
-              "spec": "72 / 80",
-              "family": "Marcellus",
-              "font": "marcellus",
-              "size": 72,
-              "lh": 80
-            },
-            {
-              "token": "display-03",
-              "spec": "112 / 112",
-              "family": "Marcellus",
-              "font": "marcellus",
-              "size": 112,
-              "lh": 112
+              "src": "assets/avatar-on-green.jpg",
+              "caption": "Plum avatar on Deep Green #01170A"
             }
           ],
-          "note": "Arabic lines use Markazi Text on the same tokens: title and display in Markazi Text Medium, body and captions in Markazi Text Regular."
+          "variants": [
+            {
+              "circle": "#051B0E",
+              "symbol": "#886835"
+            },
+            {
+              "circle": "#291E37",
+              "symbol": "#886835"
+            }
+          ],
+          "sizes": [
+            160,
+            96,
+            48
+          ]
+        },
+        {
+          "type": "resources",
+          "id": "resources",
+          "heading": "Resources",
+          "body": "Master artwork: lockup, full name, Arabic lockup and symbol in SVG, PDF and PNG, positive and reversed. Ask the TIB brand team for the latest files."
         }
       ],
-      "area": "brand",
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/typography-type-scale.jpg",
-        "alt": "Aa in Marcellus at decreasing sizes, cropped, on Mahogany"
-      },
-      "firstGap": 32
+      "area": "brand"
     },
     {
       "slug": "patterns",
@@ -2684,24 +2718,20 @@
       }
     },
     {
-      "slug": "brand/templates",
+      "slug": "brand/social",
       "area": "brand",
-      "section": "Templates",
-      "navLabel": "Templates",
-      "title": "Templates",
-      "lead": "Starting points for the most common pieces. Each one already follows the grid, colour and type rules, so new work starts on brand.",
+      "section": "Social",
+      "navLabel": "Social",
+      "title": "Social",
+      "lead": "Posts, stories and banners. One message per piece, with the symbol in a bottom corner.",
       "blocks": [
         {
           "type": "image-grid",
-          "id": "starting-points",
-          "heading": "Starting points",
-          "body": "Key visuals from the identity, ready to adapt.",
+          "id": "examples",
+          "heading": "Examples",
+          "body": "Starting points from the identity, ready to adapt.",
           "columns": 3,
           "items": [
-            {
-              "src": "assets/color-lockup-mahogany.jpg",
-              "caption": "Presentation cover"
-            },
             {
               "src": "assets/color-arabic-green-v2.jpg",
               "caption": "Social banner · Arabic"
@@ -2709,14 +2739,6 @@
             {
               "src": "assets/color-sand-v2.jpg",
               "caption": "Outline pattern on Sand"
-            },
-            {
-              "src": "assets/photo-posters-v2.jpg",
-              "caption": "Posters"
-            },
-            {
-              "src": "assets/color-quad.jpg",
-              "caption": "Colour system"
             },
             {
               "src": "assets/gradient-example.jpg",
@@ -2728,9 +2750,9 @@
           "type": "table",
           "id": "formats",
           "heading": "Formats",
-          "body": "Standard sizes for each template.",
+          "body": "Standard sizes.",
           "columns": [
-            "Template",
+            "Format",
             "Size",
             "Notes"
           ],
@@ -2749,17 +2771,47 @@
               "LinkedIn banner",
               "1584 × 396 px",
               "Lockup left, photo right"
-            ],
-            [
-              "Presentation",
-              "1920 × 1080 px",
-              "Cover, divider, content, closing"
-            ],
-            [
-              "Email signature",
-              "600 px wide",
-              "Lockup 24 px high, no images of text"
-            ],
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "brand/print",
+      "area": "brand",
+      "section": "Print",
+      "navLabel": "Print",
+      "title": "Print",
+      "lead": "Posters, cards and stationery. Each one follows the grid, colour and type rules.",
+      "blocks": [
+        {
+          "type": "image-grid",
+          "id": "examples",
+          "heading": "Examples",
+          "body": "Starting points from the identity, ready to adapt.",
+          "columns": 2,
+          "items": [
+            {
+              "src": "assets/photo-posters-v2.jpg",
+              "caption": "Posters"
+            },
+            {
+              "src": "assets/color-quad.jpg",
+              "caption": "Colour system"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "id": "formats",
+          "heading": "Formats",
+          "body": "Standard sizes.",
+          "columns": [
+            "Format",
+            "Size",
+            "Notes"
+          ],
+          "rows": [
             [
               "Business card",
               "85 × 55 mm",
@@ -2780,219 +2832,50 @@
       }
     },
     {
-      "slug": "ux/principles",
-      "section": "UX",
-      "navLabel": "Principles",
-      "title": "UX",
-      "tabs": [
-        "ux/principles",
-        "ux/layout",
-        "ux/components"
-      ],
-      "lead": "TIB interfaces explain money instead of selling it. They are calm, clear and fair, in Arabic and English alike, so that investing feels like a considered decision, not a game.",
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/ux-principles.jpg",
-        "alt": "App screens and portraits around the line “Trade. Invest. Build.”"
-      },
+      "slug": "brand/misc",
+      "area": "brand",
+      "section": "Misc",
+      "navLabel": "Misc",
+      "title": "Misc",
+      "lead": "Presentations, email signatures and everything else.",
       "blocks": [
         {
-          "type": "rules",
-          "id": "our-principles",
-          "heading": "Our principles",
-          "body": "Six principles guide every product decision. When two of them conflict, the one listed first wins.",
-          "numbered": true,
+          "type": "image-grid",
+          "id": "examples",
+          "heading": "Examples",
+          "body": "Starting points from the identity, ready to adapt.",
+          "columns": 2,
           "items": [
             {
-              "title": "Clear before clever",
-              "body": "Say what will happen before it happens. One action per screen, named in plain words."
-            },
-            {
-              "title": "Fair by design",
-              "body": "Show fees, risks and screening upfront, at the same size as returns. No dark patterns."
-            },
-            {
-              "title": "Explain the halal",
-              "body": "Every product says why it is Shariah compliant and who reviewed it, one tap away."
-            },
-            {
-              "title": "Calm, not urgent",
-              "body": "No countdowns and no red alerts for normal market moves. Motion is slow and purposeful."
-            },
-            {
-              "title": "Progress, not pressure",
-              "body": "Celebrate learning and steady habits, not trading volume. Nudges are always optional."
-            },
-            {
-              "title": "Built for everyone",
-              "body": "Arabic and English are equals. Text scales to 200%, contrast meets AA and nothing relies on colour alone."
+              "src": "assets/color-lockup-mahogany.jpg",
+              "caption": "Presentation cover"
             }
           ]
-        }
-      ],
-      "area": "brand"
-    },
-    {
-      "slug": "ux/layout",
-      "section": "UX",
-      "navLabel": "Layout",
-      "title": "Layout",
-      "tabs": [
-        "ux/principles",
-        "ux/layout",
-        "ux/components"
-      ],
-      "blocks": [
-        {
-          "type": "ux-layout",
-          "id": "grid",
-          "phone": "assets/screen-dark-1.jpg",
-          "caption": "375 = 24 + 4 × 75 + 3 × 9 + 24",
-          "grid": [
-            [
-              "Mobile · 375",
-              "4",
-              "24",
-              "9"
-            ],
-            [
-              "Tablet · 768",
-              "8",
-              "32",
-              "16"
-            ],
-            [
-              "Desktop · 1440",
-              "12",
-              "64",
-              "32"
-            ]
-          ],
-          "spacing": [
-            [
-              "space-01",
-              4
-            ],
-            [
-              "space-02",
-              8
-            ],
-            [
-              "space-03",
-              12
-            ],
-            [
-              "space-04",
-              16
-            ],
-            [
-              "space-05",
-              24
-            ],
-            [
-              "space-06",
-              32
-            ],
-            [
-              "space-07",
-              48
-            ],
-            [
-              "space-08",
-              64
-            ]
-          ],
-          "note": "Tablet and desktop values are proposals; mobile is measured from the current app."
-        }
-      ],
-      "area": "brand",
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/ux-layout.jpg",
-        "alt": "A page laid out on 16 columns"
-      }
-    },
-    {
-      "slug": "ux/components",
-      "section": "UX",
-      "navLabel": "Components",
-      "title": "Components",
-      "tabs": [
-        "ux/principles",
-        "ux/layout",
-        "ux/components"
-      ],
-      "blocks": [
-        {
-          "type": "ux-components",
-          "id": "components",
-          "specs": [
-            [
-              "Button",
-              "52 px high · radius 16 · Readex Medium 16"
-            ],
-            [
-              "Chip",
-              "36 px high · radius 12 · Readex Medium 14"
-            ],
-            [
-              "Input",
-              "52 px high · radius 16 · layer-02"
-            ],
-            [
-              "Card",
-              "radius 20 · padding 24 · layer-01"
-            ],
-            [
-              "Title in cards",
-              "Marcellus 22 / 28"
-            ],
-            [
-              "Labels",
-              "Marcellus SC 12 · +80 · Gold"
-            ]
-          ],
-          "note": "Values measured from the current dark app screens."
         },
         {
-          "type": "phones",
-          "id": "the-app-in-action",
-          "heading": "The app in action",
-          "body": "The same system in dark and light. Only surfaces and text invert; layout, type and spacing stay identical.",
-          "items": [
-            {
-              "src": "assets/screen-dark-1.jpg",
-              "caption": "Dark · first visit"
-            },
-            {
-              "src": "assets/screen-dark-2.jpg",
-              "caption": "Dark · getting started"
-            },
-            {
-              "src": "assets/screen-dark-3.jpg",
-              "caption": "Dark · regular"
-            },
-            {
-              "src": "assets/screen-light-1.jpg",
-              "caption": "Light · first visit"
-            },
-            {
-              "src": "assets/screen-light-2.jpg",
-              "caption": "Light · getting started"
-            },
-            {
-              "src": "assets/screen-light-3.jpg",
-              "caption": "Light · regular"
-            }
+          "type": "table",
+          "id": "formats",
+          "heading": "Formats",
+          "body": "Standard sizes.",
+          "columns": [
+            "Format",
+            "Size",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Presentation",
+              "1920 × 1080 px",
+              "Cover, divider, content, closing"
+            ],
+            [
+              "Email signature",
+              "600 px wide",
+              "Lockup 24 px high, no images of text"
+            ]
           ]
         }
-      ],
-      "area": "brand",
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/ux-components.jpg",
-        "alt": "Input, buttons, toggle, chips and a card at 2×"
-      }
+      ]
     },
     {
       "slug": "resources/downloads",
@@ -3194,6 +3077,221 @@
         "type": "image",
         "src": "assets/hero/resources-help.jpg",
         "alt": "Close-up portrait"
+      }
+    },
+    {
+      "slug": "ux/principles",
+      "section": "UX",
+      "navLabel": "Principles",
+      "title": "UX",
+      "tabs": [
+        "ux/principles",
+        "ux/layout",
+        "ux/components"
+      ],
+      "lead": "TIB interfaces explain money instead of selling it. They are calm, clear and fair, in Arabic and English alike, so that investing feels like a considered decision, not a game.",
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/ux-principles.jpg",
+        "alt": "App screens and portraits around the line “Trade. Invest. Build.”"
+      },
+      "blocks": [
+        {
+          "type": "rules",
+          "id": "our-principles",
+          "heading": "Our principles",
+          "body": "Six principles guide every product decision. When two of them conflict, the one listed first wins.",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Clear before clever",
+              "body": "Say what will happen before it happens. One action per screen, named in plain words."
+            },
+            {
+              "title": "Fair by design",
+              "body": "Show fees, risks and screening upfront, at the same size as returns. No dark patterns."
+            },
+            {
+              "title": "Explain the halal",
+              "body": "Every product says why it is Shariah compliant and who reviewed it, one tap away."
+            },
+            {
+              "title": "Calm, not urgent",
+              "body": "No countdowns and no red alerts for normal market moves. Motion is slow and purposeful."
+            },
+            {
+              "title": "Progress, not pressure",
+              "body": "Celebrate learning and steady habits, not trading volume. Nudges are always optional."
+            },
+            {
+              "title": "Built for everyone",
+              "body": "Arabic and English are equals. Text scales to 200%, contrast meets AA and nothing relies on colour alone."
+            }
+          ]
+        }
+      ],
+      "area": "product"
+    },
+    {
+      "slug": "ux/layout",
+      "section": "UX",
+      "navLabel": "Layout",
+      "title": "Layout",
+      "tabs": [
+        "ux/principles",
+        "ux/layout",
+        "ux/components"
+      ],
+      "blocks": [
+        {
+          "type": "ux-layout",
+          "id": "grid",
+          "phone": "assets/screen-dark-1.jpg",
+          "caption": "375 = 24 + 4 × 75 + 3 × 9 + 24",
+          "grid": [
+            [
+              "Mobile · 375",
+              "4",
+              "24",
+              "9"
+            ],
+            [
+              "Tablet · 768",
+              "8",
+              "32",
+              "16"
+            ],
+            [
+              "Desktop · 1440",
+              "12",
+              "64",
+              "32"
+            ]
+          ],
+          "spacing": [
+            [
+              "space-01",
+              4
+            ],
+            [
+              "space-02",
+              8
+            ],
+            [
+              "space-03",
+              12
+            ],
+            [
+              "space-04",
+              16
+            ],
+            [
+              "space-05",
+              24
+            ],
+            [
+              "space-06",
+              32
+            ],
+            [
+              "space-07",
+              48
+            ],
+            [
+              "space-08",
+              64
+            ]
+          ],
+          "note": "Tablet and desktop values are proposals; mobile is measured from the current app."
+        }
+      ],
+      "area": "product",
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/ux-layout.jpg",
+        "alt": "A page laid out on 16 columns"
+      }
+    },
+    {
+      "slug": "ux/components",
+      "section": "UX",
+      "navLabel": "Components",
+      "title": "Components",
+      "tabs": [
+        "ux/principles",
+        "ux/layout",
+        "ux/components"
+      ],
+      "blocks": [
+        {
+          "type": "ux-components",
+          "id": "components",
+          "specs": [
+            [
+              "Button",
+              "52 px high · radius 16 · Readex Medium 16"
+            ],
+            [
+              "Chip",
+              "36 px high · radius 12 · Readex Medium 14"
+            ],
+            [
+              "Input",
+              "52 px high · radius 16 · layer-02"
+            ],
+            [
+              "Card",
+              "radius 20 · padding 24 · layer-01"
+            ],
+            [
+              "Title in cards",
+              "Marcellus 22 / 28"
+            ],
+            [
+              "Labels",
+              "Marcellus SC 12 · +80 · Gold"
+            ]
+          ],
+          "note": "Values measured from the current dark app screens."
+        },
+        {
+          "type": "phones",
+          "id": "the-app-in-action",
+          "heading": "The app in action",
+          "body": "The same system in dark and light. Only surfaces and text invert; layout, type and spacing stay identical.",
+          "items": [
+            {
+              "src": "assets/screen-dark-1.jpg",
+              "caption": "Dark · first visit"
+            },
+            {
+              "src": "assets/screen-dark-2.jpg",
+              "caption": "Dark · getting started"
+            },
+            {
+              "src": "assets/screen-dark-3.jpg",
+              "caption": "Dark · regular"
+            },
+            {
+              "src": "assets/screen-light-1.jpg",
+              "caption": "Light · first visit"
+            },
+            {
+              "src": "assets/screen-light-2.jpg",
+              "caption": "Light · getting started"
+            },
+            {
+              "src": "assets/screen-light-3.jpg",
+              "caption": "Light · regular"
+            }
+          ]
+        }
+      ],
+      "area": "product",
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/ux-components.jpg",
+        "alt": "Input, buttons, toggle, chips and a card at 2×"
       }
     },
     {

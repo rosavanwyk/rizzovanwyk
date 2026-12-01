@@ -215,9 +215,10 @@
     let lastGroup = null;
     $('#side').innerHTML = `<div class="titular">${esc(site.sidebarTitle)}</div><ul>${data.navigation.filter(s => (s.area || 'foundations') === area).map(s => {
       const grp = s.group && s.group !== lastGroup ? `<li class="grp">${esc(s.group)}</li>` : ''; lastGroup = s.group || lastGroup;
-      if (s.comingSoon) return grp + `<li class="sec soon" aria-disabled="true"><span>${esc(s.section)}</span><small>Coming soon</small></li>`;
+      const ind = s.group ? ' in' : '';
+      if (s.comingSoon) return grp + `<li class="sec soon${ind}" aria-disabled="true"><span>${esc(s.section)}</span><small>Coming soon</small></li>`;
       const on = s.section === page.section, single = s.pages.length === 1;
-      return grp + `<li class="sec ${on ? 'on' : ''}"><a href="#${H(s.pages[0])}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a></li>${on && !single ? s.pages.map(p => `<li class="sub"><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}</a></li>`).join('') : ''}`;
+      return grp + `<li class="sec${ind} ${on ? 'on' : ''}"><a href="#${H(s.pages[0])}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a></li>${on && !single ? s.pages.map(p => `<li class="sub${ind}"><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}</a></li>`).join('') : ''}`;
     }).join('')}</ul><p class="updated">${esc(site.updated)}</p>`;
 
     const anchors = page.blocks.filter(b => b.heading && b.id).map(b => `<li><a href="#${H(page.slug)}" data-s="${b.id}">${esc(b.heading)}</a></li>`).join('');
