@@ -208,14 +208,16 @@
     const site = data.site;
 
     const area = page.area || 'foundations';
-    $('#header').innerHTML = `<a class="brand" href="#typography-typeface">${svg('symbol', '#A87835', 19)}<span><b>${esc(site.brand)}</b> ${esc(site.name)}</span></a>
+    $('#header').innerHTML = `<a class="brand" href="#brand-who-we-are">${svg('symbol', '#A87835', 19)}<span><b>${esc(site.brand)}</b> ${esc(site.name)}</span></a>
       <nav>${site.topNav.map(n => n.comingSoon ? `<span class="soon" aria-disabled="true">${esc(n.label)}<small>Coming soon</small></span>` : `<a href="${esc(n.href)}" class="${n.area === area ? 'on' : ''}">${esc(n.label)}</a>`).join('')}</nav>
       <div class="lang">${site.languages.map((l, i) => `${i ? '<span>·</span>' : ''}<a href="#" class="${l.lang === 'ar' ? 'ar' : ''}" lang="${l.lang}">${esc(l.label)}</a>`).join('')}</div>`;
 
+    let lastGroup = null;
     $('#side').innerHTML = `<div class="titular">${esc(site.sidebarTitle)}</div><ul>${data.navigation.filter(s => (s.area || 'foundations') === area).map(s => {
-      if (s.comingSoon) return `<li class="sec soon" aria-disabled="true"><span>${esc(s.section)}</span><small>Coming soon</small></li>`;
+      const grp = s.group && s.group !== lastGroup ? `<li class="grp">${esc(s.group)}</li>` : ''; lastGroup = s.group || lastGroup;
+      if (s.comingSoon) return grp + `<li class="sec soon" aria-disabled="true"><span>${esc(s.section)}</span><small>Coming soon</small></li>`;
       const on = s.section === page.section, single = s.pages.length === 1;
-      return `<li class="sec ${on ? 'on' : ''}"><a href="#${H(s.pages[0])}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a></li>${on && !single ? s.pages.map(p => `<li class="sub"><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}</a></li>`).join('') : ''}`;
+      return grp + `<li class="sec ${on ? 'on' : ''}"><a href="#${H(s.pages[0])}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a></li>${on && !single ? s.pages.map(p => `<li class="sub"><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}</a></li>`).join('') : ''}`;
     }).join('')}</ul><p class="updated">${esc(site.updated)}</p>`;
 
     const anchors = page.blocks.filter(b => b.heading && b.id).map(b => `<li><a href="#${H(page.slug)}" data-s="${b.id}">${esc(b.heading)}</a></li>`).join('');

@@ -6,17 +6,6 @@
     "updated": "Last updated 1 December 2026",
     "topNav": [
       {
-        "label": "Foundations",
-        "area": "foundations",
-        "href": "#typography-typeface"
-      },
-      {
-        "label": "Product",
-        "area": "product",
-        "href": "#product-overview",
-        "comingSoon": true
-      },
-      {
         "label": "Brand center",
         "area": "brand",
         "href": "#brand-who-we-are"
@@ -25,6 +14,12 @@
         "label": "Resources",
         "area": "resources",
         "href": "#resources-downloads"
+      },
+      {
+        "label": "Product",
+        "area": "product",
+        "href": "#product-overview",
+        "comingSoon": true
       }
     ],
     "languages": [
@@ -61,20 +56,36 @@
   },
   "navigation": [
     {
-      "section": "Typography",
+      "area": "brand",
+      "section": "Who we are",
       "pages": [
-        "typography/typeface",
-        "typography/type-basics",
-        "typography/type-scale"
+        "brand/who-we-are"
       ],
-      "area": "foundations"
+      "group": "Brand"
     },
     {
-      "section": "Color",
+      "area": "brand",
+      "section": "Brand story",
       "pages": [
-        "color"
+        "brand/story"
       ],
-      "area": "foundations"
+      "group": "Brand"
+    },
+    {
+      "area": "brand",
+      "section": "Messaging",
+      "pages": [
+        "brand/messaging"
+      ],
+      "group": "Brand"
+    },
+    {
+      "area": "brand",
+      "section": "Voice and tone",
+      "pages": [
+        "brand/voice-and-tone"
+      ],
+      "group": "Brand"
     },
     {
       "section": "Logo",
@@ -82,14 +93,34 @@
         "logo/tib-lockup",
         "logo/symbol"
       ],
-      "area": "foundations"
+      "area": "brand",
+      "group": "Identity"
     },
     {
-      "area": "foundations",
+      "section": "Color",
+      "pages": [
+        "color"
+      ],
+      "area": "brand",
+      "group": "Identity"
+    },
+    {
+      "section": "Typography",
+      "pages": [
+        "typography/typeface",
+        "typography/type-basics",
+        "typography/type-scale"
+      ],
+      "area": "brand",
+      "group": "Identity"
+    },
+    {
+      "area": "brand",
       "section": "Patterns",
       "pages": [
         "patterns"
-      ]
+      ],
+      "group": "Identity"
     },
     {
       "section": "Photography",
@@ -98,7 +129,8 @@
         "photography/tips-and-techniques",
         "photography/cultural-references"
       ],
-      "area": "foundations"
+      "area": "brand",
+      "group": "Identity"
     },
     {
       "section": "Iconography",
@@ -107,7 +139,16 @@
         "iconography/design",
         "iconography/usage"
       ],
-      "area": "foundations"
+      "area": "brand",
+      "group": "Identity"
+    },
+    {
+      "area": "brand",
+      "section": "Templates",
+      "pages": [
+        "brand/templates"
+      ],
+      "group": "In use"
     },
     {
       "section": "UX",
@@ -116,8 +157,30 @@
         "ux/layout",
         "ux/components"
       ],
-      "area": "foundations",
-      "comingSoon": true
+      "area": "brand",
+      "comingSoon": true,
+      "group": "In use"
+    },
+    {
+      "area": "resources",
+      "section": "Downloads",
+      "pages": [
+        "resources/downloads"
+      ]
+    },
+    {
+      "area": "resources",
+      "section": "What’s new",
+      "pages": [
+        "resources/whats-new"
+      ]
+    },
+    {
+      "area": "resources",
+      "section": "Help",
+      "pages": [
+        "resources/help"
+      ]
     },
     {
       "area": "product",
@@ -146,462 +209,897 @@
       "pages": [
         "product/content-and-accessibility"
       ]
-    },
-    {
-      "area": "brand",
-      "section": "Who we are",
-      "pages": [
-        "brand/who-we-are"
-      ]
-    },
-    {
-      "area": "brand",
-      "section": "Brand story",
-      "pages": [
-        "brand/story"
-      ]
-    },
-    {
-      "area": "brand",
-      "section": "Voice and tone",
-      "pages": [
-        "brand/voice-and-tone"
-      ]
-    },
-    {
-      "area": "brand",
-      "section": "Messaging",
-      "pages": [
-        "brand/messaging"
-      ]
-    },
-    {
-      "area": "brand",
-      "section": "Templates",
-      "pages": [
-        "brand/templates"
-      ]
-    },
-    {
-      "area": "brand",
-      "section": "Approvals",
-      "pages": [
-        "brand/approvals"
-      ]
-    },
-    {
-      "area": "resources",
-      "section": "Downloads",
-      "pages": [
-        "resources/downloads"
-      ]
-    },
-    {
-      "area": "resources",
-      "section": "What’s new",
-      "pages": [
-        "resources/whats-new"
-      ]
-    },
-    {
-      "area": "resources",
-      "section": "Help",
-      "pages": [
-        "resources/help"
-      ]
     }
   ],
   "pages": [
     {
-      "slug": "typography/typeface",
-      "section": "Typography",
-      "navLabel": "Typeface",
-      "title": "Typeface",
-      "tabs": [
-        "typography/typeface",
-        "typography/type-basics",
-        "typography/type-scale"
-      ],
-      "lead": "TIB speaks with three voices. Marcellus, a flared serif rooted in classical inscriptions, gives the brand its calm authority. Readex Pro carries everything people read in Latin, and Markazi Text, a contemporary Naskh, gives Arabic the same warmth and dignity.",
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/typography-typeface.jpg",
-        "alt": "Aa in Marcellus and أب in Markazi Text, cropped large"
-      },
+      "slug": "brand/who-we-are",
+      "area": "brand",
+      "section": "Who we are",
+      "navLabel": "Who we are",
+      "title": "Who we are",
+      "lead": "The new generation of finance will be built on timeless principles that put fairness, transparency and responsible ways to spend and build wealth at the heart of everything.",
       "blocks": [
         {
-          "type": "text",
-          "id": "our-typefaces",
-          "heading": "Our typefaces",
-          "body": "Marcellus is used for display only: headlines, titles and short statements. Readex Pro does the work of reading in Latin: body text, interface and data. Markazi Text sets every line of Arabic, from headlines to body. Three families, three jobs, never swapped."
+          "type": "statement",
+          "id": "line",
+          "text": "Trade. Invest. Build.",
+          "caption": "Our line. Use it as written, once per piece."
         },
-        {
-          "type": "specimen-columns",
-          "id": "subfamilies",
-          "heading": "Subfamilies",
-          "body": "Readex Pro is a variable family with six named weights. Markazi Text has four weights for Arabic. Marcellus comes in one weight with a small-caps companion for labels.",
-          "columns": [
-            {
-              "family": "Readex Pro",
-              "role": "Latin · Text",
-              "font": "readex",
-              "items": [
-                {
-                  "text": "Readex Pro ExtraLight",
-                  "weight": 200
-                },
-                {
-                  "text": "Readex Pro Light",
-                  "weight": 300
-                },
-                {
-                  "text": "Readex Pro Regular",
-                  "weight": 400
-                },
-                {
-                  "text": "Readex Pro Medium",
-                  "weight": 500
-                },
-                {
-                  "text": "Readex Pro SemiBold",
-                  "weight": 600
-                },
-                {
-                  "text": "Readex Pro Bold",
-                  "weight": 700
-                }
-              ]
-            },
-            {
-              "family": "Markazi Text",
-              "role": "Arabic · Display and text",
-              "font": "markazi",
-              "dir": "rtl",
-              "items": [
-                {
-                  "text": "مركزي عادي",
-                  "weight": 400
-                },
-                {
-                  "text": "مركزي متوسط",
-                  "weight": 500
-                },
-                {
-                  "text": "مركزي شبه عريض",
-                  "weight": 600
-                },
-                {
-                  "text": "مركزي عريض",
-                  "weight": 700
-                }
-              ]
-            },
-            {
-              "family": "Marcellus",
-              "role": "Latin · Display",
-              "font": "marcellus",
-              "items": [
-                {
-                  "text": "Marcellus Regular"
-                },
-                {
-                  "text": "Aa Bb Cc Dd Ee"
-                },
-                {
-                  "text": "0123456789"
-                },
-                {
-                  "text": "& ? ! @ % €"
-                }
-              ]
-            },
-            {
-              "family": "Marcellus SC",
-              "role": "Latin · Labels",
-              "font": "marcellus-sc",
-              "items": [
-                {
-                  "text": "Marcellus SC Regular"
-                },
-                {
-                  "text": "Halal · screened"
-                },
-                {
-                  "text": "Trade. Invest. Build."
-                },
-                {
-                  "text": "Since 2026"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "type-tester",
-          "id": "type-tester",
-          "heading": "Type tester",
-          "body": "Try the families at real sizes. Readex Pro and Markazi Text are paired by size and weight, so a line in either script feels the same.",
-          "latin": "Invest with a clear conscience. Halal portfolios, explained in plain words.",
-          "arabic": "استثمر بضميرٍ مرتاح. محافظ حلال نشرحها بكلمات بسيطة.",
-          "pangram": "The quick brown fox jumps over the lazy dog  0123456789",
-          "caption": "Latin: Readex Pro Regular at 64 px. Arabic: Markazi Text Regular at 56 px."
-        },
-        {
-          "type": "feature-cards",
-          "id": "typeface-features",
-          "heading": "Typeface features",
-          "body": "Both families are open source and built for screens. A few features do most of the work in TIB layouts.",
-          "items": [
-            {
-              "sample": "1,234.50",
-              "font": "readex",
-              "weight": 500,
-              "title": "Tabular figures",
-              "body": "Balances and returns line up in tables."
-            },
-            {
-              "sample": "Aa",
-              "font": "readex",
-              "weight": 200,
-              "title": "Variable weight",
-              "body": "One axis from 200 to 700 for fine hierarchy."
-            },
-            {
-              "sample": "Aa <ar>أب</ar>",
-              "font": "readex",
-              "weight": 600,
-              "title": "Arabic pairing",
-              "body": "Markazi Text sets Arabic next to Readex Pro."
-            },
-            {
-              "sample": "Halal",
-              "font": "marcellus-sc",
-              "title": "Small caps labels",
-              "body": "Marcellus SC, tracked +80, for short labels."
-            }
-          ]
-        },
-        {
-          "type": "lists",
-          "id": "language-support",
-          "heading": "Language support",
-          "body": "Readex Pro covers Latin, Latin Extended and Vietnamese. Markazi Text covers Arabic and Latin and sets every Arabic line. Marcellus and Marcellus SC cover Latin and Latin Extended for display.",
-          "columns": [
-            {
-              "title": "Readex Pro",
-              "items": [
-                "Latin",
-                "Latin Extended",
-                "Vietnamese"
-              ]
-            },
-            {
-              "title": "Marcellus · Marcellus SC",
-              "items": [
-                "Latin",
-                "Latin Extended"
-              ]
-            },
-            {
-              "title": "Markazi Text",
-              "items": [
-                "Arabic",
-                "Latin"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "buttons",
-          "id": "where-to-get-them",
-          "heading": "Where to get them",
-          "body": "All four families are free and open source under the SIL Open Font License 1.1. Download them from Google Fonts for print, web and app work. Product teams load them from the app bundle, never from a CDN.",
-          "items": [
-            {
-              "label": "Readex Pro on Google Fonts",
-              "href": "https://fonts.google.com/specimen/Readex+Pro"
-            },
-            {
-              "label": "Marcellus on Google Fonts",
-              "href": "https://fonts.google.com/specimen/Marcellus"
-            },
-            {
-              "label": "Marcellus SC on Google Fonts",
-              "href": "https://fonts.google.com/specimen/Marcellus+SC"
-            },
-            {
-              "label": "Markazi Text on Google Fonts",
-              "href": "https://fonts.google.com/specimen/Markazi+Text"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "id": "licenses",
-          "heading": "Open-source licenses",
-          "body": "The SIL Open Font License lets us use, embed and redistribute the fonts. It does not allow selling the font files on their own."
-        },
-        {
-          "type": "text",
-          "id": "feedback",
-          "heading": "Feedback and questions",
-          "body": "Missing a weight, a glyph or a language? Talk to the TIB brand team before using a substitute font."
-        }
-      ],
-      "area": "foundations"
-    },
-    {
-      "slug": "typography/type-basics",
-      "section": "Typography",
-      "navLabel": "Type basics",
-      "title": "Type basics",
-      "tabs": [
-        "typography/typeface",
-        "typography/type-basics",
-        "typography/type-scale"
-      ],
-      "lead": "A few rules keep every layout calm and consistent, in both scripts.",
-      "blocks": [
         {
           "type": "rules",
-          "id": "principles",
-          "heading": "Typesetting principles",
+          "id": "foundations",
+          "heading": "Purpose, vision and mission",
+          "body": "Why TIB exists, where it is going and how it gets there.",
           "numbered": true,
           "items": [
             {
-              "title": "Sentence case",
-              "body": "Headlines and buttons use sentence case. Marcellus SC is reserved for short labels and is always tracked +80."
+              "title": "Purpose",
+              "body": "To build wealth in good faith."
             },
             {
-              "title": "Align to the start",
-              "body": "Latin aligns left, Arabic aligns right. Never centre long text; centre only short statements on covers."
+              "title": "Vision",
+              "body": "Wealth built in good faith."
             },
             {
-              "title": "One display line",
-              "body": "Use one Marcellus statement per page. Everything else is Readex Pro or Markazi Text, so the voice stays special."
+              "title": "Mission",
+              "body": "To make faith-guided finance available to those who believe wealth should be built in good faith."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "positioning",
+          "heading": "Positioning",
+          "body": "TIB makes it possible to build wealth in line with faith. That means intelligent financial tools, global opportunities and complete transparency that put the value back in people’s hands."
+        },
+        {
+          "type": "cards",
+          "id": "promise",
+          "heading": "Promise",
+          "body": "Two options, for review with TIB.",
+          "columns": 2,
+          "items": [
+            {
+              "title": "Build your future, grounded in timeless principles.",
+              "body": "Speaks to the person and their long-term goals.",
+              "meta": "Option 1"
             },
             {
-              "title": "Comfortable measure",
-              "body": "Keep 45–75 characters per line in Latin and 40–60 in Arabic. Body never goes below 16 px on screen or 9 pt in print."
+              "title": "Financial possibilities grounded in timeless principles.",
+              "body": "Speaks to the range of what TIB makes possible.",
+              "meta": "Option 2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "territory",
+          "heading": "Territory",
+          "body": "Principled financial progress, or principled financial freedom. The space TIB owns in every piece of communication; the final word is to be chosen with TIB."
+        },
+        {
+          "type": "rules",
+          "id": "audience",
+          "heading": "Who we’re here for",
+          "body": "People who want to make more of their money, build wealth and pursue their ambitions without compromising their values. What unites them isn’t age, nationality or religion. Our first market is the UAE, where expatriates are around 88.5% of the population.",
+          "items": [
+            {
+              "title": "Long-term wealth builders",
+              "body": "Growing their wealth through Shariah-compliant ETFs, with clear information about holdings, costs, screening and risk."
             },
             {
-              "title": "Numbers are data",
-              "body": "Set figures in Readex Pro with tabular numerals. Use Medium or SemiBold for balances and returns."
+              "title": "Active investors",
+              "body": "Self-directed investors seeking global stocks, reliable execution, transparent fees and straightforward Shariah screening."
             },
             {
-              "title": "Mirror, don’t mix",
-              "body": "In Arabic layouts mirror the whole grid. Do not mix both scripts in one line unless it is a name or a number."
+              "title": "Goal-oriented savers",
+              "body": "Individuals and families looking for Murabaha savings plans with a clear expected profit, flexible options and transparent terms."
             }
           ]
         }
-      ],
-      "area": "foundations",
+      ]
+    },
+    {
+      "slug": "brand/story",
+      "area": "brand",
+      "section": "Brand story",
+      "navLabel": "Brand story",
+      "title": "Brand story",
+      "lead": "TIB stands for The Islamic Brokerage: one place for all your investments and savings, wherever you are on your financial journey.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/typography-type-basics.jpg",
-        "alt": "A paragraph in Readex Pro and Markazi Text set on a 56 px rhythm"
+        "src": "assets/hero/brand-story.jpg",
+        "alt": "Tabadulat in Latin and Arabic, with the sail"
+      },
+      "blocks": [
+        {
+          "type": "rules",
+          "id": "name",
+          "heading": "Our name",
+          "body": "One consumer brand, with the company behind it.",
+          "items": [
+            {
+              "title": "TIB",
+              "body": "The consumer brand. Always three capitals, never TIBB or TAIB. It stays in Latin letters in Arabic copy."
+            },
+            {
+              "title": "The Islamic Brokerage",
+              "body": "What TIB stands for. Use it as the descriptor, after the name or under the lockup."
+            },
+            {
+              "title": "TIB by Tabadulat",
+              "body": "For corporate and B2B materials. Tabadulat, meaning exchange, is the company and the infrastructure behind TIB."
+            }
+          ]
+        },
+        {
+          "type": "rules",
+          "id": "why",
+          "heading": "Why people choose TIB",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Simplicity",
+              "body": "Everything you need, in one place."
+            },
+            {
+              "title": "Intelligence",
+              "body": "Expert insights, made accessible."
+            },
+            {
+              "title": "Value",
+              "body": "Do more with your money."
+            },
+            {
+              "title": "Opportunity",
+              "body": "More ways to build wealth, globally."
+            },
+            {
+              "title": "Principles",
+              "body": "Stay true to your values."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "principle",
+          "heading": "Shariah through proof, not decoration",
+          "body": "Shariah compliance is shown through transparent screening, governance, product design and evidence, never through decorative cultural or religious references. This guides the brand, the product and every piece of communication."
+        },
+        {
+          "type": "rules",
+          "id": "personality",
+          "heading": "Personality",
+          "body": "How we want to be perceived: comfortable alongside established banks and global asset managers, with a distinctive, contemporary identity.",
+          "items": [
+            {
+              "title": "Confident",
+              "body": "We know our subject and speak with conviction. Never arrogant or intimidating."
+            },
+            {
+              "title": "Human",
+              "body": "Approachable, warm and relatable. We speak to people as individuals, not financial experts."
+            },
+            {
+              "title": "Clear",
+              "body": "We make complex financial information easy to understand, without jargon."
+            },
+            {
+              "title": "Forward-thinking",
+              "body": "Modern, ambitious and intelligent. Modern, never trend-driven."
+            },
+            {
+              "title": "Trustworthy",
+              "body": "Dependable and consistent. We take people’s money seriously and are built for permanence."
+            },
+            {
+              "title": "Principled",
+              "body": "We hold ourselves to clear rules and explain them openly. Premium in our standards, never exclusive in who we serve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "brand/messaging",
+      "area": "brand",
+      "section": "Messaging",
+      "navLabel": "Messaging",
+      "title": "Messaging",
+      "lead": "Everything we say grows from one positioning: TIB makes it possible to build wealth in line with faith.",
+      "blocks": [
+        {
+          "type": "statement",
+          "id": "tagline",
+          "text": "Trade. Invest. Build.",
+          "caption": "Our line. It closes every piece, never with another line."
+        },
+        {
+          "type": "cards",
+          "id": "pillars",
+          "heading": "Three messages",
+          "body": "Our positioning makes three promises. Each message says one of them and carries its proof.",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Intelligent financial tools",
+              "body": "Expert insights, made accessible. Advanced stock analysis and AI insights help people understand what they own and decide with confidence.",
+              "meta": "Proof · stock analysis and AI insights in the app"
+            },
+            {
+              "title": "Global opportunities",
+              "body": "More ways to build wealth, globally. Invest in stocks, ETFs and global markets, and save with Murabaha savings plans: expected profit of up to [x]%, T&Cs apply.",
+              "meta": "Proof · global stocks and ETFs, Murabaha savings plans"
+            },
+            {
+              "title": "Complete transparency",
+              "body": "Value back in people’s hands. Every stock and ETF shows its Shariah status and screening date. 0% commission on US stock and ETF trades, and no TIB fees on deposits and withdrawals.",
+              "meta": "Proof · Shariah status, screening date and fees shown upfront"
+            }
+          ]
+        },
+        {
+          "type": "rules",
+          "id": "boilerplate",
+          "heading": "Boilerplate",
+          "items": [
+            {
+              "title": "One line",
+              "body": "TIB makes it possible to build wealth in line with faith."
+            },
+            {
+              "title": "Short",
+              "body": "TIB makes it possible to build wealth in line with faith, with intelligent financial tools, global opportunities and complete transparency."
+            },
+            {
+              "title": "Long",
+              "body": "TIB, The Islamic Brokerage, makes it possible to build wealth in line with faith. That means intelligent financial tools, global opportunities and complete transparency that put the value back in people’s hands. Trade, invest and save in one place, wherever you are on your financial journey."
+            }
+          ],
+          "body": "The positioning, at three lengths."
+        },
+        {
+          "type": "table",
+          "id": "guardrails",
+          "heading": "Claims guardrails",
+          "body": "These apply to the app, marketing and every template.",
+          "columns": [
+            "Topic",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Shariah status",
+              "Every stock and ETF shows a Shariah status badge with its screening date."
+            ],
+            [
+              "Prices",
+              "Show a delayed-price label and an “as of” date and time."
+            ],
+            [
+              "Regulator",
+              "No FSRA logo, and nothing that implies regulator endorsement."
+            ],
+            [
+              "FX",
+              "No “competitive FX rates” until Product confirms the FX position."
+            ],
+            [
+              "Coming soon",
+              "Everyday banking, payments and spending appear only as “coming soon”."
+            ],
+            [
+              "Risk",
+              "Every template has a fixed space for “Capital at risk. Not investment advice.”, never smaller than the main claim."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "id": "status",
+          "heading": "Status",
+          "body": "Draft for review by the TIB brand, compliance and Shariah teams. Figures marked [x] are to be confirmed by Product."
+        }
+      ],
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/brand-messaging-v2.jpg",
+        "alt": "The sail with Trade. Invest. Build. in Cream on Mahogany"
       }
     },
     {
-      "slug": "typography/type-scale",
-      "section": "Typography",
-      "navLabel": "Type scale",
-      "title": "Type scale",
-      "tabs": [
-        "typography/typeface",
-        "typography/type-basics",
-        "typography/type-scale"
-      ],
-      "lead": "One scale for product and brand. Product sizes come from the app; display sizes step up for marketing.",
+      "slug": "brand/voice-and-tone",
+      "area": "brand",
+      "section": "Voice and tone",
+      "navLabel": "Voice and tone",
+      "title": "Voice and tone",
+      "lead": "We speak with honesty, confidence and clarity. We say what we mean, back up what we say and never promise what we can’t deliver.",
       "blocks": [
         {
-          "type": "type-scale",
-          "id": "scale",
-          "rows": [
+          "type": "rules",
+          "id": "voice",
+          "heading": "Our voice",
+          "items": [
             {
-              "token": "caption-01",
-              "spec": "12 / 16",
-              "family": "Readex Pro Regular",
-              "font": "readex",
-              "size": 12,
-              "lh": 16
+              "title": "Honest, not misleading",
+              "body": "We’re transparent about costs, risks and benefits. We back up our claims and don’t hide behind the small print."
             },
             {
-              "token": "label-01",
-              "spec": "12 / 16 · +80",
-              "family": "Marcellus SC",
-              "font": "marcellus-sc",
-              "size": 12,
-              "lh": 16,
-              "tracking": 0.08
+              "title": "Warm, not overly casual",
+              "body": "Human, approachable and encouraging, with the credibility people expect from a financial platform."
             },
             {
-              "token": "body-compact-01",
-              "spec": "13 / 18",
-              "family": "Readex Pro Regular",
-              "font": "readex",
-              "size": 13,
-              "lh": 18
+              "title": "Clear, not complicated",
+              "body": "Straightforward language. We explain financial concepts simply and avoid jargon."
             },
             {
-              "token": "body-01",
-              "spec": "15 / 22",
-              "family": "Readex Pro Regular",
-              "font": "readex",
-              "size": 15,
-              "lh": 22
+              "title": "Optimistic, not unrealistic",
+              "body": "We focus on possibilities and ambitions, while staying honest about risks and outcomes."
             },
             {
-              "token": "title-01",
-              "spec": "22 / 28",
-              "family": "Marcellus",
-              "font": "marcellus",
-              "size": 22,
-              "lh": 28
+              "title": "Inclusive, not exclusive",
+              "body": "We make our principles clear without assuming everyone shares the same reasons for being here."
             },
             {
-              "token": "heading-01",
-              "spec": "32 / 40",
-              "family": "Readex Pro Regular",
-              "font": "readex",
-              "size": 32,
-              "lh": 40
-            },
-            {
-              "token": "display-01",
-              "spec": "48 / 56",
-              "family": "Marcellus",
-              "font": "marcellus",
-              "size": 48,
-              "lh": 56
-            },
-            {
-              "token": "display-02",
-              "spec": "72 / 80",
-              "family": "Marcellus",
-              "font": "marcellus",
-              "size": 72,
-              "lh": 80
-            },
-            {
-              "token": "display-03",
-              "spec": "112 / 112",
-              "family": "Marcellus",
-              "font": "marcellus",
-              "size": 112,
-              "lh": 112
+              "title": "Confident, not arrogant",
+              "body": "We speak with authority and conviction, without exaggerating or talking down to people."
             }
+          ]
+        },
+        {
+          "type": "compare",
+          "id": "we-say",
+          "heading": "We say, we don’t say",
+          "left": "We say",
+          "right": "We don’t say",
+          "rows": [
+            [
+              "0% commission on US stock and ETF trades",
+              "Zero commission, free"
+            ],
+            [
+              "No TIB fees on deposits and withdrawals",
+              "Instant (only open banking and card top-ups are)"
+            ],
+            [
+              "Murabaha savings plans",
+              "Deposits"
+            ],
+            [
+              "Expected profit of up to [x]%, T&Cs apply",
+              "Interest, guaranteed returns"
+            ],
+            [
+              "Every stock shows its Shariah status and screening date",
+              "100% halal, guaranteed"
+            ],
+            [
+              "Payments and everyday banking: coming soon",
+              "Available now"
+            ],
+            [
+              "Shariah",
+              "Shariah, Shari’ah"
+            ]
           ],
-          "note": "Arabic lines use Markazi Text on the same tokens: title and display in Markazi Text Medium, body and captions in Markazi Text Regular."
+          "body": "Our word bonfire: what we say, and what goes on the fire."
+        },
+        {
+          "type": "rules",
+          "id": "writing",
+          "heading": "Writing rules",
+          "items": [
+            {
+              "title": "Sentence case",
+              "body": "For headlines, buttons and navigation: “Start investing”, not “Start Investing”."
+            },
+            {
+              "title": "Short and active",
+              "body": "One idea per sentence. Talk to “you”, speak as “we”."
+            },
+            {
+              "title": "Numbers as numerals",
+              "body": "“3 ways to save”, “0%”. No space before %. AED 1,000. Dates as 25 November 2026."
+            },
+            {
+              "title": "Explain on first use",
+              "body": "Murabaha, sukuk, zakat and purification get a plain-English line the first time."
+            },
+            {
+              "title": "No hype",
+              "body": "No exclamation marks, no emojis and no superlatives we can’t prove, like “best” or “cheapest”."
+            },
+            {
+              "title": "Arabic, written natively",
+              "body": "Arabic copy is written by a native writer, never translated from English, with the same voice and claims rules."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "id": "tone",
+          "heading": "Tone by moment",
+          "columns": [
+            "Moment",
+            "Tone",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Onboarding",
+              "Warm, guiding",
+              "Let’s set up your account. It takes about five minutes."
+            ],
+            [
+              "A loss",
+              "Calm, factual",
+              "Your portfolio is down 3% this week. Markets move; here is why."
+            ],
+            [
+              "A milestone",
+              "Quietly proud",
+              "One year of investing every month. Well done."
+            ],
+            [
+              "An error",
+              "Clear, helpful",
+              "We couldn’t confirm your ID. Try a brighter photo of the front."
+            ]
+          ]
         }
       ],
-      "area": "foundations",
       "hero": {
         "type": "image",
-        "src": "assets/hero/typography-type-scale.jpg",
-        "alt": "Aa in Marcellus at decreasing sizes, cropped, on Mahogany"
+        "src": "assets/hero/brand-voice-and-tone-v2.jpg",
+        "alt": "Trade. Invest. Build. set large in Gold on Deep Green"
+      }
+    },
+    {
+      "slug": "logo/tib-lockup",
+      "section": "Logo",
+      "navLabel": "TIB lockup",
+      "title": "TIB lockup",
+      "tabs": [
+        "logo/tib-lockup",
+        "logo/symbol"
+      ],
+      "lead": "The lockup joins the sail, whose mast and boom form a T, with the TIB wordmark. It is our signature on everything we make: always the same drawing, the same spacing and one colour.",
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/logo-tib-lockup.jpg",
+        "alt": "TIB lockup in Gold on Deep Green"
       },
-      "firstGap": 32
+      "blocks": [
+        {
+          "type": "logo-tiles",
+          "id": "the-lockup",
+          "heading": "The lockup",
+          "body": "Symbol and wordmark share one height and one baseline. Use the positive lockup on light backgrounds and the reversed lockup on dark ones. Never redraw, re-space or retype it.",
+          "columns": 2,
+          "height": 360,
+          "logoHeight": 88,
+          "items": [
+            {
+              "logo": "lockup",
+              "bg": "#F2EEE8",
+              "fg": "#051B0E",
+              "caption": "The TIB lockup"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#051B0E",
+              "fg": "#D2C5B5",
+              "caption": "Reversed TIB lockup"
+            }
+          ]
+        },
+        {
+          "type": "logo-tiles",
+          "id": "versions",
+          "subheading": "Full name and Arabic lockups",
+          "columns": 2,
+          "height": 220,
+          "logoHeight": 56,
+          "items": [
+            {
+              "logo": "lockup-fullname",
+              "bg": "#ECE5D8",
+              "fg": "#051B0E",
+              "caption": "Full name · formal and legal use"
+            },
+            {
+              "logo": "lockup-arabic",
+              "bg": "#ECE5D8",
+              "fg": "#051B0E",
+              "caption": "Arabic lockup · Arabic-first layouts",
+              "logoHeight": 72
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "legal-requirements",
+          "heading": "Legal requirements",
+          "body": "The TIB name, symbol and lockup are trademarks of Tabadulat Islamic Brokerage. Always use the master artwork from the brand library; add a registration mark only once registration is granted in that market."
+        },
+        {
+          "type": "logo-tiles",
+          "id": "color",
+          "heading": "Color",
+          "body": "The lockup is always one colour, taken from the core palette. Deep Green, Night Plum and Gold are the signatures; Sand and Cream reverse them on dark fields.",
+          "subheading": "Positive logo",
+          "columns": 4,
+          "height": 180,
+          "logoHeight": 48,
+          "items": [
+            {
+              "logo": "lockup",
+              "bg": "#F2EEE8",
+              "fg": "#051B0E",
+              "caption": "Deep Green on Cream"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#F2EEE8",
+              "fg": "#2F2141",
+              "caption": "Night Plum on Cream"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#F2EEE8",
+              "fg": "#886835",
+              "caption": "Gold on Cream"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#F2EEE8",
+              "fg": "#4E3A67",
+              "caption": "Plum 70 on Cream"
+            }
+          ]
+        },
+        {
+          "type": "logo-tiles",
+          "id": "color-reversed",
+          "subheading": "Reversed logo",
+          "columns": 4,
+          "height": 180,
+          "logoHeight": 48,
+          "items": [
+            {
+              "logo": "lockup",
+              "bg": "#452311",
+              "fg": "#886835",
+              "caption": "Gold on Ochre 100"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#0F3820",
+              "fg": "#886835",
+              "caption": "Gold on Green 70"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#051B0E",
+              "fg": "#886835",
+              "caption": "Gold on Deep Green"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#2F2141",
+              "fg": "#886835",
+              "caption": "Gold on Night Plum"
+            }
+          ]
+        },
+        {
+          "type": "logo-tiles",
+          "id": "background-colors",
+          "heading": "Background colors",
+          "body": "Any background from the palette works if there are at least five steps between logo and background. When in doubt, use Deep Green or Cream.",
+          "subheading": "Positive logo",
+          "columns": 4,
+          "height": 160,
+          "logoHeight": 44,
+          "items": [
+            {
+              "logo": "lockup",
+              "bg": "#C5DACD",
+              "fg": "#051B0E",
+              "caption": "Deep Green on Green 10"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#D2C5B5",
+              "fg": "#051B0E",
+              "caption": "Deep Green on Sand"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#C7AA7E",
+              "fg": "#051B0E",
+              "caption": "Deep Green on Gold 30"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#C1B3D3",
+              "fg": "#2F2141",
+              "caption": "Night Plum on Plum 30"
+            }
+          ]
+        },
+        {
+          "type": "logo-tiles",
+          "id": "background-reversed",
+          "subheading": "Reversed logo",
+          "columns": 4,
+          "height": 160,
+          "logoHeight": 44,
+          "items": [
+            {
+              "logo": "lockup",
+              "bg": "#0F3820",
+              "fg": "#886835",
+              "caption": "Gold on Green 70"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#452311",
+              "fg": "#D2C5B5",
+              "caption": "Sand on Ochre 100"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#6A4C1A",
+              "fg": "#D2C5B5",
+              "caption": "Sand on Gold 70"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#4E3A67",
+              "fg": "#D2C5B5",
+              "caption": "Sand on Plum 70"
+            }
+          ]
+        },
+        {
+          "type": "logo-tiles",
+          "id": "colors-to-avoid",
+          "subheading": "Colors to avoid",
+          "columns": 4,
+          "height": 120,
+          "logoHeight": 36,
+          "verdict": "dont",
+          "items": [
+            {
+              "logo": "lockup",
+              "bg": "#D2C5B5",
+              "fg": "#C5DACD",
+              "caption": "Green 10 on Sand"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#0F3820",
+              "fg": "#673B24",
+              "caption": "Ochre 70 on Green 70"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#051B0E",
+              "fg": "#2F2141",
+              "caption": "Night Plum on Deep Green"
+            },
+            {
+              "logo": "lockup",
+              "bg": "#886835",
+              "fg": "#78654D",
+              "caption": "Sand 70 on Gold"
+            }
+          ]
+        },
+        {
+          "type": "clear-space",
+          "id": "usage",
+          "heading": "Usage",
+          "body": "Clear space equals x, the height of the boom: about a third of the logo height. Nothing enters it, not even photography edges or text.",
+          "caption": "x = height of the boom ≈ 7.6u, about a third of H (u = H / 24)",
+          "side": [
+            {
+              "title": "Alignment",
+              "body": "Align the lockup to the left margin of the grid, never centre it in body layouts. On covers and app icons it may be centred."
+            }
+          ],
+          "tableTitle": "Scale relationships",
+          "table": [
+            [
+              "Digital lockup",
+              "24 px"
+            ],
+            [
+              "Digital symbol",
+              "16 px"
+            ],
+            [
+              "Print lockup",
+              "6 mm"
+            ],
+            [
+              "Print symbol",
+              "4 mm"
+            ]
+          ],
+          "tableCaption": "Minimum heights. Below these, use the symbol alone."
+        },
+        {
+          "type": "do-dont",
+          "id": "usage-on-photography",
+          "heading": "Usage on photography",
+          "body": "Place the lockup in the calmest, darkest area of the image, in Sand or Cream. Keep clear space from faces and from the frame edge.",
+          "items": [
+            {
+              "src": "assets/photo-hijab-wide.jpg",
+              "do": true,
+              "caption": "lockup in a quiet, dark area with full clear space",
+              "logo": {
+                "fg": "#D2C5B5",
+                "position": "bottom-left"
+              }
+            },
+            {
+              "src": "assets/photo-bangs.jpg",
+              "do": false,
+              "caption": "lockup over a face or a busy, light area",
+              "logo": {
+                "fg": "#A79885",
+                "position": "top-center"
+              }
+            }
+          ]
+        },
+        {
+          "type": "misuse",
+          "id": "things-to-avoid",
+          "heading": "Things to avoid",
+          "body": "Protect the lockup. Use the supplied files and never alter them.",
+          "items": [
+            {
+              "effect": "stretch",
+              "label": "stretch or squash"
+            },
+            {
+              "effect": "rotate",
+              "label": "rotate"
+            },
+            {
+              "effect": "recolour",
+              "label": "change colours"
+            },
+            {
+              "effect": "shadow",
+              "label": "add effects"
+            },
+            {
+              "effect": "outline",
+              "label": "outline"
+            },
+            {
+              "effect": "respace",
+              "label": "re-space the wordmark"
+            },
+            {
+              "effect": "retype",
+              "label": "retype in another font"
+            },
+            {
+              "effect": "rebuild",
+              "label": "rebuild with other parts"
+            }
+          ]
+        },
+        {
+          "type": "resources",
+          "id": "resources",
+          "heading": "Resources",
+          "body": "Master artwork: lockup, full name, Arabic lockup and symbol in SVG, PDF and PNG, positive and reversed."
+        }
+      ],
+      "area": "brand"
+    },
+    {
+      "slug": "logo/symbol",
+      "section": "Logo",
+      "navLabel": "Symbol",
+      "title": "Symbol",
+      "tabs": [
+        "logo/tib-lockup",
+        "logo/symbol"
+      ],
+      "lead": "The sail is our shortest signature. A mast and a boom form a T for TIB, and the curved sail suggests movement and exchange. Use it alone when the brand is already clear.",
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/logo-symbol.jpg",
+        "alt": "The sail symbol in Deep Green on Bronze"
+      },
+      "blocks": [
+        {
+          "type": "construction",
+          "id": "construction",
+          "heading": "Construction",
+          "body": "The symbol is drawn on a square grid of 24 modules. Every height in the brand, from clear space to the wordmark, is a multiple of the module u.",
+          "metrics": [
+            [
+              "Height",
+              "24u"
+            ],
+            [
+              "Width",
+              "26.3u"
+            ],
+            [
+              "Boom height (x)",
+              "7.6u"
+            ],
+            [
+              "Sail base",
+              "17.5u"
+            ]
+          ],
+          "caption": "Measured on the master artwork at H = 24u."
+        },
+        {
+          "type": "app-icon",
+          "id": "app-icon",
+          "heading": "App icon",
+          "body": "The app icon is the symbol in Sand on Deep Green, centred, at 50% of the icon height. No gradients, no outline, no wordmark.",
+          "sizes": [
+            256,
+            180,
+            120,
+            60
+          ],
+          "bg": "#051B0E",
+          "fg": "#D2C5B5"
+        },
+        {
+          "type": "avatar",
+          "id": "avatar",
+          "heading": "Avatar",
+          "body": "For social profiles and contacts, the symbol sits in Gold inside a circle. Use the Deep Green circle on plum surfaces and the Night Plum circle on green ones.",
+          "contexts": [
+            {
+              "src": "assets/avatar-on-plum.jpg",
+              "caption": "Deep Green avatar on Plum #291E37"
+            },
+            {
+              "src": "assets/avatar-on-green.jpg",
+              "caption": "Plum avatar on Deep Green #01170A"
+            }
+          ],
+          "variants": [
+            {
+              "circle": "#051B0E",
+              "symbol": "#886835"
+            },
+            {
+              "circle": "#291E37",
+              "symbol": "#886835"
+            }
+          ],
+          "sizes": [
+            160,
+            96,
+            48
+          ]
+        },
+        {
+          "type": "resources",
+          "id": "resources",
+          "heading": "Resources",
+          "body": "Master artwork: lockup, full name, Arabic lockup and symbol in SVG, PDF and PNG, positive and reversed. Ask the TIB brand team for the latest files."
+        }
+      ],
+      "area": "brand"
     },
     {
       "slug": "color",
@@ -1025,10 +1523,10 @@
               "src": "assets/color-lockup-mahogany.jpg"
             },
             {
-              "src": "assets/color-arabic-green.jpg"
+              "src": "assets/color-arabic-green-v2.jpg"
             },
             {
-              "src": "assets/color-sand.jpg"
+              "src": "assets/color-sand-v2.jpg"
             },
             {
               "src": "assets/color-bronze.jpg"
@@ -1067,482 +1565,427 @@
           "body": "TIB_03 colour styles in Figma  ·  Palette as .ase and .clr on request"
         }
       ],
-      "area": "foundations"
+      "area": "brand"
     },
     {
-      "slug": "logo/tib-lockup",
-      "section": "Logo",
-      "navLabel": "TIB lockup",
-      "title": "TIB lockup",
+      "slug": "typography/typeface",
+      "section": "Typography",
+      "navLabel": "Typeface",
+      "title": "Typeface",
       "tabs": [
-        "logo/tib-lockup",
-        "logo/symbol"
+        "typography/typeface",
+        "typography/type-basics",
+        "typography/type-scale"
       ],
-      "lead": "The lockup joins the sail, whose mast and boom form a T, with the TIB wordmark. It is our signature on everything we make: always the same drawing, the same spacing and one colour.",
+      "lead": "TIB speaks with three voices. Marcellus, a flared serif rooted in classical inscriptions, gives the brand its calm authority. Readex Pro carries everything people read in Latin, and Markazi Text, a contemporary Naskh, gives Arabic the same warmth and dignity.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/logo-tib-lockup.jpg",
-        "alt": "TIB lockup in Gold on Deep Green"
+        "src": "assets/hero/typography-typeface.jpg",
+        "alt": "Aa in Marcellus and أب in Markazi Text, cropped large"
       },
       "blocks": [
         {
-          "type": "logo-tiles",
-          "id": "the-lockup",
-          "heading": "The lockup",
-          "body": "Symbol and wordmark share one height and one baseline. Use the positive lockup on light backgrounds and the reversed lockup on dark ones. Never redraw, re-space or retype it.",
-          "columns": 2,
-          "height": 360,
-          "logoHeight": 88,
-          "items": [
+          "type": "text",
+          "id": "our-typefaces",
+          "heading": "Our typefaces",
+          "body": "Marcellus is used for display only: headlines, titles and short statements. Readex Pro does the work of reading in Latin: body text, interface and data. Markazi Text sets every line of Arabic, from headlines to body. Three families, three jobs, never swapped."
+        },
+        {
+          "type": "specimen-columns",
+          "id": "subfamilies",
+          "heading": "Subfamilies",
+          "body": "Readex Pro is a variable family with six named weights. Markazi Text has four weights for Arabic. Marcellus comes in one weight with a small-caps companion for labels.",
+          "columns": [
             {
-              "logo": "lockup",
-              "bg": "#F2EEE8",
-              "fg": "#051B0E",
-              "caption": "The TIB lockup"
+              "family": "Readex Pro",
+              "role": "Latin · Text",
+              "font": "readex",
+              "items": [
+                {
+                  "text": "Readex Pro ExtraLight",
+                  "weight": 200
+                },
+                {
+                  "text": "Readex Pro Light",
+                  "weight": 300
+                },
+                {
+                  "text": "Readex Pro Regular",
+                  "weight": 400
+                },
+                {
+                  "text": "Readex Pro Medium",
+                  "weight": 500
+                },
+                {
+                  "text": "Readex Pro SemiBold",
+                  "weight": 600
+                },
+                {
+                  "text": "Readex Pro Bold",
+                  "weight": 700
+                }
+              ]
             },
             {
-              "logo": "lockup",
-              "bg": "#051B0E",
-              "fg": "#D2C5B5",
-              "caption": "Reversed TIB lockup"
+              "family": "Markazi Text",
+              "role": "Arabic · Display and text",
+              "font": "markazi",
+              "dir": "rtl",
+              "items": [
+                {
+                  "text": "مركزي عادي",
+                  "weight": 400
+                },
+                {
+                  "text": "مركزي متوسط",
+                  "weight": 500
+                },
+                {
+                  "text": "مركزي شبه عريض",
+                  "weight": 600
+                },
+                {
+                  "text": "مركزي عريض",
+                  "weight": 700
+                }
+              ]
+            },
+            {
+              "family": "Marcellus",
+              "role": "Latin · Display",
+              "font": "marcellus",
+              "items": [
+                {
+                  "text": "Marcellus Regular"
+                },
+                {
+                  "text": "Aa Bb Cc Dd Ee"
+                },
+                {
+                  "text": "0123456789"
+                },
+                {
+                  "text": "& ? ! @ % €"
+                }
+              ]
+            },
+            {
+              "family": "Marcellus SC",
+              "role": "Latin · Labels",
+              "font": "marcellus-sc",
+              "items": [
+                {
+                  "text": "Marcellus SC Regular"
+                },
+                {
+                  "text": "Halal · screened"
+                },
+                {
+                  "text": "Trade. Invest. Build."
+                },
+                {
+                  "text": "Since 2026"
+                }
+              ]
             }
           ]
         },
         {
-          "type": "logo-tiles",
-          "id": "versions",
-          "subheading": "Full name and Arabic lockups",
-          "columns": 2,
-          "height": 220,
-          "logoHeight": 56,
+          "type": "type-tester",
+          "id": "type-tester",
+          "heading": "Type tester",
+          "body": "Try the families at real sizes. Readex Pro and Markazi Text are paired by size and weight, so a line in either script feels the same.",
+          "latin": "Invest with a clear conscience. Halal portfolios, explained in plain words.",
+          "arabic": "استثمر بضميرٍ مرتاح. محافظ حلال نشرحها بكلمات بسيطة.",
+          "pangram": "The quick brown fox jumps over the lazy dog  0123456789",
+          "caption": "Latin: Readex Pro Regular at 64 px. Arabic: Markazi Text Regular at 56 px."
+        },
+        {
+          "type": "feature-cards",
+          "id": "typeface-features",
+          "heading": "Typeface features",
+          "body": "Both families are open source and built for screens. A few features do most of the work in TIB layouts.",
           "items": [
             {
-              "logo": "lockup-fullname",
-              "bg": "#ECE5D8",
-              "fg": "#051B0E",
-              "caption": "Full name · formal and legal use"
+              "sample": "1,234.50",
+              "font": "readex",
+              "weight": 500,
+              "title": "Tabular figures",
+              "body": "Balances and returns line up in tables."
             },
             {
-              "logo": "lockup-arabic",
-              "bg": "#ECE5D8",
-              "fg": "#051B0E",
-              "caption": "Arabic lockup · Arabic-first layouts",
-              "logoHeight": 72
+              "sample": "Aa",
+              "font": "readex",
+              "weight": 200,
+              "title": "Variable weight",
+              "body": "One axis from 200 to 700 for fine hierarchy."
+            },
+            {
+              "sample": "Aa <ar>أب</ar>",
+              "font": "readex",
+              "weight": 600,
+              "title": "Arabic pairing",
+              "body": "Markazi Text sets Arabic next to Readex Pro."
+            },
+            {
+              "sample": "Halal",
+              "font": "marcellus-sc",
+              "title": "Small caps labels",
+              "body": "Marcellus SC, tracked +80, for short labels."
+            }
+          ]
+        },
+        {
+          "type": "lists",
+          "id": "language-support",
+          "heading": "Language support",
+          "body": "Readex Pro covers Latin, Latin Extended and Vietnamese. Markazi Text covers Arabic and Latin and sets every Arabic line. Marcellus and Marcellus SC cover Latin and Latin Extended for display.",
+          "columns": [
+            {
+              "title": "Readex Pro",
+              "items": [
+                "Latin",
+                "Latin Extended",
+                "Vietnamese"
+              ]
+            },
+            {
+              "title": "Marcellus · Marcellus SC",
+              "items": [
+                "Latin",
+                "Latin Extended"
+              ]
+            },
+            {
+              "title": "Markazi Text",
+              "items": [
+                "Arabic",
+                "Latin"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "buttons",
+          "id": "where-to-get-them",
+          "heading": "Where to get them",
+          "body": "All four families are free and open source under the SIL Open Font License 1.1. Download them from Google Fonts for print, web and app work. Product teams load them from the app bundle, never from a CDN.",
+          "items": [
+            {
+              "label": "Readex Pro on Google Fonts",
+              "href": "https://fonts.google.com/specimen/Readex+Pro"
+            },
+            {
+              "label": "Marcellus on Google Fonts",
+              "href": "https://fonts.google.com/specimen/Marcellus"
+            },
+            {
+              "label": "Marcellus SC on Google Fonts",
+              "href": "https://fonts.google.com/specimen/Marcellus+SC"
+            },
+            {
+              "label": "Markazi Text on Google Fonts",
+              "href": "https://fonts.google.com/specimen/Markazi+Text"
             }
           ]
         },
         {
           "type": "text",
-          "id": "legal-requirements",
-          "heading": "Legal requirements",
-          "body": "The TIB name, symbol and lockup are trademarks of Tabadulat Islamic Brokerage. Always use the master artwork from the brand library; add a registration mark only once registration is granted in that market."
+          "id": "licenses",
+          "heading": "Open-source licenses",
+          "body": "The SIL Open Font License lets us use, embed and redistribute the fonts. It does not allow selling the font files on their own."
         },
         {
-          "type": "logo-tiles",
-          "id": "color",
-          "heading": "Color",
-          "body": "The lockup is always one colour, taken from the core palette. Deep Green, Night Plum and Gold are the signatures; Sand and Cream reverse them on dark fields.",
-          "subheading": "Positive logo",
-          "columns": 4,
-          "height": 180,
-          "logoHeight": 48,
-          "items": [
-            {
-              "logo": "lockup",
-              "bg": "#F2EEE8",
-              "fg": "#051B0E",
-              "caption": "Deep Green on Cream"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#F2EEE8",
-              "fg": "#2F2141",
-              "caption": "Night Plum on Cream"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#F2EEE8",
-              "fg": "#886835",
-              "caption": "Gold on Cream"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#F2EEE8",
-              "fg": "#4E3A67",
-              "caption": "Plum 70 on Cream"
-            }
-          ]
-        },
-        {
-          "type": "logo-tiles",
-          "id": "color-reversed",
-          "subheading": "Reversed logo",
-          "columns": 4,
-          "height": 180,
-          "logoHeight": 48,
-          "items": [
-            {
-              "logo": "lockup",
-              "bg": "#452311",
-              "fg": "#886835",
-              "caption": "Gold on Ochre 100"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#0F3820",
-              "fg": "#886835",
-              "caption": "Gold on Green 70"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#051B0E",
-              "fg": "#886835",
-              "caption": "Gold on Deep Green"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#2F2141",
-              "fg": "#886835",
-              "caption": "Gold on Night Plum"
-            }
-          ]
-        },
-        {
-          "type": "logo-tiles",
-          "id": "background-colors",
-          "heading": "Background colors",
-          "body": "Any background from the palette works if there are at least five steps between logo and background. When in doubt, use Deep Green or Cream.",
-          "subheading": "Positive logo",
-          "columns": 4,
-          "height": 160,
-          "logoHeight": 44,
-          "items": [
-            {
-              "logo": "lockup",
-              "bg": "#C5DACD",
-              "fg": "#051B0E",
-              "caption": "Deep Green on Green 10"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#D2C5B5",
-              "fg": "#051B0E",
-              "caption": "Deep Green on Sand"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#C7AA7E",
-              "fg": "#051B0E",
-              "caption": "Deep Green on Gold 30"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#C1B3D3",
-              "fg": "#2F2141",
-              "caption": "Night Plum on Plum 30"
-            }
-          ]
-        },
-        {
-          "type": "logo-tiles",
-          "id": "background-reversed",
-          "subheading": "Reversed logo",
-          "columns": 4,
-          "height": 160,
-          "logoHeight": 44,
-          "items": [
-            {
-              "logo": "lockup",
-              "bg": "#0F3820",
-              "fg": "#886835",
-              "caption": "Gold on Green 70"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#452311",
-              "fg": "#D2C5B5",
-              "caption": "Sand on Ochre 100"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#6A4C1A",
-              "fg": "#D2C5B5",
-              "caption": "Sand on Gold 70"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#4E3A67",
-              "fg": "#D2C5B5",
-              "caption": "Sand on Plum 70"
-            }
-          ]
-        },
-        {
-          "type": "logo-tiles",
-          "id": "colors-to-avoid",
-          "subheading": "Colors to avoid",
-          "columns": 4,
-          "height": 120,
-          "logoHeight": 36,
-          "verdict": "dont",
-          "items": [
-            {
-              "logo": "lockup",
-              "bg": "#D2C5B5",
-              "fg": "#C5DACD",
-              "caption": "Green 10 on Sand"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#0F3820",
-              "fg": "#673B24",
-              "caption": "Ochre 70 on Green 70"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#051B0E",
-              "fg": "#2F2141",
-              "caption": "Night Plum on Deep Green"
-            },
-            {
-              "logo": "lockup",
-              "bg": "#886835",
-              "fg": "#78654D",
-              "caption": "Sand 70 on Gold"
-            }
-          ]
-        },
-        {
-          "type": "clear-space",
-          "id": "usage",
-          "heading": "Usage",
-          "body": "Clear space equals x, the height of the boom: about a third of the logo height. Nothing enters it, not even photography edges or text.",
-          "caption": "x = height of the boom ≈ 7.6u, about a third of H (u = H / 24)",
-          "side": [
-            {
-              "title": "Alignment",
-              "body": "Align the lockup to the left margin of the grid, never centre it in body layouts. On covers and app icons it may be centred."
-            }
-          ],
-          "tableTitle": "Scale relationships",
-          "table": [
-            [
-              "Digital lockup",
-              "24 px"
-            ],
-            [
-              "Digital symbol",
-              "16 px"
-            ],
-            [
-              "Print lockup",
-              "6 mm"
-            ],
-            [
-              "Print symbol",
-              "4 mm"
-            ]
-          ],
-          "tableCaption": "Minimum heights. Below these, use the symbol alone."
-        },
-        {
-          "type": "do-dont",
-          "id": "usage-on-photography",
-          "heading": "Usage on photography",
-          "body": "Place the lockup in the calmest, darkest area of the image, in Sand or Cream. Keep clear space from faces and from the frame edge.",
-          "items": [
-            {
-              "src": "assets/photo-hijab-wide.jpg",
-              "do": true,
-              "caption": "lockup in a quiet, dark area with full clear space",
-              "logo": {
-                "fg": "#D2C5B5",
-                "position": "bottom-left"
-              }
-            },
-            {
-              "src": "assets/photo-bangs.jpg",
-              "do": false,
-              "caption": "lockup over a face or a busy, light area",
-              "logo": {
-                "fg": "#A79885",
-                "position": "top-center"
-              }
-            }
-          ]
-        },
-        {
-          "type": "misuse",
-          "id": "things-to-avoid",
-          "heading": "Things to avoid",
-          "body": "Protect the lockup. Use the supplied files and never alter them.",
-          "items": [
-            {
-              "effect": "stretch",
-              "label": "stretch or squash"
-            },
-            {
-              "effect": "rotate",
-              "label": "rotate"
-            },
-            {
-              "effect": "recolour",
-              "label": "change colours"
-            },
-            {
-              "effect": "shadow",
-              "label": "add effects"
-            },
-            {
-              "effect": "outline",
-              "label": "outline"
-            },
-            {
-              "effect": "respace",
-              "label": "re-space the wordmark"
-            },
-            {
-              "effect": "retype",
-              "label": "retype in another font"
-            },
-            {
-              "effect": "rebuild",
-              "label": "rebuild with other parts"
-            }
-          ]
-        },
-        {
-          "type": "resources",
-          "id": "resources",
-          "heading": "Resources",
-          "body": "Master artwork: lockup, full name, Arabic lockup and symbol in SVG, PDF and PNG, positive and reversed."
+          "type": "text",
+          "id": "feedback",
+          "heading": "Feedback and questions",
+          "body": "Missing a weight, a glyph or a language? Talk to the TIB brand team before using a substitute font."
         }
       ],
-      "area": "foundations"
+      "area": "brand"
     },
     {
-      "slug": "logo/symbol",
-      "section": "Logo",
-      "navLabel": "Symbol",
-      "title": "Symbol",
+      "slug": "typography/type-basics",
+      "section": "Typography",
+      "navLabel": "Type basics",
+      "title": "Type basics",
       "tabs": [
-        "logo/tib-lockup",
-        "logo/symbol"
+        "typography/typeface",
+        "typography/type-basics",
+        "typography/type-scale"
       ],
-      "lead": "The sail is our shortest signature. A mast and a boom form a T for TIB, and the curved sail suggests movement and exchange. Use it alone when the brand is already clear.",
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/logo-symbol.jpg",
-        "alt": "The sail symbol in Deep Green on Bronze"
-      },
+      "lead": "A few rules keep every layout calm and consistent, in both scripts.",
       "blocks": [
         {
-          "type": "construction",
-          "id": "construction",
-          "heading": "Construction",
-          "body": "The symbol is drawn on a square grid of 24 modules. Every height in the brand, from clear space to the wordmark, is a multiple of the module u.",
-          "metrics": [
-            [
-              "Height",
-              "24u"
-            ],
-            [
-              "Width",
-              "26.3u"
-            ],
-            [
-              "Boom height (x)",
-              "7.6u"
-            ],
-            [
-              "Sail base",
-              "17.5u"
-            ]
-          ],
-          "caption": "Measured on the master artwork at H = 24u."
-        },
-        {
-          "type": "app-icon",
-          "id": "app-icon",
-          "heading": "App icon",
-          "body": "The app icon is the symbol in Sand on Deep Green, centred, at 50% of the icon height. No gradients, no outline, no wordmark.",
-          "sizes": [
-            256,
-            180,
-            120,
-            60
-          ],
-          "bg": "#051B0E",
-          "fg": "#D2C5B5"
-        },
-        {
-          "type": "avatar",
-          "id": "avatar",
-          "heading": "Avatar",
-          "body": "For social profiles and contacts, the symbol sits in Gold inside a circle. Use the Deep Green circle on plum surfaces and the Night Plum circle on green ones.",
-          "contexts": [
+          "type": "rules",
+          "id": "principles",
+          "heading": "Typesetting principles",
+          "numbered": true,
+          "items": [
             {
-              "src": "assets/avatar-on-plum.jpg",
-              "caption": "Deep Green avatar on Plum #291E37"
+              "title": "Sentence case",
+              "body": "Headlines and buttons use sentence case. Marcellus SC is reserved for short labels and is always tracked +80."
             },
             {
-              "src": "assets/avatar-on-green.jpg",
-              "caption": "Plum avatar on Deep Green #01170A"
-            }
-          ],
-          "variants": [
-            {
-              "circle": "#051B0E",
-              "symbol": "#886835"
+              "title": "Align to the start",
+              "body": "Latin aligns left, Arabic aligns right. Never centre long text; centre only short statements on covers."
             },
             {
-              "circle": "#291E37",
-              "symbol": "#886835"
+              "title": "One display line",
+              "body": "Use one Marcellus statement per page. Everything else is Readex Pro or Markazi Text, so the voice stays special."
+            },
+            {
+              "title": "Comfortable measure",
+              "body": "Keep 45–75 characters per line in Latin and 40–60 in Arabic. Body never goes below 16 px on screen or 9 pt in print."
+            },
+            {
+              "title": "Numbers are data",
+              "body": "Set figures in Readex Pro with tabular numerals. Use Medium or SemiBold for balances and returns."
+            },
+            {
+              "title": "Mirror, don’t mix",
+              "body": "In Arabic layouts mirror the whole grid. Do not mix both scripts in one line unless it is a name or a number."
             }
-          ],
-          "sizes": [
-            160,
-            96,
-            48
           ]
-        },
-        {
-          "type": "resources",
-          "id": "resources",
-          "heading": "Resources",
-          "body": "Master artwork: lockup, full name, Arabic lockup and symbol in SVG, PDF and PNG, positive and reversed. Ask the TIB brand team for the latest files."
         }
       ],
-      "area": "foundations"
+      "area": "brand",
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/typography-type-basics.jpg",
+        "alt": "A paragraph in Readex Pro and Markazi Text set on a 56 px rhythm"
+      }
+    },
+    {
+      "slug": "typography/type-scale",
+      "section": "Typography",
+      "navLabel": "Type scale",
+      "title": "Type scale",
+      "tabs": [
+        "typography/typeface",
+        "typography/type-basics",
+        "typography/type-scale"
+      ],
+      "lead": "One scale for product and brand. Product sizes come from the app; display sizes step up for marketing.",
+      "blocks": [
+        {
+          "type": "type-scale",
+          "id": "scale",
+          "rows": [
+            {
+              "token": "caption-01",
+              "spec": "12 / 16",
+              "family": "Readex Pro Regular",
+              "font": "readex",
+              "size": 12,
+              "lh": 16
+            },
+            {
+              "token": "label-01",
+              "spec": "12 / 16 · +80",
+              "family": "Marcellus SC",
+              "font": "marcellus-sc",
+              "size": 12,
+              "lh": 16,
+              "tracking": 0.08
+            },
+            {
+              "token": "body-compact-01",
+              "spec": "13 / 18",
+              "family": "Readex Pro Regular",
+              "font": "readex",
+              "size": 13,
+              "lh": 18
+            },
+            {
+              "token": "body-01",
+              "spec": "15 / 22",
+              "family": "Readex Pro Regular",
+              "font": "readex",
+              "size": 15,
+              "lh": 22
+            },
+            {
+              "token": "title-01",
+              "spec": "22 / 28",
+              "family": "Marcellus",
+              "font": "marcellus",
+              "size": 22,
+              "lh": 28
+            },
+            {
+              "token": "heading-01",
+              "spec": "32 / 40",
+              "family": "Readex Pro Regular",
+              "font": "readex",
+              "size": 32,
+              "lh": 40
+            },
+            {
+              "token": "display-01",
+              "spec": "48 / 56",
+              "family": "Marcellus",
+              "font": "marcellus",
+              "size": 48,
+              "lh": 56
+            },
+            {
+              "token": "display-02",
+              "spec": "72 / 80",
+              "family": "Marcellus",
+              "font": "marcellus",
+              "size": 72,
+              "lh": 80
+            },
+            {
+              "token": "display-03",
+              "spec": "112 / 112",
+              "family": "Marcellus",
+              "font": "marcellus",
+              "size": 112,
+              "lh": 112
+            }
+          ],
+          "note": "Arabic lines use Markazi Text on the same tokens: title and display in Markazi Text Medium, body and captions in Markazi Text Regular."
+        }
+      ],
+      "area": "brand",
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/typography-type-scale.jpg",
+        "alt": "Aa in Marcellus at decreasing sizes, cropped, on Mahogany"
+      },
+      "firstGap": 32
     },
     {
       "slug": "patterns",
-      "area": "foundations",
+      "area": "brand",
       "section": "Patterns",
       "navLabel": "Patterns",
       "title": "Patterns",
-      "lead": "Patterns carry the symbol beyond the logo. They are built from the symbol itself, its circle, boom and sail, or from our line icons, and come in two treatments: outline for premium pieces and solid for everyday communication.",
+      "lead": "Patterns carry the symbol beyond the logo. Outline is our lead treatment: the symbol enlarged and drawn as a single fine line. Solid is secondary, for everyday communication. Both are built from the symbol, its circle, boom and sail, or from our line icons.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/patterns.jpg",
-        "alt": "The symbol repeated as a checkerboard in Night Plum and Deep Green"
+        "src": "assets/hero/patterns-outline.jpg",
+        "alt": "The boom and sail of the symbol enlarged as a fine Gold line on Deep Green"
       },
       "blocks": [
         {
           "type": "image-grid",
           "id": "two-treatments",
           "heading": "Two treatments",
-          "body": "How premium a piece needs to feel decides the treatment. Both start from the same symbol.",
+          "body": "Outline leads. Solid supports it. Both start from the same symbol.",
           "columns": 2,
           "aspect": "1 / 1",
           "items": [
             {
-              "src": "assets/patterns/outline-example.jpg",
-              "caption": "Outline · commercial and campaign pieces, where TIB must feel premium"
+              "src": "assets/patterns/outline-example-v2.jpg",
+              "caption": "Outline · the lead treatment, for campaigns and anything that must feel premium"
             },
             {
               "src": "assets/patterns/solid-example.jpg",
-              "caption": "Solid · internal and everyday communication, backgrounds and covers"
+              "caption": "Solid · secondary, for internal and everyday communication, backgrounds and covers"
             }
           ]
         },
@@ -1564,8 +2007,8 @@
         {
           "type": "image-grid",
           "id": "outline",
-          "heading": "Outline",
-          "body": "The premium treatment. The symbol is enlarged and drawn as a single line, so it frames the image instead of sitting on it.",
+          "heading": "Outline, the lead treatment",
+          "body": "Use outline first. The symbol is enlarged and drawn as a single line, so it frames the image instead of sitting on it.",
           "columns": 2,
           "aspect": "736 / 440",
           "items": [
@@ -1609,8 +2052,8 @@
         {
           "type": "image-grid",
           "id": "solid",
-          "heading": "Solid",
-          "body": "The everyday treatment. The symbol fills a grid and alternates two colours cell by cell, positive and negative.",
+          "heading": "Solid, the secondary treatment",
+          "body": "For everyday pieces where outline isn’t possible. The symbol fills a grid and alternates two colours cell by cell, positive and negative.",
           "columns": 3,
           "aspect": "480 / 328",
           "items": [
@@ -1728,7 +2171,7 @@
               "zoom": 1.9
             },
             {
-              "src": "assets/photo-posters.jpg",
+              "src": "assets/photo-posters-v2.jpg",
               "title": "Context",
               "body": "The brand in the world: print, product and places.",
               "position": "50% 50%"
@@ -1776,7 +2219,7 @@
           ]
         }
       ],
-      "area": "foundations"
+      "area": "brand"
     },
     {
       "slug": "photography/tips-and-techniques",
@@ -1921,11 +2364,11 @@
           ]
         }
       ],
-      "area": "foundations"
+      "area": "brand"
     },
     {
       "slug": "photography/cultural-references",
-      "area": "foundations",
+      "area": "brand",
       "section": "Photography",
       "navLabel": "Cultural references",
       "title": "Cultural references",
@@ -2137,7 +2580,7 @@
           "href": "#"
         }
       ],
-      "area": "foundations"
+      "area": "brand"
     },
     {
       "slug": "iconography/design",
@@ -2175,7 +2618,7 @@
           ]
         }
       ],
-      "area": "foundations",
+      "area": "brand",
       "hero": {
         "type": "image",
         "src": "assets/hero/iconography-design.jpg",
@@ -2233,11 +2676,107 @@
           "body": "A full set on Deep Green: line icons and data figures share one stroke, one colour and one typeface."
         }
       ],
-      "area": "foundations",
+      "area": "brand",
       "hero": {
         "type": "image",
         "src": "assets/hero/iconography-usage.jpg",
         "alt": "The six line icons at the same weight"
+      }
+    },
+    {
+      "slug": "brand/templates",
+      "area": "brand",
+      "section": "Templates",
+      "navLabel": "Templates",
+      "title": "Templates",
+      "lead": "Starting points for the most common pieces. Each one already follows the grid, colour and type rules, so new work starts on brand.",
+      "blocks": [
+        {
+          "type": "image-grid",
+          "id": "starting-points",
+          "heading": "Starting points",
+          "body": "Key visuals from the identity, ready to adapt.",
+          "columns": 3,
+          "items": [
+            {
+              "src": "assets/color-lockup-mahogany.jpg",
+              "caption": "Presentation cover"
+            },
+            {
+              "src": "assets/color-arabic-green-v2.jpg",
+              "caption": "Social banner · Arabic"
+            },
+            {
+              "src": "assets/color-sand-v2.jpg",
+              "caption": "Outline pattern on Sand"
+            },
+            {
+              "src": "assets/photo-posters-v2.jpg",
+              "caption": "Posters"
+            },
+            {
+              "src": "assets/color-quad.jpg",
+              "caption": "Colour system"
+            },
+            {
+              "src": "assets/gradient-example.jpg",
+              "caption": "Data highlight"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "id": "formats",
+          "heading": "Formats",
+          "body": "Standard sizes for each template.",
+          "columns": [
+            "Template",
+            "Size",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Instagram post",
+              "1080 × 1350 px",
+              "One message, symbol bottom corner"
+            ],
+            [
+              "Instagram story",
+              "1080 × 1920 px",
+              "Keep 250 px clear top and bottom"
+            ],
+            [
+              "LinkedIn banner",
+              "1584 × 396 px",
+              "Lockup left, photo right"
+            ],
+            [
+              "Presentation",
+              "1920 × 1080 px",
+              "Cover, divider, content, closing"
+            ],
+            [
+              "Email signature",
+              "600 px wide",
+              "Lockup 24 px high, no images of text"
+            ],
+            [
+              "Business card",
+              "85 × 55 mm",
+              "Deep Green front, Sand back"
+            ],
+            [
+              "Letterhead",
+              "A4",
+              "Lockup top left, 20 mm margins"
+            ]
+          ]
+        }
+      ],
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/brand-templates-v2.jpg",
+        "alt": "Two posters on a wall"
       }
     },
     {
@@ -2291,7 +2830,7 @@
           ]
         }
       ],
-      "area": "foundations"
+      "area": "brand"
     },
     {
       "slug": "ux/layout",
@@ -2366,7 +2905,7 @@
           "note": "Tablet and desktop values are proposals; mobile is measured from the current app."
         }
       ],
-      "area": "foundations",
+      "area": "brand",
       "hero": {
         "type": "image",
         "src": "assets/hero/ux-layout.jpg",
@@ -2448,11 +2987,213 @@
           ]
         }
       ],
-      "area": "foundations",
+      "area": "brand",
       "hero": {
         "type": "image",
         "src": "assets/hero/ux-components.jpg",
         "alt": "Input, buttons, toggle, chips and a card at 2×"
+      }
+    },
+    {
+      "slug": "resources/downloads",
+      "area": "resources",
+      "section": "Downloads",
+      "navLabel": "Downloads",
+      "title": "Downloads",
+      "lead": "Master files for everything in this guideline. Always download from here instead of reusing files from old projects.",
+      "blocks": [
+        {
+          "type": "downloads",
+          "id": "files",
+          "heading": "Files",
+          "columns": 3,
+          "items": [
+            {
+              "title": "Logos",
+              "body": "Lockup, full name, Arabic lockup and symbol, positive and reversed.",
+              "formats": [
+                "SVG",
+                "PDF",
+                "PNG"
+              ],
+              "href": "#"
+            },
+            {
+              "title": "Fonts",
+              "body": "Marcellus, Marcellus SC, Readex Pro and Markazi Text, all under the SIL Open Font License.",
+              "formats": [
+                "Google Fonts"
+              ],
+              "href": "https://fonts.google.com/specimen/Markazi+Text"
+            },
+            {
+              "title": "Colour",
+              "body": "Core palette, families and photo palette as styles and swatches.",
+              "formats": [
+                "Figma styles",
+                "ASE",
+                "CLR"
+              ],
+              "href": "#"
+            },
+            {
+              "title": "Icons",
+              "body": "The line icon set with progress icons.",
+              "formats": [
+                "SVG",
+                "Figma"
+              ],
+              "href": "#"
+            },
+            {
+              "title": "Photography",
+              "body": "Approved portraits, close-ups and details, graded to the photo palette.",
+              "formats": [
+                "JPG"
+              ],
+              "href": "#"
+            },
+            {
+              "title": "Templates",
+              "body": "Presentation, social, email signature and stationery.",
+              "formats": [
+                "Figma",
+                "PPTX"
+              ],
+              "href": "#"
+            },
+            {
+              "title": "Product kit",
+              "body": "Components and tokens for the app, in both themes.",
+              "formats": [
+                "Figma"
+              ],
+              "href": "#"
+            },
+            {
+              "title": "This guideline",
+              "body": "The Figma file behind these pages.",
+              "formats": [
+                "Figma"
+              ],
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "access",
+          "heading": "Access",
+          "body": "Files marked Figma are shared with TIB teams and agencies on request. Ask the brand team for access."
+        }
+      ],
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/resources-downloads.jpg",
+        "alt": "The sail, cropped large"
+      }
+    },
+    {
+      "slug": "resources/whats-new",
+      "area": "resources",
+      "section": "What’s new",
+      "navLabel": "What’s new",
+      "title": "What’s new",
+      "lead": "Changes to the guideline, newest first.",
+      "blocks": [
+        {
+          "type": "timeline",
+          "id": "changes",
+          "items": [
+            {
+              "date": "29 Nov 2026",
+              "title": "Final colour palette and review",
+              "items": [
+                "Final palette: three core colours (Deep Green, Night Plum, Gold) and five families of five steps.",
+                "TIB_03 colour styles replace TIB and TIB_02; colour variables removed.",
+                "Icons drawn in Gold 70; Bronze, Mahogany and Taupe retired from the palette.",
+                "Full-bleed heroes under the tabs on every page.",
+                "New page: Photography · Cultural references.",
+                "New page: Foundations · Patterns, outline and solid."
+              ]
+            },
+            {
+              "date": "28 Nov 2026",
+              "title": "Guideline on the web",
+              "items": [
+                "Foundations, Product, Brand center and Resources published as one site.",
+                "Markazi Text added as the Arabic typeface.",
+                "Line icons replace the isometric icon set.",
+                "New sections: why these colours, gradients, other uses of colour and avatar."
+              ]
+            },
+            {
+              "date": "26 Nov 2026",
+              "title": "Photo palette",
+              "items": [
+                "Ochre, Mahogany, Skin and Sage families defined from the photography.",
+                "Night Plum added as a second dark field."
+              ]
+            }
+          ]
+        }
+      ],
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/resources-whats-new.jpg",
+        "alt": "28 · 11 · 2026 on Night Plum"
+      }
+    },
+    {
+      "slug": "resources/help",
+      "area": "resources",
+      "section": "Help",
+      "navLabel": "Help",
+      "title": "Help",
+      "lead": "Answers to the questions we hear most, and who to ask when the guideline does not cover your case.",
+      "blocks": [
+        {
+          "type": "faq",
+          "id": "faq",
+          "heading": "Frequently asked questions",
+          "items": [
+            {
+              "q": "Can I use the symbol without the wordmark?",
+              "a": "Yes, when the brand is already clear: the app icon, avatars, favicons and as a sign-off on photography."
+            },
+            {
+              "q": "Which typeface do I use for Arabic?",
+              "a": "Markazi Text, for headlines and body. Readex Pro and Marcellus are for Latin only."
+            },
+            {
+              "q": "Can I use the gradient as a background?",
+              "a": "Only for hero moments and data highlights, over Night, at 50% opacity. Never behind long text."
+            },
+            {
+              "q": "Can I use the gain and loss colours in marketing?",
+              "a": "No. They belong to the product, always with a sign and an arrow. In marketing, use the core palette."
+            },
+            {
+              "q": "Can I translate English copy into Arabic?",
+              "a": "Arabic copy is written, not translated. Brief both languages from the same message."
+            },
+            {
+              "q": "Who approves a piece that mentions halal?",
+              "a": "The Shariah team, after the brand review."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "contact",
+          "heading": "Contact",
+          "body": "For anything else, contact the TIB brand team. Include the piece, the channel and the date you need it by."
+        }
+      ],
+      "hero": {
+        "type": "image",
+        "src": "assets/hero/resources-help.jpg",
+        "alt": "Close-up portrait"
       }
     },
     {
@@ -2898,73 +3639,6 @@
       }
     },
     {
-      "slug": "product/patterns",
-      "area": "product",
-      "section": "Patterns",
-      "navLabel": "Patterns",
-      "title": "Patterns",
-      "lead": "Patterns describe how components come together. The Explore home grows with the investor: it guides on the first visit and gets out of the way once they are regular.",
-      "blocks": [
-        {
-          "type": "phones",
-          "id": "progressive-home",
-          "heading": "A home that grows with you",
-          "body": "The same Explore screen in three moments. Funding and learning lead on day one; lists, results and the briefing take over as the investor settles in.",
-          "items": [
-            {
-              "src": "assets/screen-dark-1.jpg",
-              "caption": "First visit · fund your account"
-            },
-            {
-              "src": "assets/screen-dark-2.jpg",
-              "caption": "Getting started · ready to invest"
-            },
-            {
-              "src": "assets/screen-dark-3.jpg",
-              "caption": "Regular · lists and results"
-            }
-          ]
-        },
-        {
-          "type": "rules",
-          "id": "pattern-library",
-          "heading": "Pattern library",
-          "body": "The patterns used across the Explore screens.",
-          "items": [
-            {
-              "title": "AI briefing",
-              "body": "Two or three moves of the day with their source and time, a clear ‘AI summary · not investment advice’ label and a link to more news."
-            },
-            {
-              "title": "Lists and watchlists",
-              "body": "Segmented lists (Following, Tech, Long term) with price and change; Shariah-screened assets carry the diamond mark."
-            },
-            {
-              "title": "Results calendar",
-              "body": "Upcoming results for assets the investor owns or follows, with date and time of day, and a short lesson on what results mean."
-            },
-            {
-              "title": "Themes",
-              "body": "Ready-made collections such as Shariah-screened or Pays a dividend, shown as cards with the number of assets."
-            },
-            {
-              "title": "Learn in context",
-              "body": "One-line lessons placed next to the thing they explain, with reading time, never as a pop-up."
-            },
-            {
-              "title": "Delayed data",
-              "body": "Every price area says when data is delayed and the time it was last updated."
-            }
-          ]
-        }
-      ],
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/product-patterns.jpg",
-        "alt": "Four moments of the home screen"
-      }
-    },
-    {
       "slug": "product/content-and-accessibility",
       "area": "product",
       "section": "Content and accessibility",
@@ -3110,805 +3784,70 @@
       }
     },
     {
-      "slug": "brand/who-we-are",
-      "area": "brand",
-      "section": "Who we are",
-      "navLabel": "Who we are",
-      "title": "Who we are",
-      "lead": "The new generation of finance will be built on timeless principles that put fairness, transparency and responsible ways to spend and build wealth at the heart of everything.",
+      "slug": "product/patterns",
+      "area": "product",
+      "section": "Patterns",
+      "navLabel": "Patterns",
+      "title": "Patterns",
+      "lead": "Patterns describe how components come together. The Explore home grows with the investor: it guides on the first visit and gets out of the way once they are regular.",
       "blocks": [
         {
-          "type": "statement",
-          "id": "line",
-          "text": "Trade. Invest. Build.",
-          "caption": "Our line. Use it as written, once per piece."
-        },
-        {
-          "type": "rules",
-          "id": "foundations",
-          "heading": "Purpose, vision and mission",
-          "body": "Why TIB exists, where it is going and how it gets there.",
-          "numbered": true,
+          "type": "phones",
+          "id": "progressive-home",
+          "heading": "A home that grows with you",
+          "body": "The same Explore screen in three moments. Funding and learning lead on day one; lists, results and the briefing take over as the investor settles in.",
           "items": [
             {
-              "title": "Purpose",
-              "body": "To build wealth in good faith."
+              "src": "assets/screen-dark-1.jpg",
+              "caption": "First visit · fund your account"
             },
             {
-              "title": "Vision",
-              "body": "Wealth built in good faith."
+              "src": "assets/screen-dark-2.jpg",
+              "caption": "Getting started · ready to invest"
             },
             {
-              "title": "Mission",
-              "body": "To make faith-guided finance available to those who believe wealth should be built in good faith."
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "id": "positioning",
-          "heading": "Positioning",
-          "body": "TIB makes it possible to build wealth in line with faith. That means intelligent financial tools, global opportunities and complete transparency that put the value back in people’s hands."
-        },
-        {
-          "type": "cards",
-          "id": "promise",
-          "heading": "Promise",
-          "body": "Two options, for review with TIB.",
-          "columns": 2,
-          "items": [
-            {
-              "title": "Build your future, grounded in timeless principles.",
-              "body": "Speaks to the person and their long-term goals.",
-              "meta": "Option 1"
-            },
-            {
-              "title": "Financial possibilities grounded in timeless principles.",
-              "body": "Speaks to the range of what TIB makes possible.",
-              "meta": "Option 2"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "id": "territory",
-          "heading": "Territory",
-          "body": "Principled financial progress, or principled financial freedom. The space TIB owns in every piece of communication; the final word is to be chosen with TIB."
-        },
-        {
-          "type": "rules",
-          "id": "audience",
-          "heading": "Who we’re here for",
-          "body": "People who want to make more of their money, build wealth and pursue their ambitions without compromising their values. What unites them isn’t age, nationality or religion. Our first market is the UAE, where expatriates are around 88.5% of the population.",
-          "items": [
-            {
-              "title": "Long-term wealth builders",
-              "body": "Growing their wealth through Shariah-compliant ETFs, with clear information about holdings, costs, screening and risk."
-            },
-            {
-              "title": "Active investors",
-              "body": "Self-directed investors seeking global stocks, reliable execution, transparent fees and straightforward Shariah screening."
-            },
-            {
-              "title": "Goal-oriented savers",
-              "body": "Individuals and families looking for Murabaha savings plans with a clear expected profit, flexible options and transparent terms."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "brand/story",
-      "area": "brand",
-      "section": "Brand story",
-      "navLabel": "Brand story",
-      "title": "Brand story",
-      "lead": "TIB stands for The Islamic Brokerage: one place for all your investments and savings, wherever you are on your financial journey.",
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/brand-story.jpg",
-        "alt": "Tabadulat in Latin and Arabic, with the sail"
-      },
-      "blocks": [
-        {
-          "type": "rules",
-          "id": "name",
-          "heading": "Our name",
-          "body": "One consumer brand, with the company behind it.",
-          "items": [
-            {
-              "title": "TIB",
-              "body": "The consumer brand. Always three capitals, never TIBB or TAIB. It stays in Latin letters in Arabic copy."
-            },
-            {
-              "title": "The Islamic Brokerage",
-              "body": "What TIB stands for. Use it as the descriptor, after the name or under the lockup."
-            },
-            {
-              "title": "TIB by Tabadulat",
-              "body": "For corporate and B2B materials. Tabadulat, meaning exchange, is the company and the infrastructure behind TIB."
+              "src": "assets/screen-dark-3.jpg",
+              "caption": "Regular · lists and results"
             }
           ]
         },
         {
           "type": "rules",
-          "id": "why",
-          "heading": "Why people choose TIB",
-          "numbered": true,
+          "id": "pattern-library",
+          "heading": "Pattern library",
+          "body": "The patterns used across the Explore screens.",
           "items": [
             {
-              "title": "Simplicity",
-              "body": "Everything you need, in one place."
+              "title": "AI briefing",
+              "body": "Two or three moves of the day with their source and time, a clear ‘AI summary · not investment advice’ label and a link to more news."
             },
             {
-              "title": "Intelligence",
-              "body": "Expert insights, made accessible."
+              "title": "Lists and watchlists",
+              "body": "Segmented lists (Following, Tech, Long term) with price and change; Shariah-screened assets carry the diamond mark."
             },
             {
-              "title": "Value",
-              "body": "Do more with your money."
+              "title": "Results calendar",
+              "body": "Upcoming results for assets the investor owns or follows, with date and time of day, and a short lesson on what results mean."
             },
             {
-              "title": "Opportunity",
-              "body": "More ways to build wealth, globally."
+              "title": "Themes",
+              "body": "Ready-made collections such as Shariah-screened or Pays a dividend, shown as cards with the number of assets."
             },
             {
-              "title": "Principles",
-              "body": "Stay true to your values."
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "id": "principle",
-          "heading": "Shariah through proof, not decoration",
-          "body": "Shariah compliance is shown through transparent screening, governance, product design and evidence, never through decorative cultural or religious references. This guides the brand, the product and every piece of communication."
-        },
-        {
-          "type": "rules",
-          "id": "personality",
-          "heading": "Personality",
-          "body": "How we want to be perceived: comfortable alongside established banks and global asset managers, with a distinctive, contemporary identity.",
-          "items": [
-            {
-              "title": "Confident",
-              "body": "We know our subject and speak with conviction. Never arrogant or intimidating."
+              "title": "Learn in context",
+              "body": "One-line lessons placed next to the thing they explain, with reading time, never as a pop-up."
             },
             {
-              "title": "Human",
-              "body": "Approachable, warm and relatable. We speak to people as individuals, not financial experts."
-            },
-            {
-              "title": "Clear",
-              "body": "We make complex financial information easy to understand, without jargon."
-            },
-            {
-              "title": "Forward-thinking",
-              "body": "Modern, ambitious and intelligent. Modern, never trend-driven."
-            },
-            {
-              "title": "Trustworthy",
-              "body": "Dependable and consistent. We take people’s money seriously and are built for permanence."
-            },
-            {
-              "title": "Principled",
-              "body": "We hold ourselves to clear rules and explain them openly. Premium in our standards, never exclusive in who we serve."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "brand/voice-and-tone",
-      "area": "brand",
-      "section": "Voice and tone",
-      "navLabel": "Voice and tone",
-      "title": "Voice and tone",
-      "lead": "We speak with honesty, confidence and clarity. We say what we mean, back up what we say and never promise what we can’t deliver.",
-      "blocks": [
-        {
-          "type": "rules",
-          "id": "voice",
-          "heading": "Our voice",
-          "items": [
-            {
-              "title": "Honest, not misleading",
-              "body": "We’re transparent about costs, risks and benefits. We back up our claims and don’t hide behind the small print."
-            },
-            {
-              "title": "Warm, not overly casual",
-              "body": "Human, approachable and encouraging, with the credibility people expect from a financial platform."
-            },
-            {
-              "title": "Clear, not complicated",
-              "body": "Straightforward language. We explain financial concepts simply and avoid jargon."
-            },
-            {
-              "title": "Optimistic, not unrealistic",
-              "body": "We focus on possibilities and ambitions, while staying honest about risks and outcomes."
-            },
-            {
-              "title": "Inclusive, not exclusive",
-              "body": "We make our principles clear without assuming everyone shares the same reasons for being here."
-            },
-            {
-              "title": "Confident, not arrogant",
-              "body": "We speak with authority and conviction, without exaggerating or talking down to people."
-            }
-          ]
-        },
-        {
-          "type": "compare",
-          "id": "we-say",
-          "heading": "We say, we don’t say",
-          "left": "We say",
-          "right": "We don’t say",
-          "rows": [
-            [
-              "0% commission on US stock and ETF trades",
-              "Zero commission, free"
-            ],
-            [
-              "No TIB fees on deposits and withdrawals",
-              "Instant (only open banking and card top-ups are)"
-            ],
-            [
-              "Murabaha savings plans",
-              "Deposits"
-            ],
-            [
-              "Expected profit of up to [x]%, T&Cs apply",
-              "Interest, guaranteed returns"
-            ],
-            [
-              "Every stock shows its Shariah status and screening date",
-              "100% halal, guaranteed"
-            ],
-            [
-              "Payments and everyday banking: coming soon",
-              "Available now"
-            ],
-            [
-              "Shariah",
-              "Shariah, Shari’ah"
-            ]
-          ],
-          "body": "Our word bonfire: what we say, and what goes on the fire."
-        },
-        {
-          "type": "rules",
-          "id": "writing",
-          "heading": "Writing rules",
-          "items": [
-            {
-              "title": "Sentence case",
-              "body": "For headlines, buttons and navigation: “Start investing”, not “Start Investing”."
-            },
-            {
-              "title": "Short and active",
-              "body": "One idea per sentence. Talk to “you”, speak as “we”."
-            },
-            {
-              "title": "Numbers as numerals",
-              "body": "“3 ways to save”, “0%”. No space before %. AED 1,000. Dates as 25 November 2026."
-            },
-            {
-              "title": "Explain on first use",
-              "body": "Murabaha, sukuk, zakat and purification get a plain-English line the first time."
-            },
-            {
-              "title": "No hype",
-              "body": "No exclamation marks, no emojis and no superlatives we can’t prove, like “best” or “cheapest”."
-            },
-            {
-              "title": "Arabic, written natively",
-              "body": "Arabic copy is written by a native writer, never translated from English, with the same voice and claims rules."
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "id": "tone",
-          "heading": "Tone by moment",
-          "columns": [
-            "Moment",
-            "Tone",
-            "Example"
-          ],
-          "rows": [
-            [
-              "Onboarding",
-              "Warm, guiding",
-              "Let’s set up your account. It takes about five minutes."
-            ],
-            [
-              "A loss",
-              "Calm, factual",
-              "Your portfolio is down 3% this week. Markets move; here is why."
-            ],
-            [
-              "A milestone",
-              "Quietly proud",
-              "One year of investing every month. Well done."
-            ],
-            [
-              "An error",
-              "Clear, helpful",
-              "We couldn’t confirm your ID. Try a brighter photo of the front."
-            ]
-          ]
-        }
-      ],
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/brand-voice-and-tone-v2.jpg",
-        "alt": "Trade. Invest. Build. set large in Gold on Deep Green"
-      }
-    },
-    {
-      "slug": "brand/messaging",
-      "area": "brand",
-      "section": "Messaging",
-      "navLabel": "Messaging",
-      "title": "Messaging",
-      "lead": "The words we use to introduce TIB. Use them as written; adapt length, never meaning.",
-      "blocks": [
-        {
-          "type": "statement",
-          "id": "tagline",
-          "text": "Trade. Invest. Build.",
-          "caption": "Our line. Use it once per piece, never with another line."
-        },
-        {
-          "type": "rules",
-          "id": "boilerplate",
-          "heading": "Boilerplate",
-          "items": [
-            {
-              "title": "One line",
-              "body": "TIB makes it possible to build wealth in line with faith."
-            },
-            {
-              "title": "Short",
-              "body": "TIB, The Islamic Brokerage, is one place for all your investments and savings, wherever you are on your financial journey."
-            },
-            {
-              "title": "Long",
-              "body": "TIB makes it possible to build wealth in line with faith. That means intelligent financial tools, global opportunities and complete transparency that put the value back in people’s hands. Invest in global stocks and ETFs, save with Murabaha savings plans, and see the Shariah status of everything you hold. TIB is built by Tabadulat."
-            }
-          ]
-        },
-        {
-          "type": "cards",
-          "id": "key-messages",
-          "heading": "Key messages",
-          "body": "What we prove, and the question each one answers.",
-          "columns": 2,
-          "items": [
-            {
-              "title": "Fairness",
-              "body": "Am I getting good value? 0% commission on US stock and ETF trades. No TIB fees on deposits and withdrawals. Murabaha savings plans with an expected profit of up to [x]%, T&Cs apply.",
-              "meta": "Proof · fees and terms shown upfront"
-            },
-            {
-              "title": "Completeness",
-              "body": "Can I manage more of my financial life in one place? Invest in stocks, ETFs and global markets. Save with Murabaha savings plans. Advanced stock analysis and AI insights. Payments, everyday banking and spending coming soon.",
-              "meta": "Proof · one app for investing and saving"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "id": "guardrails",
-          "heading": "Claims guardrails",
-          "body": "These apply to the app, marketing and every template.",
-          "columns": [
-            "Topic",
-            "Rule"
-          ],
-          "rows": [
-            [
-              "Shariah status",
-              "Every stock and ETF shows a Shariah status badge with its screening date."
-            ],
-            [
-              "Prices",
-              "Show a delayed-price label and an “as of” date and time."
-            ],
-            [
-              "Regulator",
-              "No FSRA logo, and nothing that implies regulator endorsement."
-            ],
-            [
-              "FX",
-              "No “competitive FX rates” until Product confirms the FX position."
-            ],
-            [
-              "Coming soon",
-              "Everyday banking, payments and spending appear only as “coming soon”."
-            ],
-            [
-              "Risk",
-              "Every template has a fixed space for “Capital at risk. Not investment advice.”, never smaller than the main claim."
-            ]
-          ]
-        },
-        {
-          "type": "text",
-          "id": "status",
-          "heading": "Status",
-          "body": "Draft for review by the TIB brand, compliance and Shariah teams. Figures marked [x] are to be confirmed by Product."
-        }
-      ],
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/brand-messaging-v2.jpg",
-        "alt": "The sail with Trade. Invest. Build. in Cream on Mahogany"
-      }
-    },
-    {
-      "slug": "brand/templates",
-      "area": "brand",
-      "section": "Templates",
-      "navLabel": "Templates",
-      "title": "Templates",
-      "lead": "Starting points for the most common pieces. Each one already follows the grid, colour and type rules, so new work starts on brand.",
-      "blocks": [
-        {
-          "type": "image-grid",
-          "id": "starting-points",
-          "heading": "Starting points",
-          "body": "Key visuals from the identity, ready to adapt.",
-          "columns": 3,
-          "items": [
-            {
-              "src": "assets/color-lockup-mahogany.jpg",
-              "caption": "Presentation cover"
-            },
-            {
-              "src": "assets/color-arabic-green.jpg",
-              "caption": "Social banner · Arabic"
-            },
-            {
-              "src": "assets/color-sand.jpg",
-              "caption": "Campaign key visual"
-            },
-            {
-              "src": "assets/photo-posters.jpg",
-              "caption": "Posters"
-            },
-            {
-              "src": "assets/color-quad.jpg",
-              "caption": "Colour system"
-            },
-            {
-              "src": "assets/gradient-example.jpg",
-              "caption": "Data highlight"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "id": "formats",
-          "heading": "Formats",
-          "body": "Standard sizes for each template.",
-          "columns": [
-            "Template",
-            "Size",
-            "Notes"
-          ],
-          "rows": [
-            [
-              "Instagram post",
-              "1080 × 1350 px",
-              "One message, symbol bottom corner"
-            ],
-            [
-              "Instagram story",
-              "1080 × 1920 px",
-              "Keep 250 px clear top and bottom"
-            ],
-            [
-              "LinkedIn banner",
-              "1584 × 396 px",
-              "Lockup left, photo right"
-            ],
-            [
-              "Presentation",
-              "1920 × 1080 px",
-              "Cover, divider, content, closing"
-            ],
-            [
-              "Email signature",
-              "600 px wide",
-              "Lockup 24 px high, no images of text"
-            ],
-            [
-              "Business card",
-              "85 × 55 mm",
-              "Deep Green front, Sand back"
-            ],
-            [
-              "Letterhead",
-              "A4",
-              "Lockup top left, 20 mm margins"
-            ]
-          ]
-        }
-      ],
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/brand-templates.jpg",
-        "alt": "Two posters on a wall"
-      }
-    },
-    {
-      "slug": "brand/approvals",
-      "area": "brand",
-      "section": "Approvals",
-      "navLabel": "Approvals",
-      "title": "Approvals",
-      "lead": "Anything that leaves TIB passes through the same short path. Financial promotions also need compliance, and anything that talks about Shariah needs the Shariah team.",
-      "blocks": [
-        {
-          "type": "rules",
-          "id": "process",
-          "heading": "From brief to publish",
-          "numbered": true,
-          "items": [
-            {
-              "title": "Brief",
-              "body": "Audience, message, channel and date, in one page."
-            },
-            {
-              "title": "Create",
-              "body": "Start from a template; use only approved photography and copy."
-            },
-            {
-              "title": "Brand review",
-              "body": "The brand team checks logo, colour, type and voice."
-            },
-            {
-              "title": "Shariah review",
-              "body": "Needed whenever a piece talks about halal, screening or Islamic principles."
-            },
-            {
-              "title": "Compliance review",
-              "body": "Needed for any financial promotion, price, return or risk statement."
-            },
-            {
-              "title": "Publish",
-              "body": "Store the final file and its approvals together."
-            }
-          ]
-        },
-        {
-          "type": "rules",
-          "id": "co-branding",
-          "heading": "Co-branding",
-          "body": "When TIB appears with partners, exchanges or scholars.",
-          "items": [
-            {
-              "title": "Equal weight",
-              "body": "Logos share the same optical height; neither dominates."
-            },
-            {
-              "title": "Clear space",
-              "body": "Keep at least 3x between logos, where x is the height of the boom."
-            },
-            {
-              "title": "Order",
-              "body": "TIB comes first: on the left in Latin layouts and on the right in Arabic layouts."
+              "title": "Delayed data",
+              "body": "Every price area says when data is delayed and the time it was last updated."
             }
           ]
         }
       ],
       "hero": {
         "type": "image",
-        "src": "assets/hero/brand-approvals.jpg",
-        "alt": "The lockup inside its clear space"
-      }
-    },
-    {
-      "slug": "resources/downloads",
-      "area": "resources",
-      "section": "Downloads",
-      "navLabel": "Downloads",
-      "title": "Downloads",
-      "lead": "Master files for everything in this guideline. Always download from here instead of reusing files from old projects.",
-      "blocks": [
-        {
-          "type": "downloads",
-          "id": "files",
-          "heading": "Files",
-          "columns": 3,
-          "items": [
-            {
-              "title": "Logos",
-              "body": "Lockup, full name, Arabic lockup and symbol, positive and reversed.",
-              "formats": [
-                "SVG",
-                "PDF",
-                "PNG"
-              ],
-              "href": "#"
-            },
-            {
-              "title": "Fonts",
-              "body": "Marcellus, Marcellus SC, Readex Pro and Markazi Text, all under the SIL Open Font License.",
-              "formats": [
-                "Google Fonts"
-              ],
-              "href": "https://fonts.google.com/specimen/Markazi+Text"
-            },
-            {
-              "title": "Colour",
-              "body": "Core palette, families and photo palette as styles and swatches.",
-              "formats": [
-                "Figma styles",
-                "ASE",
-                "CLR"
-              ],
-              "href": "#"
-            },
-            {
-              "title": "Icons",
-              "body": "The line icon set with progress icons.",
-              "formats": [
-                "SVG",
-                "Figma"
-              ],
-              "href": "#"
-            },
-            {
-              "title": "Photography",
-              "body": "Approved portraits, close-ups and details, graded to the photo palette.",
-              "formats": [
-                "JPG"
-              ],
-              "href": "#"
-            },
-            {
-              "title": "Templates",
-              "body": "Presentation, social, email signature and stationery.",
-              "formats": [
-                "Figma",
-                "PPTX"
-              ],
-              "href": "#"
-            },
-            {
-              "title": "Product kit",
-              "body": "Components and tokens for the app, in both themes.",
-              "formats": [
-                "Figma"
-              ],
-              "href": "#"
-            },
-            {
-              "title": "This guideline",
-              "body": "The Figma file behind these pages.",
-              "formats": [
-                "Figma"
-              ],
-              "href": "#"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "id": "access",
-          "heading": "Access",
-          "body": "Files marked Figma are shared with TIB teams and agencies on request. Ask the brand team for access."
-        }
-      ],
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/resources-downloads.jpg",
-        "alt": "The sail, cropped large"
-      }
-    },
-    {
-      "slug": "resources/whats-new",
-      "area": "resources",
-      "section": "What’s new",
-      "navLabel": "What’s new",
-      "title": "What’s new",
-      "lead": "Changes to the guideline, newest first.",
-      "blocks": [
-        {
-          "type": "timeline",
-          "id": "changes",
-          "items": [
-            {
-              "date": "29 Nov 2026",
-              "title": "Final colour palette and review",
-              "items": [
-                "Final palette: three core colours (Deep Green, Night Plum, Gold) and five families of five steps.",
-                "TIB_03 colour styles replace TIB and TIB_02; colour variables removed.",
-                "Icons drawn in Gold 70; Bronze, Mahogany and Taupe retired from the palette.",
-                "Full-bleed heroes under the tabs on every page.",
-                "New page: Photography · Cultural references.",
-                "New page: Foundations · Patterns, outline and solid."
-              ]
-            },
-            {
-              "date": "28 Nov 2026",
-              "title": "Guideline on the web",
-              "items": [
-                "Foundations, Product, Brand center and Resources published as one site.",
-                "Markazi Text added as the Arabic typeface.",
-                "Line icons replace the isometric icon set.",
-                "New sections: why these colours, gradients, other uses of colour and avatar."
-              ]
-            },
-            {
-              "date": "26 Nov 2026",
-              "title": "Photo palette",
-              "items": [
-                "Ochre, Mahogany, Skin and Sage families defined from the photography.",
-                "Night Plum added as a second dark field."
-              ]
-            }
-          ]
-        }
-      ],
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/resources-whats-new.jpg",
-        "alt": "28 · 11 · 2026 on Night Plum"
-      }
-    },
-    {
-      "slug": "resources/help",
-      "area": "resources",
-      "section": "Help",
-      "navLabel": "Help",
-      "title": "Help",
-      "lead": "Answers to the questions we hear most, and who to ask when the guideline does not cover your case.",
-      "blocks": [
-        {
-          "type": "faq",
-          "id": "faq",
-          "heading": "Frequently asked questions",
-          "items": [
-            {
-              "q": "Can I use the symbol without the wordmark?",
-              "a": "Yes, when the brand is already clear: the app icon, avatars, favicons and as a sign-off on photography."
-            },
-            {
-              "q": "Which typeface do I use for Arabic?",
-              "a": "Markazi Text, for headlines and body. Readex Pro and Marcellus are for Latin only."
-            },
-            {
-              "q": "Can I use the gradient as a background?",
-              "a": "Only for hero moments and data highlights, over Night, at 50% opacity. Never behind long text."
-            },
-            {
-              "q": "Can I use the gain and loss colours in marketing?",
-              "a": "No. They belong to the product, always with a sign and an arrow. In marketing, use the core palette."
-            },
-            {
-              "q": "Can I translate English copy into Arabic?",
-              "a": "Arabic copy is written, not translated. Brief both languages from the same message."
-            },
-            {
-              "q": "Who approves a piece that mentions halal?",
-              "a": "The Shariah team, after the brand review. See Approvals."
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "id": "contact",
-          "heading": "Contact",
-          "body": "For anything else, contact the TIB brand team. Include the piece, the channel and the date you need it by."
-        }
-      ],
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/resources-help.jpg",
-        "alt": "Close-up portrait"
+        "src": "assets/hero/product-patterns.jpg",
+        "alt": "Four moments of the home screen"
       }
     }
   ],
