@@ -1998,7 +1998,7 @@
       "section": "Patterns",
       "navLabel": "Patterns",
       "title": "Patterns",
-      "lead": "Patterns carry the symbol beyond the logo. Outline is our lead treatment: the symbol enlarged and drawn as a single fine line. Solid is secondary, for everyday communication. Both are built from the symbol, its circle, boom and sail, or from our line icons.",
+      "lead": "Patterns carry the symbol beyond the logo. Outline is our lead treatment: the symbol enlarged and drawn as a single fine line, for everything customers see. Solid is secondary: bolder and more playful, for internal pieces, hiring and swag. Both are built from the symbol, its circle, boom and sail, or from our line icons.",
       "hero": {
         "type": "image",
         "src": "assets/hero/patterns-outline.jpg",
@@ -2009,17 +2009,17 @@
           "type": "image-grid",
           "id": "two-treatments",
           "heading": "Two treatments",
-          "body": "Outline leads. Solid supports it. Both start from the same symbol.",
+          "body": "Outline is premium and leads. Solid is playful and stays behind the scenes.",
           "columns": 2,
           "aspect": "1 / 1",
           "items": [
             {
               "src": "assets/patterns/outline-example-v2.jpg",
-              "caption": "Outline · the lead treatment, for campaigns and anything that must feel premium"
+              "caption": "Outline · the lead treatment, for campaigns, the app, the website and anything customers see"
             },
             {
               "src": "assets/patterns/solid-example.jpg",
-              "caption": "Solid · secondary, for internal and everyday communication, backgrounds and covers"
+              "caption": "Solid · secondary, for internal communication, hiring, events and swag. Never on premium, customer-facing pieces"
             }
           ]
         },
@@ -2033,7 +2033,7 @@
             },
             {
               "title": "Solid",
-              "body": "The symbol repeated on a grid in two colours that swap from cell to cell, so each symbol turns into the next. Close in lightness, it reads as texture. It works over colour."
+              "body": "The symbol repeated on a grid in two colours that swap from cell to cell, so each symbol turns into the next. Bolder and more playful than outline. It works over colour."
             }
           ],
           "tight": true
@@ -2087,7 +2087,7 @@
           "type": "image-grid",
           "id": "solid",
           "heading": "Solid, the secondary treatment",
-          "body": "For everyday pieces where outline isn’t possible. The symbol fills a grid and alternates two colours cell by cell, positive and negative.",
+          "body": "The playful treatment, for pieces made by and for the TIB team: internal decks, hiring posts, events and swag. It is not premium, so it never replaces outline on campaigns, the app or the website.",
           "columns": 3,
           "aspect": "480 / 328",
           "items": [
