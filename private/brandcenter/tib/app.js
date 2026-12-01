@@ -218,11 +218,11 @@
       const ind = s.group ? ' in' : '';
       if (s.comingSoon) return grp + `<li class="sec soon${ind}" aria-disabled="true"><span>${esc(s.section)}</span><small>Coming soon</small></li>`;
       const on = s.section === page.section, single = s.pages.length === 1;
-      return grp + `<li class="sec${ind} ${on ? 'on' : ''}"><a href="#${H(s.pages[0])}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a></li>${on && !single ? s.pages.map(p => `<li class="sub${ind}"><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}</a></li>`).join('') : ''}`;
+      return grp + `<li class="sec${ind} ${on ? 'on' : ''}"><a href="#${H(s.pages[0])}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a></li>${!single ? s.pages.map(p => `<li class="sub${ind}"><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}</a></li>`).join('') : ''}`;
     }).join('')}</ul><p class="updated">${esc(site.updated)}</p>`;
 
-    const anchors = page.blocks.filter(b => b.heading && b.id).map(b => `<li><a href="#${H(page.slug)}" data-s="${b.id}">${esc(b.heading)}</a></li>`).join('');
-    const tabs = page.tabs ? `<div class="tabs">${page.tabs.map(t => `<a href="#${H(t)}" class="${t === page.slug ? 'on' : ''}">${esc(bySlug(t)?.navLabel || t)}</a>`).join('')}</div>` : '';
+    const anchors = '' && page.blocks.filter(b => b.heading && b.id).map(b => `<li><a href="#${H(page.slug)}" data-s="${b.id}">${esc(b.heading)}</a></li>`).join('');
+    const tabs = false && page.tabs ? `<div class="tabs">${page.tabs.map(t => `<a href="#${H(t)}" class="${t === page.slug ? 'on' : ''}">${esc(bySlug(t)?.navLabel || t)}</a>`).join('')}</div>` : '';
     const lead = page.lead ? `<p class="lead">${txt(page.lead)}</p>` : '';
 
     const heroFull = page.hero && page.hero.type === 'image'
