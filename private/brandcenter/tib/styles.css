@@ -37,6 +37,14 @@ img{display:block;max-width:100%}
 .side ul{list-style:none;margin-top:24px}
 .side li a{display:block;height:32px;line-height:32px;padding-left:24px;font-size:14px;position:relative}
 .side li.sec.on>a{font-weight:500}
+.side li.sec{display:flex;align-items:center}
+.side li.sec>a{flex:1;min-width:0}
+.side .chev{flex:none;width:32px;height:32px;margin-right:12px;border:0;background:none;color:var(--text-2);cursor:pointer;display:grid;place-items:center;border-radius:4px}
+.side .chev:hover{color:var(--deep-green);background:var(--panel-active)}
+.side .chev:focus-visible{outline:2px solid var(--deep-green);outline-offset:-2px}
+.side .chev svg{transition:transform .15s ease}
+.side .chev[aria-expanded="true"] svg{transform:rotate(180deg)}
+.side li[hidden]{display:none}
 .side li.sub a{padding-left:40px}
 .side li a.on{background:var(--panel-active);font-weight:500;color:var(--deep-green)}
 .side li a.on::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--deep-green)}

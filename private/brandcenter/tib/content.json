@@ -13,7 +13,7 @@
       {
         "label": "Resources",
         "area": "resources",
-        "href": "#resources-templates",
+        "href": "#resources-downloads",
         "badge": "WIP"
       },
       {
@@ -158,7 +158,8 @@
       "section": "Templates",
       "pages": [
         "resources/templates"
-      ]
+      ],
+      "comingSoon": true
     },
     {
       "area": "resources",
@@ -3122,7 +3123,6 @@
       "section": "Downloads",
       "navLabel": "Downloads",
       "title": "Downloads",
-      "lead": "Master files for everything in this guideline. Always download from here instead of reusing files from old projects.",
       "blocks": [
         {
           "type": "downloads",
@@ -3208,12 +3208,7 @@
           "heading": "Access",
           "body": "Files marked Figma are shared with TIB teams and agencies on request. Ask the brand team for access."
         }
-      ],
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/resources-downloads.jpg",
-        "alt": "The sail, cropped large"
-      }
+      ]
     },
     {
       "slug": "resources/whats-new",

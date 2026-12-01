@@ -199,6 +199,7 @@
   }
 
   // ---------- page
+  const secState = new Map(); // section name -> open (true/false) when the visitor toggled it
   function render(data, slug) {
     const H = s => s.replace(/\//g, '-');
     const pages = data.pages, page = pages.find(p => p.slug === slug) || pages[0];
@@ -217,8 +218,10 @@
       const grp = s.group && s.group !== lastGroup ? `<li class="grp">${esc(s.group)}</li>` : ''; lastGroup = s.group || lastGroup;
       const ind = s.group ? ' in' : '';
       if (s.comingSoon) return grp + `<li class="sec soon${ind}" aria-disabled="true"><span>${esc(s.section)}</span><small>Coming soon</small></li>`;
-      const on = s.section === page.section, single = s.pages.length === 1;
-      return grp + `<li class="sec${ind} ${on ? 'on' : ''}"><a href="#${H(s.pages[0])}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a></li>${!single ? s.pages.map(p => `<li class="sub${ind}"><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}</a></li>`).join('') : ''}`;
+      const on = s.section === page.section, single = s.pages.length === 1, k = H(s.pages[0]);
+      const open = secState.has(s.section) ? secState.get(s.section) : on;
+      const chev = single ? '' : `<button type="button" class="chev" data-sec="${esc(s.section)}" data-k="${k}" aria-expanded="${open}" aria-label="${open ? 'Hide' : 'Show'} ${esc(s.section)} pages"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></button>`;
+      return grp + `<li class="sec${ind} ${on ? 'on' : ''}"><a href="#${k}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a>${chev}</li>${!single ? s.pages.map(p => `<li class="sub${ind}" data-k="${k}"${open ? '' : ' hidden'}><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}</a></li>`).join('') : ''}`;
     }).join('')}</ul><p class="updated">${esc(site.updated)}</p>`;
 
     const anchors = '' && page.blocks.filter(b => b.heading && b.id).map(b => `<li><a href="#${H(page.slug)}" data-s="${b.id}">${esc(b.heading)}</a></li>`).join('');
@@ -262,9 +265,17 @@
     const data = { ...all, pages: all.pages.filter(p => !hidden.has(p.slug) && !hiddenAreas.has(p.area || 'foundations')) };
     const h = location.hash.replace(/^#\/?/, '');
     const page = data.pages.find(p => p.slug.replace(/\//g, '-') === h || p.slug === h);
-    render(data, page ? page.slug : data.pages[0].slug);
+    const target = page || data.pages[0]; secState.delete(target.section);
+    render(data, target.slug);
     window.scrollTo(0, 0);
   }
+  document.addEventListener('click', e => {
+    const c = e.target.closest('button.chev'); if (!c) return;
+    const open = c.getAttribute('aria-expanded') !== 'true';
+    secState.set(c.dataset.sec, open);
+    c.setAttribute('aria-expanded', open); c.setAttribute('aria-label', `${open ? 'Hide' : 'Show'} ${c.dataset.sec} pages`);
+    document.querySelectorAll(`#side li.sub[data-k="${c.dataset.k}"]`).forEach(li => { li.hidden = !open; });
+  });
   document.addEventListener('click', e => {
     const a = e.target.closest('a[data-s]'); if (!a) return;
     e.preventDefault(); document.getElementById(a.dataset.s)?.scrollIntoView({ behavior: 'smooth' });
