@@ -2073,7 +2073,7 @@
             },
             {
               "title": "Solid",
-              "body": "The symbol repeated on a grid in two colours that swap from cell to cell, so each symbol turns into the next. Bolder and more playful than outline. It works over colour."
+              "body": "The T of the symbol repeated around one centre, in two close tones of one colour. Bolder and more playful than outline. Always cropped, and always on colour."
             }
           ],
           "tight": true
@@ -2126,7 +2126,7 @@
         {
           "id": "solid",
           "heading": "Solid, the secondary treatment",
-          "body": "The playful treatment, for pieces made by and for the TIB team: internal decks, hiring posts, events and swag. It is not premium, so it never replaces outline on campaigns, the app or the website. It comes in two constructions: radial, built around one centre, or grid, alternating two colours cell by cell.",
+          "body": "The playful treatment, for pieces made by and for the TIB team: internal decks, hiring posts, events and swag. It is not premium, so it never replaces outline on campaigns, the app or the website. It is one piece of artwork, built around one centre, and you only ever see it zoomed in and cropped.",
           "type": "text"
         },
         {
@@ -2195,8 +2195,8 @@
         {
           "type": "text",
           "id": "grid",
-          "heading": "Grid",
-          "body": "The symbol fills a grid and alternates two colours cell by cell, positive and negative."
+          "heading": "Colour pairs",
+          "body": "The same pattern, cropped, in two tones close in lightness. These are the approved pairs."
         },
         {
           "type": "image-grid",
@@ -2226,8 +2226,8 @@
               "body": "Two colours close in lightness, from two families or from one. The background decides which pair."
             },
             {
-              "title": "Free grid",
-              "body": "Any number of cells across. Crop the grid at the edges of the format; never leave half a margin."
+              "title": "Always cropped",
+              "body": "Zoom in until the pattern fills the piece and runs off every edge. The whole rosette is never shown."
             },
             {
               "title": "No photography",
@@ -2240,7 +2240,7 @@
           "type": "figure",
           "id": "icons",
           "heading": "Icons as patterns",
-          "body": "Line icons follow the same two treatments: one icon enlarged as outline, or one icon repeated as a solid grid. One source per piece; never mix icons with the symbol.",
+          "body": "Line icons follow the same two treatments: one icon enlarged as outline, or one icon repeated as a solid pattern. One source per piece; never mix icons with the symbol.",
           "src": "assets/patterns/icon-outline.jpg",
           "aspect": "1504 / 400",
           "caption": "Exchange, enlarged and cropped, for a piece about transfers.",
