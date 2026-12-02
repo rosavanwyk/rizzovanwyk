@@ -6,7 +6,7 @@
   --line:#CFC5B8; --text-2:#685D54; --success:#91BE9F; --error:#D29886; --do:#326445; --dont:#8A4432;
   --f-display:"Marcellus",serif; --f-sc:"Marcellus SC",serif; --f-text:"Readex Pro Variable","Readex Pro",sans-serif; --f-ar:"Markazi Text Variable","Markazi Text",serif;
   --header-h:48px; --side-w:288px; --col:64px; --gutter:32px; --content:1504px;
-  --icon-line:#6A4C1A; --icon-accent:#886835;
+  --icon-line:#7F5E27; --icon-accent:#886835;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 24px)}

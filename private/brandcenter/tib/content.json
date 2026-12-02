@@ -204,13 +204,13 @@
       "section": "Positioning",
       "navLabel": "Who we are",
       "title": "Who we are",
-      "lead": "The new generation of finance will be built on timeless principles that put fairness, transparency and responsible ways to spend and build wealth at the heart of everything.",
+      "lead": "TIB helps people invest, save and build wealth in line with their values: fairly, transparently and responsibly.",
       "blocks": [
         {
           "type": "statement",
           "id": "line",
           "text": "Trade. Invest. Build.",
-          "caption": "Our line. Use it as written, once per piece."
+          "caption": "Our line. Use it once per piece, as the sign-off, written exactly like this."
         },
         {
           "type": "rules",
@@ -225,11 +225,11 @@
             },
             {
               "title": "Vision",
-              "body": "Wealth built in good faith."
+              "body": "A world where anyone can grow their wealth without compromising their values."
             },
             {
               "title": "Mission",
-              "body": "To make faith-guided finance available to those who believe wealth should be built in good faith."
+              "body": "To give people intelligent tools, global opportunities and complete transparency, so every investment can be made in line with their faith."
             }
           ]
         },
@@ -249,12 +249,12 @@
             {
               "title": "Build your future, grounded in timeless principles.",
               "body": "Speaks to the person and their long-term goals.",
-              "meta": "Option 1"
+              "label": "Option 1"
             },
             {
               "title": "Financial possibilities grounded in timeless principles.",
               "body": "Speaks to the range of what TIB makes possible.",
-              "meta": "Option 2"
+              "label": "Option 2"
             }
           ]
         },
@@ -314,7 +314,7 @@
           "items": [
             {
               "title": "TIB",
-              "body": "The consumer brand. Always three capitals, never TIBB or TAIB. It stays in Latin letters in Arabic copy."
+              "body": "The consumer brand. Always three capitals, never Tib or T.I.B. It stays in Latin letters in Arabic copy; the Arabic lockup with تِب is artwork for Arabic-led pieces only."
             },
             {
               "title": "The Islamic Brokerage",
@@ -380,11 +380,11 @@
             },
             {
               "title": "Forward-thinking",
-              "body": "Modern, ambitious and intelligent. Modern, never trend-driven."
+              "body": "Ambitious and intelligent. Modern, never trend-driven."
             },
             {
               "title": "Trustworthy",
-              "body": "Dependable and consistent. We take people’s money seriously and are built for permanence."
+              "body": "Dependable and consistent. We take people’s money seriously and we are here for the long term."
             },
             {
               "title": "Principled",
@@ -413,7 +413,7 @@
           "type": "statement",
           "id": "tagline",
           "text": "Trade. Invest. Build.",
-          "caption": "Our line. It closes every piece, never with another line."
+          "caption": "Our line. It signs off the piece, once, and never sits next to another line."
         },
         {
           "type": "cards",
@@ -469,7 +469,7 @@
       "hero": {
         "type": "image",
         "src": "assets/hero/brand-messaging-v3.jpg",
-        "alt": "The scale with Trade. Invest. Build. in Cream on Mahogany"
+        "alt": "The scale with Trade. Invest. Build. in Craft on Deep Dark"
       },
       "tabs": [
         "brand/who-we-are",
@@ -616,7 +616,11 @@
             ],
             [
               "No TIB fees on deposits and withdrawals",
-              "Instant (only open banking and card top-ups are)"
+              "Free transfers"
+            ],
+            [
+              "Instant top-ups by open banking and card",
+              "Instant deposits"
             ],
             [
               "Murabaha savings plans",
@@ -636,10 +640,10 @@
             ],
             [
               "Shariah",
-              "Shariah, Shari’ah"
+              "Sharia, Shari’ah, Syariah"
             ]
           ],
-          "body": "Our word bonfire: what we say, and what goes on the fire."
+          "body": "The words we use, and the ones we avoid."
         },
         {
           "type": "table",
@@ -697,7 +701,7 @@
             },
             {
               "title": "TIB stays TIB",
-              "body": "The name stays in Latin letters in Arabic copy."
+              "body": "The name stays in Latin letters in Arabic copy. The Arabic lockup with تِب is artwork, not text."
             },
             {
               "title": "One term, every time",
@@ -856,7 +860,7 @@
           "type": "feature-cards",
           "id": "typeface-features",
           "heading": "Typeface features",
-          "body": "Both families are open source and built for screens. A few features do most of the work in TIB layouts.",
+          "body": "All our typefaces are open source and built for screens. A few features do most of the work in TIB layouts.",
           "items": [
             {
               "sample": "1,234.50",
@@ -983,16 +987,16 @@
               "body": "Latin aligns left, Arabic aligns right. Never centre long text; centre only short statements on covers."
             },
             {
-              "title": "One display line",
-              "body": "Use one Marcellus statement per page. Everything else is Readex Pro or Markazi Text, so the voice stays special."
+              "title": "One display statement",
+              "body": "Marcellus sets titles and headings, but only one statement per page goes up to display size (display-01 and above), so the voice stays special."
             },
             {
               "title": "Comfortable measure",
-              "body": "Keep 45–75 characters per line in Latin and 40–60 in Arabic. Body never goes below 16 px on screen or 9 pt in print."
+              "body": "Keep 45–75 characters per line in Latin and 40–60 in Arabic. Body text is 15 px or larger on screen (body-01) and 9 pt in print; 12 and 13 px are for captions and labels only."
             },
             {
               "title": "Numbers are data",
-              "body": "Set figures in Readex Pro with tabular numerals. Use Medium or SemiBold for balances and returns."
+              "body": "Set figures in Readex Pro with tabular numerals. Use Medium or SemiBold for balances and returns. The one exception is the figure inside a data icon, set in Marcellus."
             },
             {
               "title": "Mirror, don’t mix",
@@ -1105,7 +1109,7 @@
       "hero": {
         "type": "image",
         "src": "assets/hero/typography-type-scale.jpg",
-        "alt": "Aa in Marcellus at decreasing sizes, cropped, on Mahogany"
+        "alt": "Aa in Marcellus at decreasing sizes, cropped, on Deep Dark"
       },
       "firstGap": 32
     },
@@ -1114,7 +1118,7 @@
       "section": "Color",
       "navLabel": "Color",
       "title": "Color",
-      "lead": "Our palette starts with three signature colours, Deep Green, Night Plum and Gold: an oasis at dusk. Four core neutrals and five families of five even steps extend them, so screens, print and data speak one language.",
+      "lead": "Our palette starts with three signature colours: Deep Green, Night Plum and Gold. Four core neutrals and five families of five even steps extend them, so screens, print and data speak one language.",
       "hero": {
         "type": "image",
         "src": "assets/v3/color--hero.jpg",
@@ -1125,7 +1129,7 @@
           "type": "theory",
           "id": "why-these-colours",
           "heading": "Why these colours",
-          "body": "Each colour carries a meaning that fits an Islamic brokerage: faith and growth, discretion and value, people and calm. Together they make a palette that feels premium, sophisticated and intimate.",
+          "body": "Each colour has a job: green for growth and stability, plum for discretion, gold for value, and warm neutrals for people and calm. Together they read as calm and premium, never bright fintech.",
           "items": [
             {
               "image": "assets/v3/color--theory-green.jpg",
@@ -1151,7 +1155,7 @@
                   "label": "Plum 70"
                 }
               ],
-              "body": "Purple was the costliest dye of the ancient world, worn by those who governed and traded. Our plum is that luxury at dusk: almost night, warm rather than cold. It brings intimacy and a quiet premium, and lets the brand change mood without leaving the dark."
+              "body": "Our plum is almost night, warm rather than cold. It brings intimacy and a quiet premium, and lets the brand change mood without leaving the dark."
             },
             {
               "image": "assets/v3/color--theory-gold.jpg",
@@ -1196,7 +1200,7 @@
         {
           "type": "palette-grid",
           "id": "green-at-the-core",
-          "heading": "Green at the core",
+          "heading": "Core colours and families",
           "body": "Seven core colours carry the brand: Deep Green, Night Plum and Gold as signatures, Deep Dark for depth, and Sand, Craft and Snow as neutrals. Five families of five steps extend them for interface and print, from 10 (lightest) to 100 (darkest).",
           "core": [
             [
@@ -1291,12 +1295,12 @@
         {
           "type": "proportion-bars",
           "id": "color-families",
-          "heading": "Color families",
+          "heading": "Colour proportions",
           "body": "Lead with one dark field and one light mark. Add colours only when a piece needs more layers, and keep the proportions shown here.",
           "bars": [
             {
               "name": "Four-colour",
-              "caption": "Deep Green 50 · Cream 25 · Gold 12.5 · Sand 50 12.5",
+              "caption": "Deep Green 50% · Craft 25% · Gold 12.5% · Sand 50 at 12.5%",
               "segments": [
                 [
                   "#021208",
@@ -1318,7 +1322,7 @@
             },
             {
               "name": "Three-colour",
-              "caption": "Night Plum 50 · Gold 25 · Sand 25",
+              "caption": "Night Plum 50% · Gold 25% · Sand 25%",
               "segments": [
                 [
                   "#170D23",
@@ -1336,7 +1340,7 @@
             },
             {
               "name": "Two-colour",
-              "caption": "Deep Green 75 · Sand 25",
+              "caption": "Deep Green 75% · Sand 25%",
               "segments": [
                 [
                   "#021208",
@@ -1399,7 +1403,7 @@
           "type": "rules",
           "id": "colour-rules",
           "heading": "Colour rules",
-          "body": "One field leads, text reads, Gold is earned. Every piece has one background with a clear role, text that reads without effort, and Gold kept for what matters.",
+          "body": "One field leads, text reads and Gold is used sparingly. Every piece has one background with a clear role, text that reads without effort, and Gold kept for what matters.",
           "items": [
             {
               "title": "Deep Green · The brand, markets and data",
@@ -1415,7 +1419,7 @@
             },
             {
               "title": "Craft · Clarity",
-              "body": "Long reads, investing and savings guides, comparisons and light versions of figures. Snow for product and print."
+              "body": "Long reads, investing and savings guides, comparisons and light versions of figures. Snow, the coolest white, for product screens and white paper."
             },
             {
               "title": "Sand · Support",
@@ -1428,7 +1432,7 @@
           "id": "gold-never-a-field",
           "src": "assets/v3/color--rules-gold.jpg",
           "alt": "4.25% in Gold on Deep Green: Gold marks only the key figure",
-          "caption": "Gold is never a field. It marks only the key figure, the term, the symbol or a fine line. Text stays in Craft on dark and in Deep Green on light; never Gold for paragraphs, labels or the regulatory line.",
+          "caption": "Gold is never a field for text-led pieces; the logo alone may sit on Gold 30 or Gold 70. Gold marks only the key figure, the term, the symbol or a fine line. Text stays in Craft on dark and in Deep Green on light; never Gold for paragraphs, labels or the regulatory line.",
           "aspect": "1504 / 240"
         },
         {
@@ -1437,7 +1441,7 @@
           "items": [
             {
               "title": "One field per piece",
-              "body": "One background leads. Two colours per piece: field and text; the Gold accent is earned. Fields only meet photography, or a divider inside a carousel."
+              "body": "One background leads. Two colours per piece, field and text, with Gold only as an accent. Fields only meet photography, or a divider inside a carousel."
             },
             {
               "title": "Text that reads",
@@ -1445,7 +1449,7 @@
             },
             {
               "title": "Families and data",
-              "body": "Dark steps as fields, mid steps as accents, light steps as text on dark. Plum and Green 10 to 30 belong to product only; Ochre to photography and warm details. Charts sit on Deep Green or light, the highlight in Gold 50, the rest in Sand."
+              "body": "Dark steps as fields, mid steps as accents, light steps as text on dark. Plum and Green 10 to 30 are for product and light logo backgrounds, never marketing fields; Ochre to photography and warm details. Charts sit on Deep Green or light, the highlight in Gold 50, the rest in Sand."
             },
             {
               "title": "In the feed",
@@ -1470,9 +1474,9 @@
           "type": "gradient",
           "id": "gradients",
           "heading": "Gradients",
-          "body": "One gradient, used as light rather than decoration: soft beams that fade from Night through a plum glow into amber and gold, always at 50% opacity over Night.",
+          "body": "One gradient, used as light rather than decoration: soft beams that fade from Night Plum through a plum glow into amber and gold, always at 50% opacity over Night Plum.",
           "image": "assets/gradient-example.jpg",
-          "caption": "Gradient light over Night, with 1 px lines in Mahogany and Deep Green",
+          "caption": "Gradient light over Night Plum, with 1 px lines in Deep Dark and Deep Green",
           "stops": [
             {
               "pos": 0,
@@ -1536,7 +1540,7 @@
           "type": "image-grid",
           "id": "color-in-action",
           "heading": "Color in action",
-          "body": "The same few colours across posters, product and print. Most pieces use two colours; a third is earned.",
+          "body": "The same few colours across posters, product and print. Most pieces use two colours; add a third only when the piece needs it.",
           "columns": 3,
           "items": [
             {
@@ -1568,19 +1572,19 @@
           "items": [
             {
               "src": "assets/v3/color--use-1.jpg",
-              "caption": "Sand with the symbol in Plum layer #391D3D"
+              "caption": "Sand, symbol in Plum 70"
             },
             {
               "src": "assets/v3/color--use-2.jpg",
-              "caption": "Ochre 70 #673B24, symbol in Skin 04 #A37251"
+              "caption": "Ochre 70, symbol in Skin 04 from the photo palette"
             },
             {
               "src": "assets/v3/color--use-3.jpg",
-              "caption": "Night #111221 with gradient light, symbol in Ochre 70"
+              "caption": "Night Plum with gradient light, symbol in Ochre 70"
             },
             {
               "src": "assets/v3/color--use-4.jpg",
-              "caption": "Sage 05 #6E847B, symbol in Skin 06 #BF9672"
+              "caption": "Sage 05, symbol in Skin 06, both from the photo palette"
             }
           ]
         },
@@ -1642,7 +1646,7 @@
           "type": "logo-tiles",
           "id": "color",
           "heading": "Color",
-          "body": "The lockup is always one colour, taken from the core palette. Deep Green, Night Plum and Gold are the signatures; Sand and Cream reverse them on dark fields.",
+          "body": "The lockup is always one colour, taken from the core palette. Deep Green, Night Plum and Gold are the signatures; Sand and Craft reverse them on dark fields.",
           "subheading": "Positive logo",
           "columns": 4,
           "height": 180,
@@ -1652,25 +1656,25 @@
               "logo": "lockup",
               "bg": "#F2EEE8",
               "fg": "#021208",
-              "caption": "Deep Green on Cream"
+              "caption": "Deep Green on Craft"
             },
             {
               "logo": "lockup",
               "bg": "#F2EEE8",
               "fg": "#170D23",
-              "caption": "Night Plum on Cream"
+              "caption": "Night Plum on Craft"
             },
             {
               "logo": "lockup",
               "bg": "#F2EEE8",
               "fg": "#886835",
-              "caption": "Gold on Cream"
+              "caption": "Gold on Craft"
             },
             {
               "logo": "lockup",
               "bg": "#F2EEE8",
               "fg": "#3A2B4C",
-              "caption": "Plum 70 on Cream"
+              "caption": "Plum 70 on Craft"
             }
           ]
         },
@@ -1712,7 +1716,7 @@
           "type": "logo-tiles",
           "id": "background-colors",
           "heading": "Background colors",
-          "body": "Any background from the palette works if there are at least five steps between logo and background. When in doubt, use Deep Green or Cream.",
+          "body": "Any background from the palette works if there are at least five steps between logo and background. When in doubt, use Deep Green or Craft.",
           "subheading": "Positive logo",
           "columns": 4,
           "height": 160,
@@ -1766,7 +1770,7 @@
             },
             {
               "logo": "lockup",
-              "bg": "#6A4C1A",
+              "bg": "#7F5E27",
               "fg": "#D2C5B5",
               "caption": "Sand on Gold 70"
             },
@@ -1850,7 +1854,7 @@
           "type": "do-dont",
           "id": "usage-on-photography",
           "heading": "Usage on photography",
-          "body": "Place the lockup in the calmest, darkest area of the image, in Sand or Cream. Keep clear space from faces and from the frame edge.",
+          "body": "Place the lockup in the calmest, darkest area of the image, in Sand or Craft. Keep clear space from faces and from the frame edge.",
           "items": [
             {
               "src": "assets/v3/lockup--photo-do.jpg",
@@ -1934,7 +1938,7 @@
       "hero": {
         "type": "image",
         "src": "assets/v3/symbol--hero.jpg",
-        "alt": "The scale symbol in Deep Green on Bronze"
+        "alt": "The scale symbol in Deep Green on Gold"
       },
       "blocks": [
         {
@@ -1966,7 +1970,7 @@
           "type": "app-icon",
           "id": "app-icon",
           "heading": "App icon",
-          "body": "The app icon is the symbol in Sand on Deep Green, centred, at 50% of the icon height. No gradients, no outline, no wordmark.",
+          "body": "The app icon is the symbol in Sand on Deep Green, centred, at 50% of the icon height. Sand rather than Gold, so it holds at small sizes. No gradients, no outline, no wordmark.",
           "sizes": [
             256,
             180,
@@ -1980,7 +1984,7 @@
           "type": "avatar",
           "id": "avatar",
           "heading": "Avatar",
-          "body": "For social profiles and contacts, the symbol sits in Gold inside a circle. Use the Deep Green circle on plum surfaces and the Night Plum circle on green ones.",
+          "body": "For social profiles and contacts, the symbol sits inside a circle. The default is Gold on Deep Green. On other surfaces, choose a circle and symbol at least five steps apart, as in the examples.",
           "contexts": [
             {
               "src": "assets/v3/symbol--avatar-ctx-1.jpg",
@@ -2092,7 +2096,7 @@
             },
             {
               "src": "assets/patterns/line-weights.jpg",
-              "caption": "Line weight is chosen per piece, relative to the format. Over photography, stay in the first two."
+              "caption": "Line weight is chosen per piece, relative to the format. Over photography, use the two finest weights."
             }
           ]
         },
@@ -2250,7 +2254,7 @@
           "type": "rules",
           "id": "elegant",
           "heading": "What elegant means",
-          "body": "There is no minimum size. The test is whether the pattern accompanies the image rather than competing with it.",
+          "body": "The test is whether the pattern accompanies the image rather than competing with it.",
           "items": [
             {
               "title": "Accompanies",
@@ -2776,14 +2780,14 @@
       "hero": {
         "type": "image",
         "src": "assets/hero/iconography-library.jpg",
-        "alt": "Line icons drawn large in Bronze"
+        "alt": "Line icons drawn large in Gold 70"
       },
       "blocks": [
         {
           "type": "icon-grid",
           "id": "line-icons",
           "heading": "Line icons",
-          "body": "Six icons cover the core moments of the product. One stroke weight, one colour, no fills except a single accent point. Deep Green is their home; the same line works on Craft and Sand.",
+          "body": "Six key icons cover the core moments of the product; the full set has 25. One stroke weight, one colour, no fills except a single accent point. Deep Green is their home; the same line works on Craft and Sand.",
           "items": [
             {
               "icon": "switch",
@@ -2830,10 +2834,24 @@
           "aspect": "3840 / 1360"
         },
         {
-          "type": "text",
+          "type": "icon-grid",
           "id": "data-icons",
           "heading": "Data icons",
-          "body": "Figures are part of the icon. Percentages are set in Marcellus, in Sand 50, aligned to the line they measure, never inside a filled shape."
+          "body": "Two icons carry a number: linear progress and radial progress. The number is part of the icon, set in Marcellus in Sand 50, next to the line it measures. Never put it inside a filled shape.",
+          "items": [
+            {
+              "icon": "linear-progress",
+              "value": 63,
+              "name": "Linear progress",
+              "desc": "63% sits at the end of the line"
+            },
+            {
+              "icon": "radial-progress",
+              "value": 92,
+              "name": "Radial progress",
+              "desc": "92% sits in the centre of the ring"
+            }
+          ]
         },
         {
           "type": "link",
@@ -2871,7 +2889,7 @@
             },
             {
               "title": "Colour",
-              "body": "Lines in Gold 70 #6A4C1A, the single accent point in Gold #886835, figures in Sand 50 #A79885."
+              "body": "Lines in Gold 70 #7F5E27, the single accent point in Gold 50 #886835, figures in Sand 50 #A79885."
             },
             {
               "title": "Proportion",
@@ -2902,7 +2920,7 @@
           "type": "icon-sizes",
           "id": "sizing",
           "heading": "Sizing",
-          "body": "Icons work from 48 px up to hero size. Scale them as a whole; the stroke stays at 1 px on screen.",
+          "body": "Icons are drawn at 48 px, with 24 and 16 px versions for interfaces. From 48 px up to hero size, scale them as a whole and keep the stroke at 1 px; the 24 and 16 px versions use 0.75 px and 0.5 px.",
           "icon": "exchange",
           "sizes": [
             55,
@@ -2915,7 +2933,7 @@
           "type": "icon-backgrounds",
           "id": "on-dark-and-light",
           "heading": "On dark and light",
-          "body": "Deep Green is the home of the icons. On Cream and Sand the same Gold 70 line still holds contrast; never place icons on photography.",
+          "body": "Deep Green is the home of the icons. On Craft and Sand the same Gold 70 line still holds contrast; never place icons on photography.",
           "icon": "bloom",
           "items": [
             {
@@ -2924,7 +2942,7 @@
             },
             {
               "bg": "#F2EEE8",
-              "label": "On Cream"
+              "label": "On Craft"
             },
             {
               "bg": "#D2C5B5",
@@ -3068,7 +3086,7 @@
           "type": "text",
           "id": "print-and-stationery",
           "heading": "Print and stationery",
-          "body": "Business cards in the two dark brand colours."
+          "body": "Business cards, front in Deep Green or Night Plum."
         },
         {
           "type": "image-grid",
@@ -3179,7 +3197,7 @@
             [
               "Business card",
               "85 × 55 mm",
-              "Deep Green front, Sand back"
+              "Deep Green or Night Plum front"
             ],
             [
               "Letterhead",
@@ -3379,7 +3397,7 @@
               "formats": [
                 "Google Fonts"
               ],
-              "href": "https://fonts.google.com/specimen/Markazi+Text"
+              "href": "#typography-typeface"
             },
             {
               "title": "Colour",
@@ -3459,9 +3477,9 @@
               "date": "29 Nov 2026",
               "title": "Final colour palette and review",
               "items": [
-                "Final palette: three core colours (Deep Green, Night Plum, Gold) and five families of five steps.",
+                "Final palette: seven core colours led by three signatures (Deep Green, Night Plum, Gold), and five families of five steps.",
                 "TIB_03 colour styles replace TIB and TIB_02; colour variables removed.",
-                "Icons drawn in Gold 70; Bronze, Mahogany and Taupe retired from the palette.",
+                "Icons drawn in Gold 70; Bronze and Taupe retired. Mahogany stays in the photo palette only.",
                 "Full-bleed heroes under the tabs on every page.",
                 "New page: Photography · Cultural references.",
                 "New page: Foundations · Patterns, outline and solid."
@@ -3517,7 +3535,7 @@
             },
             {
               "q": "Can I use the gradient as a background?",
-              "a": "Only for hero moments and data highlights, over Night, at 50% opacity. Never behind long text."
+              "a": "Only for hero moments and data highlights, over Night Plum, at 50% opacity. Never behind long text."
             },
             {
               "q": "Can I show gains and losses in marketing?",

@@ -155,7 +155,7 @@
 
     phones: b => head(b) + `<div class="content" style="display:grid;grid-template-columns:${b.items.length > 3 ? 'repeat(6,minmax(0,1fr))' : 'repeat(3,minmax(0,320px))'};gap:${b.items.length > 3 ? 32 : 64}px">${b.items.map(i => `<figure><div class="phone" style="aspect-ratio:${b.items.length > 3 ? '224/560' : '320/640'}"><img src="${esc(i.src)}" alt="${esc(i.caption)}" loading="lazy"></div>${cap(i.caption)}</figure>`).join('')}</div>`,
 
-    cards: b => head(b) + `<div class="content cols c${b.columns || 3}">${b.items.map(i => `<${i.href ? `a href="${esc(i.href)}"` : 'div'} class="card"><h4>${esc(i.title)}</h4><p>${esc(i.body)}</p>${i.meta ? `<p class="cap">${esc(i.meta)}</p>` : ''}${i.href ? '<span class="arrow">→</span>' : ''}</${i.href ? 'a' : 'div'}>`).join('')}</div>`,
+    cards: b => head(b) + `<div class="content cols c${b.columns || 3}">${b.items.map(i => `<${i.href ? `a href="${esc(i.href)}"` : 'div'} class="card">${i.label ? `<p class="cap" style="margin:0 0 8px">${esc(i.label)}</p>` : ''}<h4>${esc(i.title)}</h4><p>${esc(i.body)}</p>${i.meta ? `<p class="cap">${esc(i.meta)}</p>` : ''}${i.href ? '<span class="arrow">→</span>' : ''}</${i.href ? 'a' : 'div'}>`).join('')}</div>`,
 
     table: b => head(b) + `<div class="content tbl-wrap"><table class="gen"><tr>${b.columns.map((c, j) => `<th style="width:${j === 0 ? 2 : 1}fr">${esc(c)}</th>`).join('')}</tr>${b.rows.map(r => `<tr>${r.map((v, j) => `<td class="${j ? 't2' : 'k'}">${esc(v)}</td>`).join('')}</tr>`).join('')}</table></div>${cap(b.caption)}`,
 
