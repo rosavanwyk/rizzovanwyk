@@ -2203,17 +2203,21 @@
           "items": [
             {
               "src": "assets/v3/patterns--radial-feed.jpg",
-              "caption": "In use · a cropped detail"
+              "caption": "In use · a cropped detail",
+              "aspect": "4 / 5"
             },
             {
               "src": "assets/v3/patterns--radial-story.jpg",
-              "caption": "In use · cropped closer"
+              "caption": "In use · cropped closer",
+              "aspect": "9 / 16"
             },
             {
               "src": "assets/v3/patterns--radial-web.jpg",
-              "caption": "In use · cropped wider"
+              "caption": "In use · cropped wider",
+              "aspect": "16 / 9"
             }
-          ]
+          ],
+          "layout": "row"
         },
         {
           "type": "rules",
@@ -2256,7 +2260,8 @@
               "src": "assets/v3/patterns--grid-3.jpg",
               "caption": "Night Plum + Plum 100"
             }
-          ]
+          ],
+          "aspect": "480 / 328"
         },
         {
           "type": "rules",
