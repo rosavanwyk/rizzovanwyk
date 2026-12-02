@@ -6,7 +6,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const AR = /[؀-ۿ]/;
-  const txt = s => esc(s).replace(/&lt;ar&gt;(.*?)&lt;\/ar&gt;/g, '<span class="ar">$1</span>');
+  const txt = s => esc(s).replace(/&lt;ar&gt;(.*?)&lt;\/ar&gt;/g, '<span class="ar">$1</span>').replace(/([\w.+-]+@[\w-]+\.[\w.]+\w)/g, '<a href="mailto:$1" style="text-decoration:underline">$1</a>');
   const fontVar = { readex: 'var(--f-text)', markazi: 'var(--f-ar)', marcellus: 'var(--f-display)', 'marcellus-sc': 'var(--f-sc)' };
 
   // colour maths

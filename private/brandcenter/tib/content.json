@@ -2508,6 +2508,12 @@
               "tint": "flat"
             }
           ]
+        },
+        {
+          "type": "text",
+          "id": "real-photography",
+          "heading": "Real photography only",
+          "body": "No AI-generated images until they are indistinguishable from real photographs. Ask Esraa before using any image that isn’t from a TIB shoot."
         }
       ],
       "area": "brand"
@@ -3514,8 +3520,12 @@
               "a": "Only for hero moments and data highlights, over Night, at 50% opacity. Never behind long text."
             },
             {
-              "q": "Can I use the gain and loss colours in marketing?",
-              "a": "No. They belong to the product, always with a sign and an arrow. In marketing, use the core palette."
+              "q": "Can I show gains and losses in marketing?",
+              "a": "Yes, always with a sign and an arrow (+4.2% ▲, −1.4% ▼), in the core palette. Red and green status colours stay in the app."
+            },
+            {
+              "q": "Can I use AI-generated or stock photos?",
+              "a": "No AI-generated photos for now: not until they are indistinguishable from real photography. For photography questions, shoots and casting, ask Esraa."
             },
             {
               "q": "Can I translate English copy into Arabic?",
@@ -3531,7 +3541,7 @@
           "type": "text",
           "id": "contact",
           "heading": "Contact",
-          "body": "For anything else, contact the TIB brand team. Include the piece, the channel and the date you need it by."
+          "body": "For anything else, email hi@rizzovanwyk.com. Include the piece, the channel and the date you need it by."
         }
       ],
       "hero": {
