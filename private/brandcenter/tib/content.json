@@ -827,7 +827,7 @@
             },
             {
               "family": "Marcellus SC",
-              "role": "Latin · Labels",
+              "role": "Latin · Labels, very occasional use",
               "font": "marcellus-sc",
               "items": [
                 {
@@ -1514,7 +1514,7 @@
           "type": "text",
           "id": "color-in-ui",
           "heading": "Color in UI",
-          "body": "Coming soon."
+          "body": "Will be available in the Product Design System (coming soon)."
         },
         {
           "type": "contrast",
@@ -1568,7 +1568,7 @@
           "id": "other-uses-of-colour",
           "heading": "Other uses of colour",
           "body": "Beyond Deep Green, the palette allows tone-on-tone and warm pairings. The symbol always takes a quieter step of a neighbouring family.",
-          "columns": 2,
+          "columns": 3,
           "items": [
             {
               "src": "assets/v3/color--use-1.jpg",
@@ -1581,10 +1581,6 @@
             {
               "src": "assets/v3/color--use-3.jpg",
               "caption": "Night Plum with gradient light, symbol in Ochre 70"
-            },
-            {
-              "src": "assets/v3/color--use-4.jpg",
-              "caption": "Sage 05, symbol in Skin 06, both from the photo palette"
             }
           ]
         },
@@ -3210,9 +3206,9 @@
         },
         {
           "type": "text",
-          "id": "print-and-stationery",
+          "id": "print",
           "heading": "Print and stationery",
-          "body": "Business cards, front in Deep Green or Night Plum."
+          "body": "Coming soon."
         },
         {
           "type": "image-grid",
