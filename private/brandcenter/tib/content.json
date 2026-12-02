@@ -1332,10 +1332,13 @@
           "type": "spec-tables",
           "id": "specifications",
           "heading": "Specifications",
-          "body": "Use HEX and RGB on screen and CMYK for four-colour print. Match Gold with a metallic foil when the job allows it. Every family follows the same table; Green and Sand are shown here.",
+          "body": "Use HEX and RGB on screen and CMYK for four-colour print. Match Gold with a metallic foil when the job allows it.",
           "families": [
             "Green",
-            "Sand"
+            "Sand",
+            "Gold",
+            "Ochre",
+            "Plum"
           ],
           "caption": "CMYK values are conversions for uncoated stock; proof Gold, Ochre and Night Plum before every print run."
         },
@@ -2024,10 +2027,26 @@
           "fg": "#D2C5B5"
         },
         {
-          "type": "avatar",
+          "type": "image-grid",
           "id": "avatar",
+          "columns": 2,
+          "items": [
+            {
+              "src": "assets/v3/symbol--avatar-large.jpg",
+              "caption": "The symbol in Sand inside a fine circle, on Deep Green"
+            },
+            {
+              "src": "assets/v3/symbol--avatar-gold-v2.jpg",
+              "caption": "Gold avatar"
+            }
+          ],
+          "aspect": "1822 / 1390",
           "heading": "Avatar",
-          "body": "For social profiles and contacts, the symbol sits inside a circle. The default is Gold on Deep Green. On other surfaces, choose a circle and symbol at least five steps apart, as in the examples.",
+          "body": "For social profiles and contacts, the symbol sits inside a circle. The default is Gold on Deep Green. On other surfaces, choose a circle and symbol at least five steps apart, as in the examples."
+        },
+        {
+          "type": "avatar",
+          "id": "avatar-contexts",
           "contexts": [
             {
               "src": "assets/v3/symbol--avatar-ctx-1.jpg",
@@ -2053,22 +2072,6 @@
             96,
             48
           ]
-        },
-        {
-          "type": "image-grid",
-          "id": "avatar-large",
-          "columns": 2,
-          "items": [
-            {
-              "src": "assets/v3/symbol--avatar-large.jpg",
-              "caption": "The symbol in Sand inside a fine circle, on Deep Green"
-            },
-            {
-              "src": "assets/v3/symbol--avatar-gold-v2.jpg",
-              "caption": "Gold avatar"
-            }
-          ],
-          "aspect": "1822 / 1390"
         },
         {
           "type": "resources",
@@ -3642,6 +3645,28 @@
           "type": "timeline",
           "id": "changes",
           "items": [
+            {
+              "date": "2 Dec 2026",
+              "title": "Brand story, content review and applications",
+              "items": [
+                "Brand story rewritten: TIB at a glance, how TIB relates to Tabadulat, and Samy’s story.",
+                "New purpose, mission and vision, and the line: Rooted in Islamic principles. Designed for everyone.",
+                "Brand applications: one page of example pieces from social, presentations and campaigns.",
+                "Cultural references follows the latest design: visual references, who we photograph, faith, gestures and seasons.",
+                "Iconography: the full set as named thumbnails, and icons shown on Craft and Deep Green.",
+                "Content review: contradictions between pages resolved; Gold 70 is #7F5E27 everywhere."
+              ]
+            },
+            {
+              "date": "30 Nov 2026",
+              "title": "Colour from styles",
+              "items": [
+                "Colour follows the TIB_03 styles: seven core colours (Deep Dark, Deep Green, Night Plum, Gold, Sand, Craft, Snow).",
+                "Subtle animations for blocks and type.",
+                "Patterns: new hero and solid examples. Iconography · Usage: new hero and the 25-icon set in action.",
+                "Cultural references: Who we photograph, with eight casting profiles (four photos still to come)."
+              ]
+            },
             {
               "date": "29 Nov 2026",
               "title": "Final colour palette and review",
