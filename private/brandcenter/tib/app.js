@@ -20,6 +20,7 @@
     const s = SVG[name]; if (!s) return '';
     return s.replace('<svg ', `<svg style="height:${height}px;width:auto;color:${color};${extra}" aria-hidden="true" `);
   };
+  const bgToggle = b => b.toggle ? `<div class="content bg-toggle" role="group" aria-label="Background"><button type="button" aria-pressed="true" data-bg="dark">On Deep Green</button><button type="button" aria-pressed="false" data-bg="light">On Craft</button></div>` : '';
   const icon = (name, h, value) => {
     if (name === 'linear-progress') {
       const w = h * 4.3, v = value ?? 63;
@@ -98,7 +99,7 @@
 
     figure: b => head(b) + `<figure class="figure content"><div class="img-tile" style="aspect-ratio:${b.aspect || '16 / 9'};background-image:url('${esc(b.src)}')" role="img" aria-label="${esc(b.alt || b.caption || '')}"></div>${cap(b.caption)}</figure>`,
 
-    'image-grid': b => head(b) + `<div class="content cols ${b.columns === 4 ? 'c4 tight' : b.columns === 3 ? 'c3 tight' : 'c2'}">${b.items.map(i => `<figure class="figure"><div class="img-tile" style="aspect-ratio:${b.aspect || '1003 / 603'};background-image:url('${esc(i.src)}');background-position:${i.position || 'center'};${i.zoom ? `background-size:${i.zoom * 100}%` : ''}" role="img" aria-label="${esc(i.caption || b.heading)}"></div>${cap(i.caption)}</figure>`).join('')}</div>${cap(b.caption)}`,
+    'image-grid': b => head(b) + `<div class="content cols ${b.columns === 4 ? 'c4 tight' : b.columns === 3 ? 'c3 tight' : 'c2'}">${b.items.map(i => i.placeholder ? `<figure class="figure"><div class="img-tile ph" style="aspect-ratio:${b.aspect || '1003 / 603'}"><p class="ph-t">Photo to come</p><p class="ph-b">${esc(i.placeholder)}</p></div>${cap(i.caption)}</figure>` : `<figure class="figure"><div class="img-tile" style="aspect-ratio:${b.aspect || '1003 / 603'};background-image:url('${esc(i.src)}');background-position:${i.position || 'center'};${i.zoom ? `background-size:${i.zoom * 100}%` : ''}" role="img" aria-label="${esc(i.caption || b.heading)}"></div>${cap(i.caption)}</figure>`).join('')}</div>${cap(b.caption)}`,
 
     'photo-cards': b => head(b) + `<div class="content cols c4">${b.items.map(i => `<div><div class="img-tile" style="aspect-ratio:352/400;background-image:url('${esc(i.src)}');background-position:${i.position || 'center'};${i.zoom ? `background-size:${i.zoom * 100}% auto` : ''}"></div><h3 style="margin-top:16px">${esc(i.title)}</h3><p class="t2">${esc(i.body)}</p></div>`).join('')}</div>`,
 
@@ -141,12 +142,12 @@
     avatar: b => head(b) + `<div class="content cols c2">${b.contexts.map(c => `<figure><div class="img-tile" style="aspect-ratio:1003/603;background-image:url('${esc(c.src)}')"></div>${cap(c.caption)}</figure>`).join('')}</div>
       <div style="display:flex;align-items:flex-end;gap:32px;margin-top:48px">${b.variants.map(v => b.sizes.map(s => `<div style="width:${s}px;height:${s}px;border-radius:50%;background:${v.circle};display:flex;align-items:center;justify-content:center">${svg('symbol', v.symbol, Math.round(s * 0.42))}</div>`).join('')).join('')}</div>`,
 
-    'icon-grid': b => head(b) + `<div class="content cols c3 tight">${b.items.map(i => `<div class="icon-tile">${icon(i.icon, i.icon.includes('progress') ? (i.icon === 'radial-progress' ? 180 : 52) : 120, i.value)}<span class="nm">${esc(i.name)}</span><span class="ds">${esc(i.desc)}</span></div>`).join('')}</div>`,
+    'icon-grid': b => head(b) + bgToggle(b) + `<div class="content cols c3 tight icon-set">${b.items.map(i => `<div class="icon-tile">${icon(i.icon, i.icon.includes('progress') ? (i.icon === 'radial-progress' ? 180 : 52) : 120, i.value)}<span class="nm">${esc(i.name)}</span><span class="ds">${esc(i.desc)}</span></div>`).join('')}</div>`,
 
     'icon-construction': b => `<div class="grid"><div style="grid-column:1/span 10"><div class="icon-grid16">${icon(b.icon, 460)}</div>${cap(b.caption)}</div><div style="grid-column:12/span 5">${b.rules.map(r => `<div class="rule" style="margin-bottom:48px"><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p></div>`).join('')}
       <div style="display:flex">${[['#F2EEE8', 'Top'], ['#6A4C1A', 'Line'], ['#886835', 'Accent'], ['#A79885', 'Figures']].map(([h, n]) => `<div style="flex:1"><div style="height:80px;background:${h};${h === '#F2EEE8' ? 'box-shadow:inset 0 0 0 1px var(--line)' : ''}"></div><p class="cap" style="margin-top:8px">${n}</p></div>`).join('')}</div></div></div>`,
 
-    'icon-sizes': b => head(b) + `<div class="content" style="display:flex;align-items:flex-end;gap:32px">${b.sizes.map(s => `<div><div class="icon-tile" style="width:${s * 2 + 64}px;height:${s * 2 + 64}px">${icon(b.icon, s * 1.4)}</div><p class="cap" style="margin-top:8px">${s} px</p></div>`).join('')}</div>`,
+    'icon-sizes': b => head(b) + bgToggle(b) + `<div class="content icon-set" style="display:flex;align-items:flex-end;gap:32px">${b.sizes.map(s => `<div><div class="icon-tile" style="width:${s * 2 + 64}px;height:${s * 2 + 64}px">${icon(b.icon, s * 1.4)}</div><p class="cap" style="margin-top:8px">${s} px</p></div>`).join('')}</div>`,
 
     'icon-backgrounds': b => head(b) + `<div class="content cols c3 tight">${b.items.map(i => `<div><div class="icon-tile" style="background:${i.bg};height:280px;${i.bg === '#F2EEE8' ? 'box-shadow:inset 0 0 0 1px var(--line)' : ''}">${icon(b.icon, 180)}</div>${cap(i.label)}</div>`).join('')}</div>`,
 
@@ -272,6 +273,11 @@
     render(data, target.slug);
     window.scrollTo(0, 0);
   }
+  document.addEventListener('click', e => {
+    const t = e.target.closest('.bg-toggle button'); if (!t) return;
+    const g = t.parentElement; g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === t ? 'true' : 'false'));
+    const set = g.nextElementSibling; if (set) set.classList.toggle('light', t.dataset.bg === 'light');
+  });
   document.addEventListener('click', e => {
     const c = e.target.closest('button.chev'); if (!c) return;
     const open = c.getAttribute('aria-expanded') !== 'true';

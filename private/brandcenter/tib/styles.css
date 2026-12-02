@@ -260,3 +260,14 @@ table.gen td{padding:14px 16px 14px 0}
 
 .palette2{display:grid;gap:0}.palette2 .ph{font-size:14px;font-weight:500;padding-bottom:8px}.palette2 .pcells{display:flex;flex-direction:column;height:480px}.palette2 .cell{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:10px 12px;font-size:12px;line-height:15px}
 @media (max-width:800px){.palette2{grid-template-columns:1fr 1fr!important;row-gap:24px}}
+
+.img-tile.ph{background:#9C9387;outline:1px dashed rgba(2,18,8,.35);outline-offset:-1px;padding:24px;display:flex;flex-direction:column;gap:6px}
+.img-tile.ph .ph-t{margin:0;font-size:14px;font-weight:500;color:var(--deep-green)}
+.img-tile.ph .ph-b{margin:0;font-size:12px;line-height:1.4;color:rgba(2,18,8,.6);max-width:30ch}
+
+.bg-toggle{display:inline-flex;gap:0;margin-bottom:16px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.bg-toggle button{font:500 13px/18px var(--f-text);background:none;border:0;border-radius:999px;padding:6px 14px;color:var(--text-2);cursor:pointer}
+.bg-toggle button[aria-pressed=true]{background:var(--deep-green);color:var(--cream-text)}
+.icon-set.light .icon-tile{background:var(--panel);color:var(--deep-green);box-shadow:inset 0 0 0 1px var(--line)}
+.icon-set.light .icon-tile .ds{color:var(--text-2)}
+.icon-set.light .pct{fill:var(--bronze);color:var(--bronze)}

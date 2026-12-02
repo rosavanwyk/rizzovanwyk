@@ -2523,7 +2523,7 @@
         "photography/tips-and-techniques",
         "photography/cultural-references"
       ],
-      "lead": "Real UAE life, caught mid-moment and cast from our personas.",
+      "lead": "Our photography is set in the Gulf. These references keep every image true to the people we serve and respectful of their faith.",
       "blocks": [
         {
           "type": "rules",
@@ -2550,32 +2550,124 @@
           ]
         },
         {
+          "type": "rules",
+          "id": "visual-references",
+          "heading": "Visual references",
+          "body": "Where our images come from. Use them as meaning and setting, never as decoration.",
+          "items": [
+            {
+              "title": "The majlis",
+              "body": "People sit together, listen and decide. We photograph at eye level, close enough to join the conversation."
+            },
+            {
+              "title": "Gulf light",
+              "body": "Late sun, long shadows and warm walls: the desert at the end of the day. Never midday glare or cold studio light."
+            },
+            {
+              "title": "Materials",
+              "body": "Wood, stone, linen, brass and paper. Coffee in a finjan or dates on a tray: objects of hospitality, used naturally."
+            },
+            {
+              "title": "Architecture",
+              "body": "Courtyards, arches and the patterned shade of a mashrabiya. Homes and offices, never places of worship."
+            },
+            {
+              "title": "The modern Gulf",
+              "body": "Offices, cafés and homes in Dubai, Abu Dhabi or Riyadh as they are today, not a desert postcard."
+            },
+            {
+              "title": "Family and community",
+              "body": "Generations together, friends and colleagues. Investing as something shared and passed on."
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "who-we-photograph",
+          "heading": "Who we photograph",
+          "body": "TIB serves the whole Gulf: nationals and the many communities who live, work and invest there. Cast across them for campaigns, product, social and internal pieces, with the same light, styling and respect.",
+          "columns": 4,
+          "aspect": "352 / 440",
+          "items": [
+            {
+              "src": "assets/v3/photo-cast--gulf-woman.jpg",
+              "caption": "Gulf · woman"
+            },
+            {
+              "placeholder": "Same brief: warm side light, plain background, one person, modest styling.",
+              "caption": "Gulf · man"
+            },
+            {
+              "placeholder": "Same brief: warm side light, plain background, one person, modest styling.",
+              "caption": "Levant and Egypt"
+            },
+            {
+              "placeholder": "Same brief: warm side light, plain background, one person, modest styling.",
+              "caption": "South Asia"
+            },
+            {
+              "src": "assets/v3/photo-cast--se-asia.jpg",
+              "caption": "Southeast Asia"
+            },
+            {
+              "src": "assets/v3/photo-cast--east-asia.jpg",
+              "caption": "East Asia"
+            },
+            {
+              "src": "assets/v3/photo-cast--europe.jpg",
+              "caption": "Europe"
+            },
+            {
+              "placeholder": "Same brief: warm side light, plain background, one person, modest styling.",
+              "caption": "Africa"
+            }
+          ]
+        },
+        {
+          "type": "rules",
+          "tight": true,
+          "items": [
+            {
+              "title": "Women in every role",
+              "body": "With and without hijab, as the lead, not the plus-one."
+            },
+            {
+              "title": "Mixed groups",
+              "body": "African, East and Southeast Asian and Western residents as colleagues, teammates, friends and neighbours, in the same frames. Mixed groups are everyday life here, not a statement."
+            },
+            {
+              "title": "Real range, never one look",
+              "body": "Emiratis alone range widely in skin tone and features. Across a set, no single look should take over."
+            }
+          ]
+        },
+        {
           "type": "compare",
           "id": "faith",
-          "heading": "Faith, felt not shown",
-          "body": "The Shariah side lives in the product and the copy. The photos just show the life of people who care about it.",
-          "left": "Yes",
-          "right": "No",
+          "heading": "Faith, with respect",
+          "body": "Faith is why many customers choose TIB. It shows in everyday life, never as a prop.",
+          "left": "We do",
+          "right": "We don’t",
           "rows": [
             [
-              "The iftar table minutes before sunset",
-              "Prayer"
+              "Show faith through everyday life and modest dress",
+              "Use mosques, the Kaaba or people at prayer as a backdrop"
             ],
             [
-              "Friday lunch at the grandparents’",
-              "Mosques as a backdrop"
+              "Let Arabic appear naturally: a book, a sign, a screen",
+              "Show Quranic verses or the name of God in any image"
             ],
             [
-              "Eid visits in new clothes",
-              "The Quran"
+              "Photograph Ramadan as family, evening light and generosity",
+              "Use iftar or prayer to sell a product"
             ],
             [
-              "Arabic coffee (gahwa) in the majlis",
-              "Prayer mats as decoration"
+              "Keep pattern and ornament as part of the setting",
+              "Turn the crescent, calligraphy or arabesques into graphics"
             ],
             [
-              "Modest dress",
-              "Calligraphy as decoration"
+              "Check every image for alcohol, gambling or pork, even in the background",
+              "Leave a wine glass, playing cards or a casino sign in frame"
             ]
           ]
         },
@@ -2608,46 +2700,54 @@
           ]
         },
         {
-          "type": "table",
-          "id": "who-we-cast",
-          "heading": "Who we cast",
-          "body": "Each frame’s lead comes from Sam’s three personas. The rest of the UAE fills the frame around them.",
-          "columns": [
-            "Persona",
-            "Who leads the frame"
-          ],
-          "rows": [
-            [
-              "Savers",
-              "Arab and South Asian residents, often families"
-            ],
-            [
-              "Traders",
-              "Mostly Arab"
-            ],
-            [
-              "Stock pickers",
-              "Expat professionals, often Indian"
-            ]
+          "type": "rules",
+          "id": "people-and-gestures",
+          "heading": "People and gestures",
+          "body": "Our customers are diverse; every image is respectful of all of them.",
+          "items": [
+            {
+              "title": "Hands and feet",
+              "body": "Objects are given and received with the right hand. Never show the soles of the feet towards the camera or another person."
+            },
+            {
+              "title": "Men and women",
+              "body": "Unrelated men and women keep a natural distance in the same image and do not touch. Families are shown as families."
+            }
           ]
         },
         {
-          "type": "rules",
-          "tight": true,
-          "items": [
-            {
-              "title": "Women in every persona",
-              "body": "With and without hijab, as the lead, not the plus-one."
-            },
-            {
-              "title": "The whole UAE around them",
-              "body": "African, East and Southeast Asian and Western residents as colleagues, teammates, friends and neighbours, in the same frames. Mixed groups are everyday life here, not a statement."
-            },
-            {
-              "title": "Real range, never one look",
-              "body": "Emiratis alone range widely in skin tone and features. Across a set, no single look should take over."
-            }
-          ]
+          "type": "table",
+          "id": "seasons",
+          "heading": "Seasons and moments",
+          "body": "Dates follow the Hijri calendar and move every year. Shoot seasonal images ahead and check them with the Shariah team.",
+          "columns": [
+            "Moment",
+            "When",
+            "What we photograph"
+          ],
+          "rows": [
+            [
+              "Ramadan",
+              "Ninth month of the Hijri calendar",
+              "Evening light, families at the table after sunset, lanterns. No eating or drinking in daylight scenes."
+            ],
+            [
+              "Eid al-Fitr",
+              "End of Ramadan",
+              "New clothes, visits and children with their families."
+            ],
+            [
+              "Eid al-Adha",
+              "10th of Dhul Hijjah",
+              "Gathering and giving. No animals or sacrifice."
+            ],
+            [
+              "National days",
+              "UAE 2 December · Saudi Arabia 23 September",
+              "Cities and people with quiet pride. Flags only in campaign pieces, never next to the logo."
+            ]
+          ],
+          "caption": "Hijri dates are announced by moon sighting; publish seasonal images on the confirmed day."
         }
       ],
       "hero": {
@@ -2677,7 +2777,7 @@
           "type": "icon-grid",
           "id": "line-icons",
           "heading": "Line icons",
-          "body": "Six icons cover the core moments of the product. One stroke weight, one colour, no fills except a single accent point.",
+          "body": "Six icons cover the core moments of the product. One stroke weight, one colour, no fills except a single accent point. Deep Green is their home; the same line works on Craft and Sand.",
           "items": [
             {
               "icon": "switch",
@@ -2711,7 +2811,8 @@
               "name": "Radial progress",
               "desc": "Scores, Shariah screening, milestones"
             }
-          ]
+          ],
+          "toggle": true
         },
         {
           "type": "figure",
@@ -2801,7 +2902,8 @@
             55,
             110,
             220
-          ]
+          ],
+          "toggle": true
         },
         {
           "type": "icon-backgrounds",
