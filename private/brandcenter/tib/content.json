@@ -492,7 +492,7 @@
       ],
       "hero": {
         "type": "image",
-        "src": "assets/hero/brand-messaging-v2.jpg",
+        "src": "assets/hero/brand-messaging-v3.jpg",
         "alt": "The sail with Trade. Invest. Build. in Cream on Mahogany"
       },
       "tabs": [
@@ -602,8 +602,8 @@
           "heading": "Writing rules",
           "items": [
             {
-              "title": "Sentence case",
-              "body": "For headlines, buttons and navigation: “Start investing”, not “Start Investing”."
+              "title": "Sentence case, always",
+              "body": "Headlines, buttons and navigation: “Start investing”, not “Start Investing” or “START INVESTING”. Uppercase only when needed: small tags, or Marcellus in print for extra elegance."
             },
             {
               "title": "Short and active",
@@ -999,8 +999,8 @@
           "numbered": true,
           "items": [
             {
-              "title": "Sentence case",
-              "body": "Headlines and buttons use sentence case. Marcellus SC is reserved for short labels and is always tracked +80."
+              "title": "Sentence case, always",
+              "body": "Headlines, buttons, navigation and body text are always in sentence case. Uppercase is the exception, used only when needed: small tags and labels, or Marcellus in print for extra elegance. Marcellus SC labels are always tracked +80."
             },
             {
               "title": "Align to the start",
