@@ -124,34 +124,10 @@
     },
     {
       "area": "brand",
-      "section": "Social",
+      "section": "Brand applications",
       "pages": [
-        "brand/social"
-      ],
-      "group": "Brand applications"
-    },
-    {
-      "area": "brand",
-      "section": "Print",
-      "pages": [
-        "brand/print"
-      ],
-      "group": "Brand applications"
-    },
-    {
-      "area": "brand",
-      "section": "Swag",
-      "pages": [],
-      "group": "Brand applications",
-      "comingSoon": true
-    },
-    {
-      "area": "brand",
-      "section": "Misc",
-      "pages": [
-        "brand/misc"
-      ],
-      "group": "Brand applications"
+        "brand/applications"
+      ]
     },
     {
       "area": "resources",
@@ -2865,70 +2841,205 @@
       }
     },
     {
-      "slug": "brand/social",
+      "slug": "brand/applications",
       "area": "brand",
-      "section": "Social",
-      "navLabel": "Social",
-      "title": "Social",
-      "lead": "How TIB looks in the feed: type, colour, photography and the symbol working together. The templates are in Resources.",
+      "section": "Brand applications",
+      "navLabel": "Brand applications",
+      "title": "Brand applications",
+      "lead": "Finished pieces that show the system at work: social, presentations, print and campaigns.",
+      "hero": {
+        "type": "image",
+        "src": "assets/apps/hero.jpg",
+        "alt": "A TIB story about gold on a phone"
+      },
       "blocks": [
         {
+          "type": "text",
+          "id": "social-media",
+          "heading": "Social media",
+          "body": "Feed posts from the TIB channel: carousel covers, single posts, term explainers and brand moments."
+        },
+        {
           "type": "image-grid",
-          "id": "feed",
-          "heading": "In the feed",
-          "body": "Educational, news, explainer and photographic posts side by side. Dark fields, Sand and Night Plum alternate so no two neighbours look the same.",
+          "id": "social-posts",
           "columns": 3,
           "aspect": "4 / 5",
           "items": [
             {
-              "src": "assets/social/1131-25964.jpg"
+              "src": "assets/apps/s-carousel.jpg",
+              "caption": "Instagram · Carousel cover"
             },
             {
-              "src": "assets/social/1131-25972.jpg"
+              "src": "assets/apps/s-single.jpg",
+              "caption": "Instagram · Single post"
             },
             {
-              "src": "assets/social/1131-25989.jpg"
+              "src": "assets/apps/s-term.jpg",
+              "caption": "Instagram · Term explainer"
             },
             {
-              "src": "assets/social/1131-25985.jpg"
+              "src": "assets/apps/s-photo.jpg",
+              "caption": "Instagram · Photography"
             },
             {
-              "src": "assets/social/1131-25996.jpg"
+              "src": "assets/apps/s-pattern.jpg",
+              "caption": "Instagram · Brand moment"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "stories",
+          "heading": "Stories",
+          "body": "Vertical stories built on the same type, colour and chart system as the feed."
+        },
+        {
+          "type": "image-grid",
+          "id": "story-set",
+          "columns": 4,
+          "aspect": "352 / 762",
+          "items": [
+            {
+              "src": "assets/apps/st-1.jpg",
+              "caption": "Instagram · Story"
             },
             {
-              "src": "assets/social/1103-25039.jpg"
+              "src": "assets/apps/st-2.jpg",
+              "caption": "Instagram · Story"
             },
             {
-              "src": "assets/social/1131-26026.jpg"
+              "src": "assets/apps/st-3.jpg",
+              "caption": "Instagram · Story · light"
             },
             {
-              "src": "assets/social/1112-25148.jpg"
+              "src": "assets/apps/st-4.jpg",
+              "caption": "Instagram · Story · photo"
             },
             {
-              "src": "assets/social/1131-26017.jpg"
+              "src": "assets/apps/st-5.jpg",
+              "caption": "Instagram · Story · light"
+            },
+            {
+              "src": "assets/apps/st-6.jpg",
+              "caption": "Instagram · Story · photo"
+            },
+            {
+              "src": "assets/apps/st-7.jpg",
+              "caption": "Instagram · Story"
+            },
+            {
+              "src": "assets/apps/st-8.jpg",
+              "caption": "Story on device · mockup"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "presentations",
+          "heading": "Presentations",
+          "body": "Covers and key slides from TIB decks."
+        },
+        {
+          "type": "image-grid",
+          "id": "decks",
+          "columns": 2,
+          "aspect": "16 / 9",
+          "items": [
+            {
+              "src": "assets/apps/p-cover.jpg",
+              "caption": "Keynote · Presentation cover"
+            },
+            {
+              "src": "assets/apps/p-title.jpg",
+              "caption": "Keynote · Title slide"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "print-and-stationery",
+          "heading": "Print and stationery",
+          "body": "Business cards in the two dark brand colours."
+        },
+        {
+          "type": "image-grid",
+          "id": "business-cards",
+          "columns": 2,
+          "aspect": "736 / 552",
+          "items": [
+            {
+              "src": "assets/apps/bc-1.jpg",
+              "caption": "Print · Business card"
+            },
+            {
+              "src": "assets/apps/bc-2.jpg",
+              "caption": "Print · Business card, alternate"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "campaigns",
+          "heading": "Campaigns",
+          "body": "Digital banners and launch posters."
+        },
+        {
+          "type": "figure",
+          "id": "banner-dark",
+          "src": "assets/apps/ban-dark.jpg",
+          "aspect": "1504 / 400",
+          "caption": "Digital banner · Web · dark",
+          "alt": "TIB web banner on Deep Green"
+        },
+        {
+          "type": "figure",
+          "id": "banner-light",
+          "src": "assets/apps/ban-light.jpg",
+          "aspect": "1504 / 400",
+          "caption": "Digital banner · Web · light",
+          "alt": "TIB web banner on Craft"
+        },
+        {
+          "type": "image-grid",
+          "id": "posters",
+          "columns": 3,
+          "aspect": "352 / 445",
+          "items": [
+            {
+              "src": "assets/apps/po-1.jpg",
+              "caption": "Poster"
+            },
+            {
+              "src": "assets/apps/po-2.jpg",
+              "caption": "Poster · Pattern"
+            },
+            {
+              "src": "assets/apps/po-4.jpg",
+              "caption": "Poster · Figures"
             }
           ]
         },
         {
           "type": "image-grid",
-          "id": "examples",
-          "heading": "Other social formats",
-          "body": "Banners and key visuals from the identity.",
-          "columns": 3,
+          "id": "large-posters",
+          "columns": 2,
+          "aspect": "736 / 920",
           "items": [
             {
-              "src": "assets/color-arabic-green-v2.jpg",
-              "caption": "Social banner · Arabic"
+              "src": "assets/apps/po-launch.jpg",
+              "caption": "Poster · Large format, launch"
             },
             {
-              "src": "assets/color-sand-v2.jpg",
-              "caption": "Outline pattern on Sand"
-            },
-            {
-              "src": "assets/gradient-example.jpg",
-              "caption": "Data highlight"
+              "src": "assets/apps/po-rings.jpg",
+              "caption": "Poster · Large format, rings"
             }
           ]
+        },
+        {
+          "type": "text",
+          "id": "swag",
+          "heading": "Swag",
+          "body": "Coming soon."
         },
         {
           "type": "table",
@@ -2955,47 +3066,7 @@
               "LinkedIn banner",
               "1584 × 396 px",
               "Lockup left, photo right"
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "brand/print",
-      "area": "brand",
-      "section": "Print",
-      "navLabel": "Print",
-      "title": "Print",
-      "lead": "Posters, cards and stationery. Each one follows the grid, colour and type rules.",
-      "blocks": [
-        {
-          "type": "image-grid",
-          "id": "examples",
-          "heading": "Examples",
-          "body": "Starting points from the identity, ready to adapt.",
-          "columns": 2,
-          "items": [
-            {
-              "src": "assets/photo-posters-v2.jpg",
-              "caption": "Posters"
-            },
-            {
-              "src": "assets/color-quad.jpg",
-              "caption": "Colour system"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "id": "formats",
-          "heading": "Formats",
-          "body": "Standard sizes.",
-          "columns": [
-            "Format",
-            "Size",
-            "Notes"
-          ],
-          "rows": [
+            ],
             [
               "Business card",
               "85 × 55 mm",
@@ -3005,48 +3076,7 @@
               "Letterhead",
               "A4",
               "Lockup top left, 20 mm margins"
-            ]
-          ]
-        }
-      ],
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/brand-templates-v2.jpg",
-        "alt": "Two posters on a wall"
-      }
-    },
-    {
-      "slug": "brand/misc",
-      "area": "brand",
-      "section": "Misc",
-      "navLabel": "Misc",
-      "title": "Misc",
-      "lead": "Presentations, email signatures and everything else.",
-      "blocks": [
-        {
-          "type": "image-grid",
-          "id": "examples",
-          "heading": "Examples",
-          "body": "Starting points from the identity, ready to adapt.",
-          "columns": 2,
-          "items": [
-            {
-              "src": "assets/color-lockup-mahogany.jpg",
-              "caption": "Presentation cover"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "id": "formats",
-          "heading": "Formats",
-          "body": "Standard sizes.",
-          "columns": [
-            "Format",
-            "Size",
-            "Notes"
-          ],
-          "rows": [
+            ],
             [
               "Presentation",
               "1920 × 1080 px",
