@@ -247,7 +247,7 @@ table.gen td.k{font-weight:500}
 table.gen td{padding:14px 16px 14px 0}
 .cmp{border-top:1px solid var(--line);padding:14px 0;font-size:18px;line-height:26px}
 .cmp:not(.t2){font-weight:500}
-.statement{background:var(--deep-green);color:var(--cream-text);padding:64px;position:relative;min-height:400px}
+.statement{background:var(--deep-green);color:var(--cream-text);padding:64px 64px 168px;position:relative;min-height:400px}
 .statement .lat{font:400 clamp(56px,6vw,96px)/1.08 var(--f-display);max-width:900px}
 .statement .ar{font:500 clamp(56px,6vw,96px)/1.25 var(--f-ar);color:var(--sand);text-align:right;margin-top:24px}
 .statement .sym{position:absolute;left:64px;bottom:64px}
@@ -278,3 +278,5 @@ table.gen td{padding:14px 16px 14px 0}
 .thumbs p{margin-top:8px;font-size:13px;line-height:18px;color:var(--text-2)}
 @media (max-width:900px){.thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .icon-set.light.thumbs .icon-tile{color:var(--icon-line)}
+
+.nbadge{margin-left:8px;font-size:10px;line-height:14px;padding:0 5px;border:1px solid currentColor;border-radius:999px;vertical-align:1px;opacity:.7}

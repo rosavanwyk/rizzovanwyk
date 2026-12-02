@@ -226,7 +226,7 @@
       const on = s.section === page.section, single = s.pages.length === 1, k = H(s.pages[0]);
       const open = secState.has(s.section) ? secState.get(s.section) : on;
       const chev = single ? '' : `<button type="button" class="chev" data-sec="${esc(s.section)}" data-k="${k}" aria-expanded="${open}" aria-label="${open ? 'Hide' : 'Show'} ${esc(s.section)} pages"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></button>`;
-      return grp + `<li class="sec${ind} ${on ? 'on' : ''}"><a href="#${k}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a>${chev}</li>${!single ? s.pages.map(p => `<li class="sub${ind}" data-k="${k}"${open ? '' : ' hidden'}><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}</a></li>`).join('') : ''}`;
+      return grp + `<li class="sec${ind} ${on ? 'on' : ''}"><a href="#${k}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a>${chev}</li>${!single ? s.pages.map(p => `<li class="sub${ind}" data-k="${k}"${open ? '' : ' hidden'}><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}${bySlug(p)?.navBadge ? `<small class="nbadge">${esc(bySlug(p).navBadge)}</small>` : ''}</a></li>`).join('') : ''}`;
     }).join('')}</ul><p class="updated">${esc(site.updated)}</p>`;
 
     const anchors = '' && page.blocks.filter(b => b.heading && b.id).map(b => `<li><a href="#${H(page.slug)}" data-s="${b.id}">${esc(b.heading)}</a></li>`).join('');

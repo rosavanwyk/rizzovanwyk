@@ -519,7 +519,8 @@
         "brand/messaging",
         "brand/voice-and-tone",
         "brand/content-guidelines"
-      ]
+      ],
+      "navBadge": "TBD"
     },
     {
       "slug": "brand/voice-and-tone",
