@@ -308,8 +308,8 @@
       "lead": "TIB is The Islamic Brokerage: one place for all your investments and savings, wherever you are on your financial journey.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/brand-story-v2.jpg",
-        "alt": "The TIB lockup in Gold with Trade. Invest. Build. on Deep Green"
+        "src": "assets/hero/brand-story-v3.jpg",
+        "alt": "The T of the symbol at the centre of the solid pattern"
       },
       "blocks": [
         {
@@ -513,11 +513,6 @@
           "body": "Draft for review by the TIB brand, compliance and Shariah teams. Figures marked [x] are to be confirmed by Product."
         }
       ],
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/brand-messaging-v3.jpg",
-        "alt": "The scale with Trade. Invest. Build. in Craft on Deep Dark"
-      },
       "tabs": [
         "brand/who-we-are",
         "brand/story",
@@ -598,11 +593,6 @@
           ]
         }
       ],
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/brand-voice-and-tone-v3.jpg",
-        "alt": "Trade. Invest. Build. set large in Gold on Deep Green"
-      },
       "tabs": [
         "brand/who-we-are",
         "brand/story",
