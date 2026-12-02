@@ -306,11 +306,6 @@
       "navLabel": "Brand story",
       "title": "Brand story",
       "lead": "TIB is The Islamic Brokerage: one place for all your investments and savings, wherever you are on your financial journey.",
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/brand-story-v3.jpg",
-        "alt": "The T of the symbol at the centre of the solid pattern"
-      },
       "blocks": [
         {
           "type": "text",
@@ -361,17 +356,6 @@
               "Legal and regulatory text, including the FSRA regulatory sentence, which must always name the regulated entity."
             ]
           ]
-        },
-        {
-          "type": "text",
-          "id": "samys-story",
-          "heading": "Samy’s story",
-          "body": "When Samy Mohamad decided to align his investments with his faith, he faced a difficult choice. He could pay significantly more, settle for fewer options, or compromise his principles.\n\nHaving spent years in professional trading, he believed there had to be a better way. So he set out to build it himself.\n\nWhat started as a personal frustration became Tabadulat: Shariah-compliant financial infrastructure that banks and institutions can plug into to offer modern investing. Samy then turned that same foundation towards everyday investors, and TIB was born: The Islamic Brokerage, bringing together halal investing, Murabaha savings, AI-powered research and Shariah governance built into every product.\n\nHis ambition goes further. Samy wants managing money to be simpler, smarter and more connected, bringing trading, investing and saving, and in time more of people’s everyday money, into one experience.\n\nTIB is the platform Samy wished he’d had. Because following your principles should never mean settling for less."
-        },
-        {
-          "type": "text",
-          "id": "story-use",
-          "body": "Use the story in the founder film, the About page, PR and launch content. Samy reviews and approves the final wording."
         },
         {
           "type": "rules",
@@ -2082,8 +2066,8 @@
       "lead": "Patterns carry the symbol beyond the logo. Outline is our lead treatment: the symbol enlarged and drawn as a single fine line, for everything customers see. Solid is secondary: bolder and more playful, for internal pieces, hiring and swag. Both are built from the symbol, its circle, beam and base, or from our line icons.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/patterns-outline-v2.jpg",
-        "alt": "The beam and base of the symbol enlarged as a fine Gold line on Deep Green"
+        "src": "assets/hero/brand-story-v3.jpg",
+        "alt": "The T of the symbol at the centre of the solid pattern"
       },
       "blocks": [
         {

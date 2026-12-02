@@ -280,3 +280,6 @@ table.gen td{padding:14px 16px 14px 0}
 .icon-set.light.thumbs .icon-tile{color:var(--icon-line)}
 
 .nbadge{margin-left:8px;font-size:10px;line-height:14px;padding:0 5px;border:1px solid currentColor;border-radius:999px;vertical-align:1px;opacity:.7}
+
+.body + .body{margin-top:16px}
+.rule p{white-space:pre-line}
