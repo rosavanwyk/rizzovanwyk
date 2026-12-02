@@ -2133,7 +2133,7 @@
           "type": "image-grid",
           "id": "radial",
           "heading": "Radial",
-          "body": "The T of the symbol, repeated around one centre and scaled from it. Once formed, it is a fixed piece of artwork that each format scales and crops.",
+          "body": "The T of the symbol, repeated around one centre and scaled from it. The steps below show how the artwork is built; you never use them as they are. In every piece you only see the pattern zoomed in: a cropped detail, never the whole rosette.",
           "columns": 4,
           "aspect": "1 / 1",
           "items": [
@@ -2151,7 +2151,7 @@
             },
             {
               "src": "assets/v3/patterns--radial-04.jpg",
-              "caption": "04 · Scale and crop, per format"
+              "caption": "04 · Zoom in and crop: this is the only part you use"
             }
           ]
         },
@@ -2188,7 +2188,7 @@
             },
             {
               "title": "Scale, then crop",
-              "body": "Each format scales the pattern and crops it, with the centre of the pattern on the centre of the format."
+              "body": "Never show the whole pattern. Each format zooms in and crops, with the centre of the pattern on the centre of the format."
             }
           ]
         },
