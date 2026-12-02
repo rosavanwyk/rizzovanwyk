@@ -36,7 +36,7 @@
     ]
   },
   "colors": {
-    "deepGreen": "#051B0E",
+    "deepGreen": "#021208",
     "header": "#0C2515",
     "layer02": "#14311D",
     "mahogany": "#0F0200",
@@ -44,14 +44,14 @@
     "creamText": "#E3DAD3",
     "cream": "#F2EEE8",
     "gold": "#886835",
-    "plum": "#4E3A67",
+    "plum": "#3A2B4C",
     "panel": "#ECE5D8",
     "panelActive": "#E0D6C6",
     "line": "#CFC5B8",
     "textSecondary": "#685D54",
     "success": "#91BE9F",
     "error": "#D29886",
-    "nightPlum": "#2F2141",
+    "nightPlum": "#170D23",
     "do": "#326445",
     "dont": "#8A4432"
   },
@@ -577,7 +577,7 @@
       ],
       "hero": {
         "type": "image",
-        "src": "assets/hero/brand-voice-and-tone-v2.jpg",
+        "src": "assets/hero/brand-voice-and-tone-v3.jpg",
         "alt": "Trade. Invest. Build. set large in Gold on Deep Green"
       },
       "tabs": [
@@ -755,7 +755,7 @@
       "lead": "TIB speaks with three voices. Marcellus, a flared serif rooted in classical inscriptions, gives the brand its calm authority. Readex Pro carries everything people read in Latin, and Markazi Text, a contemporary Naskh, gives Arabic the same warmth and dignity.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/typography-typeface.jpg",
+        "src": "assets/v3/typeface--hero.jpg",
         "alt": "Aa in Marcellus and أب in Markazi Text, cropped large"
       },
       "blocks": [
@@ -1138,10 +1138,10 @@
       "section": "Color",
       "navLabel": "Color",
       "title": "Color",
-      "lead": "Our palette starts with three core colours, Deep Green, Night Plum and Gold: an oasis at dusk. Five families of five even steps extend them, so screens, print and data speak one language.",
+      "lead": "Our palette starts with three signature colours, Deep Green, Night Plum and Gold: an oasis at dusk. Four core neutrals and five families of five even steps extend them, so screens, print and data speak one language.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/color.jpg",
+        "src": "assets/v3/color--hero.jpg",
         "alt": "Mosaic of the TIB palette around the symbol"
       },
       "blocks": [
@@ -1152,37 +1152,37 @@
           "body": "Each colour carries a meaning that fits an Islamic brokerage: faith and growth, discretion and value, people and calm. Together they make a palette that feels premium, sophisticated and intimate.",
           "items": [
             {
-              "image": "assets/theory-green.jpg",
+              "image": "assets/v3/color--theory-green.jpg",
               "title": "Deep Green",
               "chips": [
                 {
-                  "hex": "#051B0E",
+                  "hex": "#021208",
                   "label": "Deep Green"
                 }
               ],
               "body": "Green is the colour most associated with Islam and with the gardens of paradise; in finance it stands for growth and stability. Taken almost to black, it loses any fintech brightness and reads as depth, discretion and permanence. It is home: the background of the app and the field behind the symbol."
             },
             {
-              "image": "assets/theory-plum.jpg",
+              "image": "assets/v3/color--theory-plum.jpg",
               "title": "Night Plum",
               "chips": [
                 {
-                  "hex": "#2F2141",
+                  "hex": "#170D23",
                   "label": "Night Plum"
                 },
                 {
-                  "hex": "#4E3A67",
+                  "hex": "#3A2B4C",
                   "label": "Plum 70"
                 }
               ],
               "body": "Purple was the costliest dye of the ancient world, worn by those who governed and traded. Our plum is that luxury at dusk: almost night, warm rather than cold. It brings intimacy and a quiet premium, and lets the brand change mood without leaving the dark."
             },
             {
-              "image": "assets/theory-bronze.jpg",
+              "image": "assets/v3/color--theory-gold.jpg",
               "title": "Gold and Ochre",
               "chips": [
                 {
-                  "hex": "#886835",
+                  "hex": "#634F2E",
                   "label": "Gold"
                 },
                 {
@@ -1193,12 +1193,12 @@
               "body": "Gold and ochre recall coins, dinars and the metals money has always trusted. We use them sparingly, in the symbol and in fine lines, so they keep their value. As a field, ochre becomes earth and craft: solid, honest, made by hand."
             },
             {
-              "image": "assets/color-quad.jpg",
+              "image": "assets/v3/color--theory-earths.jpg",
               "title": "Warm earths and a cool green",
               "chips": [
                 {
-                  "hex": "#D2C5B5",
-                  "label": "Sand 30"
+                  "hex": "#999187",
+                  "label": "Sand"
                 },
                 {
                   "hex": "#673B24",
@@ -1209,8 +1209,8 @@
                   "label": "Gold 50"
                 },
                 {
-                  "hex": "#93B3A0",
-                  "label": "Green 30"
+                  "hex": "#447558",
+                  "label": "Green 50"
                 }
               ],
               "body": "Sand, ochre and gold come from our photography: desert, wood, leather and skin in late light. They make the brand human and close. A pale green is the one cool note: calm and clarity, used to rest the eye."
@@ -1221,19 +1221,35 @@
           "type": "palette-grid",
           "id": "green-at-the-core",
           "heading": "Green at the core",
-          "body": "Three core colours carry the brand: Deep Green, Night Plum and Gold. Five families of five steps extend them for interface and print, from 10 (lightest) to 100 (darkest).",
+          "body": "Seven core colours carry the brand: Deep Green, Night Plum and Gold as signatures, Deep Dark for depth, and Sand, Craft and Snow as neutrals. Five families of five steps extend them for interface and print, from 10 (lightest) to 100 (darkest).",
           "core": [
             [
               "Deep Green",
-              "#051B0E"
+              "#021208"
             ],
             [
               "Night Plum",
-              "#2F2141"
+              "#170D23"
             ],
             [
               "Gold",
-              "#886835"
+              "#634F2E"
+            ],
+            [
+              "Deep Dark",
+              "#0F0200"
+            ],
+            [
+              "Sand",
+              "#999187"
+            ],
+            [
+              "Craft",
+              "#F0EBE3"
+            ],
+            [
+              "Snow",
+              "#F6F5F3"
             ]
           ],
           "families": {
@@ -1241,8 +1257,8 @@
               "#C5DACD",
               "#93B3A0",
               "#447558",
-              "#0F3820",
-              "#051B0E"
+              "#122B1C",
+              "#031C0D"
             ],
             "Sand": [
               "#E6E2DC",
@@ -1255,7 +1271,7 @@
               "#EBDCC7",
               "#C7AA7E",
               "#886835",
-              "#6A4C1A",
+              "#7F5E27",
               "#251700"
             ],
             "Ochre": [
@@ -1269,11 +1285,11 @@
               "#D8CEE4",
               "#C1B3D3",
               "#8977A0",
-              "#4E3A67",
-              "#2F2141"
+              "#3A2B4C",
+              "#1F122F"
             ]
           },
-          "caption": "3 core colours and 5 families × 5 steps. Core colours are the brand; families exist for interface states and print. Chroma stays low at both ends, so no tint turns pastel and no shade turns muddy.",
+          "caption": "7 core colours and 5 families × 5 steps. Core colours are the brand; families exist for interface states and print. Chroma stays low at both ends, so no tint turns pastel and no shade turns muddy.",
           "steps": [
             10,
             30,
@@ -1307,7 +1323,7 @@
               "caption": "Deep Green 50 · Cream 25 · Gold 12.5 · Sand 50 12.5",
               "segments": [
                 [
-                  "#051B0E",
+                  "#021208",
                   50
                 ],
                 [
@@ -1329,7 +1345,7 @@
               "caption": "Night Plum 50 · Gold 25 · Sand 25",
               "segments": [
                 [
-                  "#2F2141",
+                  "#170D23",
                   50
                 ],
                 [
@@ -1347,7 +1363,7 @@
               "caption": "Deep Green 75 · Sand 25",
               "segments": [
                 [
-                  "#051B0E",
+                  "#021208",
                   75
                 ],
                 [
@@ -1361,11 +1377,11 @@
               "caption": "Green 100 · 70 · 50 · 30, tone on tone",
               "segments": [
                 [
-                  "#051B0E",
+                  "#031C0D",
                   25
                 ],
                 [
-                  "#0F3820",
+                  "#122B1C",
                   25
                 ],
                 [
@@ -1384,22 +1400,93 @@
             {
               "bg": "#D2C5B5",
               "fg": "#886835",
-              "label": "Gold on Sand"
+              "label": "Gold on Sand · 3.0:1"
             },
             {
-              "bg": "#051B0E",
-              "fg": "#4E3A67",
-              "label": "Plum 70 on Deep Green"
+              "bg": "#021208",
+              "fg": "#3A2B4C",
+              "label": "Plum 70 on Deep Green · 1.8:1"
             },
             {
               "bg": "#886835",
               "fg": "#D2C5B5",
-              "label": "Sand on Gold"
+              "label": "Sand on Gold · 3.0:1"
             },
             {
               "bg": "#D2C5B5",
               "fg": "#A79885",
-              "label": "Sand 50 on Sand"
+              "label": "Sand 50 on Sand · 1.7:1"
+            }
+          ]
+        },
+        {
+          "type": "rules",
+          "id": "colour-rules",
+          "heading": "Colour rules",
+          "body": "One field leads, text reads, Gold is earned. Every piece has one background with a clear role, text that reads without effort, and Gold kept for what matters.",
+          "items": [
+            {
+              "title": "Deep Green · The brand, markets and data",
+              "body": "News, figures, charts, product and institutional pieces. The default field."
+            },
+            {
+              "title": "Deep Dark · Editorial",
+              "body": "Photography covers, campaigns and the manifesto. The third official dark."
+            },
+            {
+              "title": "Night Plum · Reflection",
+              "body": "Islamic finance, terms, community questions and section dividers. Never figures, charts or news."
+            },
+            {
+              "title": "Craft · Clarity",
+              "body": "Long reads, investing and savings guides, comparisons and light versions of figures. Snow for product and print."
+            },
+            {
+              "title": "Sand · Support",
+              "body": "Secondary fields, cards and photo frames. Never the lead."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "gold-never-a-field",
+          "src": "assets/v3/color--rules-gold.jpg",
+          "alt": "4.25% in Gold on Deep Green: Gold marks only the key figure",
+          "caption": "Gold is never a field. It marks only the key figure, the term, the symbol or a fine line. Text stays in Craft on dark and in Deep Green on light; never Gold for paragraphs, labels or the regulatory line.",
+          "aspect": "1504 / 240"
+        },
+        {
+          "type": "rules",
+          "id": "colour-rules-use",
+          "items": [
+            {
+              "title": "One field per piece",
+              "body": "One background leads. Two colours per piece: field and text; the Gold accent is earned. Fields only meet photography, or a divider inside a carousel."
+            },
+            {
+              "title": "Text that reads",
+              "body": "Craft or Sand 10 on Deep Green, Deep Dark and Night Plum; Deep Green on light fields. At 1080 px: body 32 px minimum, captions and the regulatory line 22 to 24 px. 4.5:1 for text, 3:1 for the symbol and large figures."
+            },
+            {
+              "title": "Families and data",
+              "body": "Dark steps as fields, mid steps as accents, light steps as text on dark. Plum and Green 10 to 30 belong to product only; Ochre to photography and warm details. Charts sit on Deep Green or light, the highlight in Gold 50, the rest in Sand."
+            },
+            {
+              "title": "In the feed",
+              "body": "Out of every nine posts: three to four in Deep Green, two to three in photography or Deep Dark, two in Craft and one in Night Plum. Never two of the same field in a row, except green. Night Plum never sits next to another dark field in the same piece."
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "feed-mix",
+          "columns": 2,
+          "aspect": "1 / 1",
+          "items": [
+            {
+              "src": "assets/v3/color--rules-feed.jpg",
+              "caption": "A nine-post feed: one field per post, never two of the same dark side by side.",
+              "alt": "A nine-post feed mixing Deep Green, photography, Craft, Green 100, Ochre 100, Deep Dark and Night Plum"
             }
           ]
         },
@@ -1455,7 +1542,7 @@
           "heading": "Accessibility",
           "body": "Text needs 4.5:1 against its background; large text, icons and the symbol need 3:1. Because every family shares the same lightness steps, the rule can be read as a step count.",
           "light": "#F2EEE8",
-          "dark": "#051B0E",
+          "dark": "#021208",
           "blindnessHeading": "Color blindness",
           "blindness": "Never rely on colour alone. Gains and losses always carry a sign and an arrow, and status colours always come with a label.",
           "chips": [
@@ -1504,19 +1591,19 @@
           "columns": 2,
           "items": [
             {
-              "src": "assets/use-1.jpg",
+              "src": "assets/v3/color--use-1.jpg",
               "caption": "Sand with the symbol in Plum layer #391D3D"
             },
             {
-              "src": "assets/use-2.jpg",
+              "src": "assets/v3/color--use-2.jpg",
               "caption": "Ochre 70 #673B24, symbol in Skin 04 #A37251"
             },
             {
-              "src": "assets/use-3.jpg",
+              "src": "assets/v3/color--use-3.jpg",
               "caption": "Night #111221 with gradient light, symbol in Ochre 70"
             },
             {
-              "src": "assets/use-4.jpg",
+              "src": "assets/v3/color--use-4.jpg",
               "caption": "Sage 05 #6E847B, symbol in Skin 06 #BF9672"
             }
           ]
@@ -1542,7 +1629,7 @@
       "lead": "The lockup joins the sail, whose mast and boom form a T, with the TIB wordmark. It is our signature on everything we make: always the same drawing, the same spacing and one colour.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/logo-tib-lockup-v3.jpg",
+        "src": "assets/hero/logo-tib-lockup-v4.jpg",
         "alt": "TIB lockup in Gold on Deep Green"
       },
       "blocks": [
@@ -1558,14 +1645,14 @@
             {
               "logo": "lockup",
               "bg": "#F2EEE8",
-              "fg": "#051B0E",
+              "fg": "#021208",
               "caption": "TIB lockup · English"
             },
             {
-              "src": "assets/logo-tib-arabic.png",
-              "bg": "#051B0E",
+              "src": "assets/v3/lockup--tile-ar.jpg",
+              "bg": "#021208",
               "caption": "TIB lockup · Arabic",
-              "alt": "The TIB symbol with تِب in Arabic, reversed on Deep Green"
+              "alt": "The TIB symbol with تِب in Arabic, in Gold on Deep Green"
             }
           ]
         },
@@ -1588,13 +1675,13 @@
             {
               "logo": "lockup",
               "bg": "#F2EEE8",
-              "fg": "#051B0E",
+              "fg": "#021208",
               "caption": "Deep Green on Cream"
             },
             {
               "logo": "lockup",
               "bg": "#F2EEE8",
-              "fg": "#2F2141",
+              "fg": "#170D23",
               "caption": "Night Plum on Cream"
             },
             {
@@ -1606,7 +1693,7 @@
             {
               "logo": "lockup",
               "bg": "#F2EEE8",
-              "fg": "#4E3A67",
+              "fg": "#3A2B4C",
               "caption": "Plum 70 on Cream"
             }
           ]
@@ -1627,19 +1714,19 @@
             },
             {
               "logo": "lockup",
-              "bg": "#0F3820",
+              "bg": "#122B1C",
               "fg": "#886835",
               "caption": "Gold on Green 70"
             },
             {
               "logo": "lockup",
-              "bg": "#051B0E",
+              "bg": "#021208",
               "fg": "#886835",
               "caption": "Gold on Deep Green"
             },
             {
               "logo": "lockup",
-              "bg": "#2F2141",
+              "bg": "#170D23",
               "fg": "#886835",
               "caption": "Gold on Night Plum"
             }
@@ -1658,25 +1745,25 @@
             {
               "logo": "lockup",
               "bg": "#C5DACD",
-              "fg": "#051B0E",
+              "fg": "#021208",
               "caption": "Deep Green on Green 10"
             },
             {
               "logo": "lockup",
-              "bg": "#D2C5B5",
-              "fg": "#051B0E",
+              "bg": "#999187",
+              "fg": "#021208",
               "caption": "Deep Green on Sand"
             },
             {
               "logo": "lockup",
               "bg": "#C7AA7E",
-              "fg": "#051B0E",
+              "fg": "#021208",
               "caption": "Deep Green on Gold 30"
             },
             {
               "logo": "lockup",
               "bg": "#C1B3D3",
-              "fg": "#2F2141",
+              "fg": "#170D23",
               "caption": "Night Plum on Plum 30"
             }
           ]
@@ -1691,7 +1778,7 @@
           "items": [
             {
               "logo": "lockup",
-              "bg": "#0F3820",
+              "bg": "#122B1C",
               "fg": "#886835",
               "caption": "Gold on Green 70"
             },
@@ -1709,7 +1796,7 @@
             },
             {
               "logo": "lockup",
-              "bg": "#4E3A67",
+              "bg": "#3A2B4C",
               "fg": "#D2C5B5",
               "caption": "Sand on Plum 70"
             }
@@ -1732,14 +1819,14 @@
             },
             {
               "logo": "lockup",
-              "bg": "#0F3820",
+              "bg": "#122B1C",
               "fg": "#673B24",
               "caption": "Ochre 70 on Green 70"
             },
             {
               "logo": "lockup",
-              "bg": "#051B0E",
-              "fg": "#2F2141",
+              "bg": "#021208",
+              "fg": "#170D23",
               "caption": "Night Plum on Deep Green"
             },
             {
@@ -1790,7 +1877,7 @@
           "body": "Place the lockup in the calmest, darkest area of the image, in Sand or Cream. Keep clear space from faces and from the frame edge.",
           "items": [
             {
-              "src": "assets/photo-hijab-wide.jpg",
+              "src": "assets/v3/lockup--photo-do.jpg",
               "do": true,
               "caption": "lockup in a quiet, dark area with full clear space",
               "logo": {
@@ -1799,7 +1886,7 @@
               }
             },
             {
-              "src": "assets/photo-bangs.jpg",
+              "src": "assets/v3/lockup--photo-dont.jpg",
               "do": false,
               "caption": "lockup over a face or a busy, light area",
               "logo": {
@@ -1870,7 +1957,7 @@
       "lead": "The sail is our shortest signature. A mast and a boom form a T for TIB, and the curved sail suggests movement and exchange. Use it alone when the brand is already clear.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/logo-symbol.jpg",
+        "src": "assets/v3/symbol--hero.jpg",
         "alt": "The sail symbol in Deep Green on Bronze"
       },
       "blocks": [
@@ -1910,7 +1997,7 @@
             120,
             60
           ],
-          "bg": "#051B0E",
+          "bg": "#021208",
           "fg": "#D2C5B5"
         },
         {
@@ -1920,21 +2007,21 @@
           "body": "For social profiles and contacts, the symbol sits in Gold inside a circle. Use the Deep Green circle on plum surfaces and the Night Plum circle on green ones.",
           "contexts": [
             {
-              "src": "assets/avatar-on-plum.jpg",
-              "caption": "Deep Green avatar on Plum #291E37"
+              "src": "assets/v3/symbol--avatar-ctx-1.jpg",
+              "caption": "Gold avatar on Night Plum"
             },
             {
-              "src": "assets/avatar-on-green.jpg",
-              "caption": "Plum avatar on Deep Green #01170A"
+              "src": "assets/v3/symbol--avatar-ctx-2.jpg",
+              "caption": "Plum 50 avatar on Ochre 100"
             }
           ],
           "variants": [
             {
-              "circle": "#051B0E",
+              "circle": "#021208",
               "symbol": "#886835"
             },
             {
-              "circle": "#291E37",
+              "circle": "#170D23",
               "symbol": "#886835"
             }
           ],
@@ -1942,6 +2029,21 @@
             160,
             96,
             48
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "avatar-large",
+          "columns": 2,
+          "items": [
+            {
+              "src": "assets/v3/symbol--avatar-large.jpg",
+              "caption": "The symbol in Sand inside a fine circle, on Deep Green"
+            },
+            {
+              "src": "assets/v3/symbol--avatar-gold.jpg",
+              "caption": "Gold avatar"
+            }
           ]
         },
         {
@@ -1962,7 +2064,7 @@
       "lead": "Patterns carry the symbol beyond the logo. Outline is our lead treatment: the symbol enlarged and drawn as a single fine line, for everything customers see. Solid is secondary: bolder and more playful, for internal pieces, hiring and swag. Both are built from the symbol, its circle, boom and sail, or from our line icons.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/patterns-outline.jpg",
+        "src": "assets/hero/patterns-outline-v2.jpg",
         "alt": "The boom and sail of the symbol enlarged as a fine Gold line on Deep Green"
       },
       "blocks": [
@@ -2045,24 +2147,96 @@
           "tight": true
         },
         {
-          "type": "image-grid",
           "id": "solid",
           "heading": "Solid, the secondary treatment",
-          "body": "The playful treatment, for pieces made by and for the TIB team: internal decks, hiring posts, events and swag. It is not premium, so it never replaces outline on campaigns, the app or the website.",
-          "columns": 3,
-          "aspect": "480 / 328",
+          "body": "The playful treatment, for pieces made by and for the TIB team: internal decks, hiring posts, events and swag. It is not premium, so it never replaces outline on campaigns, the app or the website. It comes in two constructions: radial, built around one centre, or grid, alternating two colours cell by cell.",
+          "type": "text"
+        },
+        {
+          "type": "image-grid",
+          "id": "radial",
+          "heading": "Radial",
+          "body": "The T of the symbol, repeated around one centre and scaled from it. Once formed, it is a fixed piece of artwork that each format scales and crops.",
+          "columns": 4,
+          "aspect": "1 / 1",
           "items": [
             {
-              "src": "assets/patterns/solid-plum-green.jpg",
-              "caption": "Night Plum + Deep Green"
+              "src": "assets/v3/patterns--radial-01.jpg",
+              "caption": "01 · Module: the T of the symbol"
             },
             {
-              "src": "assets/patterns/solid-green.jpg",
-              "caption": "Deep Green + Green 70"
+              "src": "assets/v3/patterns--radial-02.jpg",
+              "caption": "02 · Repeat ×7: one copy every 51.4°"
             },
             {
-              "src": "assets/patterns/solid-ochre.jpg",
-              "caption": "Ochre 100 + Ochre 70"
+              "src": "assets/v3/patterns--radial-03.jpg",
+              "caption": "03 · Scale from the centre: ×1, ×2.4, ×3.5"
+            },
+            {
+              "src": "assets/v3/patterns--radial-04.jpg",
+              "caption": "04 · Scale and crop, per format"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "radial-formats",
+          "columns": 3,
+          "items": [
+            {
+              "src": "assets/v3/patterns--radial-feed.jpg",
+              "caption": "Feed · 4:5"
+            },
+            {
+              "src": "assets/v3/patterns--radial-story.jpg",
+              "caption": "Story · 9:16"
+            },
+            {
+              "src": "assets/v3/patterns--radial-web.jpg",
+              "caption": "Web · 16:9"
+            }
+          ]
+        },
+        {
+          "type": "rules",
+          "id": "radial-rules",
+          "items": [
+            {
+              "title": "One centre",
+              "body": "Every ring shares the same centre. That is what makes the shapes interlock without a grid."
+            },
+            {
+              "title": "Fixed artwork",
+              "body": "Once formed, the pattern is never redrawn or rearranged. It is only placed."
+            },
+            {
+              "title": "Scale, then crop",
+              "body": "Each format scales the pattern and crops it, with the centre of the pattern on the centre of the format."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "grid",
+          "heading": "Grid",
+          "body": "The symbol fills a grid and alternates two colours cell by cell, positive and negative."
+        },
+        {
+          "type": "image-grid",
+          "id": "grid-examples",
+          "columns": 3,
+          "items": [
+            {
+              "src": "assets/v3/patterns--grid-1.jpg",
+              "caption": "Green 100 + Green 70"
+            },
+            {
+              "src": "assets/v3/patterns--grid-2.jpg",
+              "caption": "Ochre 70 + Ochre 50"
+            },
+            {
+              "src": "assets/v3/patterns--grid-3.jpg",
+              "caption": "Night Plum + Plum 100"
             }
           ]
         },
@@ -2182,11 +2356,11 @@
           "aspect": "736 / 640",
           "items": [
             {
-              "src": "assets/photo-hijab.jpg",
+              "src": "assets/v3/photo-overview--portrait-1.jpg",
               "position": "45% 30%"
             },
             {
-              "src": "assets/photo-bangs.jpg",
+              "src": "assets/v3/photo-overview--portrait-2.jpg",
               "position": "50% 30%"
             }
           ],
@@ -2201,12 +2375,12 @@
           "aspect": "736 / 640",
           "items": [
             {
-              "src": "assets/photo-closeup.jpg",
+              "src": "assets/v3/photo-overview--closeup.jpg",
               "caption": "Close-up",
               "position": "60% 25%"
             },
             {
-              "src": "assets/photo-bangs.jpg",
+              "src": "assets/v3/photo-overview--detail.jpg",
               "caption": "Detail",
               "position": "55% 92%",
               "zoom": 1.9
@@ -2294,7 +2468,7 @@
               ]
             }
           ],
-          "image": "assets/photo-bangs.jpg",
+          "image": "assets/v3/photo-tips--graded.jpg",
           "caption": "Photo palette · Ochre, Mahogany, Skin and Sage, 01 to 07"
         },
         {
@@ -2335,23 +2509,23 @@
           "body": "If a photo could advertise any bank, it is not ours.",
           "items": [
             {
-              "src": "assets/photo-hijab.jpg",
+              "src": "assets/v3/photo-tips--do-1.jpg",
               "do": true,
               "caption": "calm confidence, warm low light"
             },
             {
-              "src": "assets/photo-closeup.jpg",
+              "src": "assets/v3/photo-tips--do-2.jpg",
               "do": true,
               "caption": "closeness and real expression"
             },
             {
-              "src": "assets/photo-bangs.jpg",
+              "src": "assets/v3/photo-tips--dont-1.jpg",
               "do": false,
               "caption": "cold or blue-tinted grading",
               "tint": "cold"
             },
             {
-              "src": "assets/photo-hijab.jpg",
+              "src": "assets/v3/photo-tips--dont-2.jpg",
               "do": false,
               "caption": "flat black overlays that kill the blacks",
               "tint": "flat"
@@ -2563,6 +2737,15 @@
           ]
         },
         {
+          "type": "figure",
+          "id": "icon-set",
+          "heading": "The full set",
+          "body": "Twenty-five line icons as one variant set: pick Name and Size. The stroke is optical, so every size reads as light as the master: 1 px at 48, 0.75 px at 24 and 0.5 px at 16. Lines in Gold, never filled except the single accent point.",
+          "src": "assets/v3/res-icons--set.jpg",
+          "alt": "Twenty-five TIB line icons, each at 48, 24 and 16 px",
+          "aspect": "3840 / 1360"
+        },
+        {
           "type": "text",
           "id": "data-icons",
           "heading": "Data icons",
@@ -2651,7 +2834,7 @@
           "icon": "bloom",
           "items": [
             {
-              "bg": "#051B0E",
+              "bg": "#021208",
               "label": "On Deep Green"
             },
             {
@@ -2665,16 +2848,19 @@
           ]
         },
         {
-          "type": "icon-set-block",
+          "type": "figure",
           "id": "icons-in-action",
           "heading": "Icons in action",
-          "body": "A full set on Deep Green: line icons and data figures share one stroke, one colour and one typeface."
+          "body": "A full set on Deep Green: line icons and data figures share one stroke, one colour and one typeface.",
+          "src": "assets/v3/icon-usage--in-action.jpg",
+          "alt": "The full set of TIB line icons on Craft",
+          "aspect": "1504 / 1238"
         }
       ],
       "area": "brand",
       "hero": {
         "type": "image",
-        "src": "assets/hero/iconography-usage.jpg",
+        "src": "assets/v3/icon-usage--hero.jpg",
         "alt": "The six line icons at the same weight"
       }
     },
@@ -3527,7 +3713,7 @@
             [
               "background",
               "Page background",
-              "#051B0E",
+              "#021208",
               "#F2EEE8"
             ],
             [
@@ -3552,7 +3738,7 @@
               "text-primary",
               "Titles, body",
               "#ECE5D8",
-              "#051B0E"
+              "#021208"
             ],
             [
               "text-secondary",
@@ -3564,13 +3750,13 @@
               "interactive",
               "Links, primary accents",
               "#C7AA7E",
-              "#4E3A67"
+              "#3A2B4C"
             ],
             [
               "focus",
               "Focus ring",
               "#E3DAD3",
-              "#051B0E"
+              "#021208"
             ],
             [
               "support-success",

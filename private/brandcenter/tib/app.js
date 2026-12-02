@@ -13,7 +13,7 @@
   const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
   const lum = h => { const f = v => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; const [r, g, b] = rgb(h); return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
   const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
-  const ink = h => lum(h) > 0.28 ? '#051B0E' : '#F2EEE8';
+  const ink = h => lum(h) > 0.28 ? '#021208' : '#F2EEE8';
   const cmyk = h => { const [r, g, b] = rgb(h).map(v => v / 255); const k = 1 - Math.max(r, g, b); if (k >= 1) return '0 0 0 100'; const q = v => Math.round((1 - v - k) / (1 - k) * 100); return `${q(r)} ${q(g)} ${q(b)} ${Math.round(k * 100)}`; };
 
   const svg = (name, color, height, extra = '') => {
@@ -116,12 +116,12 @@
 
     'logo-tiles': b => `${head(b)}${b.subheading ? `<h3 class="sub-h">${esc(b.subheading)}</h3>` : ''}<div class="${b.heading || b.body ? 'content ' : ''}cols c${b.columns}">${b.items.map(i => `<div><div class="ltile ${i.bg === '#F2EEE8' ? 'cl' : ''}" style="height:${b.height}px;background:${i.bg}">${i.src ? `<img src="${esc(i.src)}" alt="${esc(i.alt || i.caption || '')}" style="width:100%;height:100%;object-fit:cover">` : svg(i.logo, i.fg, i.logoHeight || b.logoHeight)}</div>${b.verdict ? verdict(false, i.caption) : cap(i.caption)}</div>`).join('')}</div>`,
 
-    'clear-space': b => head(b) + `<div class="content grid"><div style="grid-column:1/span 10"><h3 style="margin-bottom:16px">Clear space</h3><div class="clear"><div class="box" style="padding:var(--x)">${svg('lockup', '#051B0E', 0).replace('height:0px', 'height:var(--h)')}
+    'clear-space': b => head(b) + `<div class="content grid"><div style="grid-column:1/span 10"><h3 style="margin-bottom:16px">Clear space</h3><div class="clear"><div class="box" style="padding:var(--x)">${svg('lockup', '#021208', 0).replace('height:0px', 'height:var(--h)')}
       <span class="x" style="left:0;top:var(--x)">x</span><span class="x" style="right:0;top:var(--x)">x</span><span class="x" style="left:var(--x);top:0">x</span><span class="x" style="left:var(--x);bottom:0">x</span></div></div>${cap(b.caption)}</div>
       <div style="grid-column:12/span 5">${b.side.map(s => `<h3>${esc(s.title)}</h3><p style="margin:8px 0 48px">${esc(s.body)}</p>`).join('')}<h3>${esc(b.tableTitle)}</h3><table style="margin-top:12px">${b.table.map(([a, v]) => `<tr><td>${esc(a)}</td><td style="text-align:right;font-weight:500">${esc(v)}</td></tr>`).join('')}</table>${cap(b.tableCaption)}</div></div>`,
 
     misuse: b => head(b) + `<div class="content cols c4 misuse" style="row-gap:48px">${b.items.map((i, n) => {
-      const dark = n % 2 === 0, bg = i.effect === 'recolour' ? '#5A3560' : dark ? '#051B0E' : '#ECE5D8', fg = i.effect === 'recolour' ? '#49B974' : dark ? '#D2C5B5' : '#051B0E';
+      const dark = n % 2 === 0, bg = i.effect === 'recolour' ? '#5A3560' : dark ? '#021208' : '#ECE5D8', fg = i.effect === 'recolour' ? '#49B974' : dark ? '#D2C5B5' : '#021208';
       let art = svg('lockup', fg, 64);
       if (i.effect === 'stretch') art = svg('lockup', fg, 45, 'transform:scaleX(1.55)');
       if (i.effect === 'rotate') art = svg('lockup', fg, 64, 'transform:rotate(15deg)');
@@ -133,7 +133,7 @@
       return `<div><div class="ltile" style="background:${bg}">${art}</div>${verdict(false, i.label)}</div>`;
     }).join('')}</div>`,
 
-    construction: b => head(b) + `<div class="content grid"><div style="grid-column:1/span 10"><div class="construct">${svg('symbol', '#051B0E', 576 * 0.7)}</div></div><div style="grid-column:12/span 5"><table>${b.metrics.map(([a, v]) => `<tr><td>${esc(a)}</td><td style="text-align:right;font-weight:500">${esc(v)}</td></tr>`).join('')}</table>${cap(b.caption)}</div></div>`,
+    construction: b => head(b) + `<div class="content grid"><div style="grid-column:1/span 10"><div class="construct">${svg('symbol', '#021208', 576 * 0.7)}</div></div><div style="grid-column:12/span 5"><table>${b.metrics.map(([a, v]) => `<tr><td>${esc(a)}</td><td style="text-align:right;font-weight:500">${esc(v)}</td></tr>`).join('')}</table>${cap(b.caption)}</div></div>`,
 
     'app-icon': b => head(b) + `<div class="content" style="display:flex;align-items:flex-end;gap:48px">${b.sizes.map(s => `<div><div style="width:${s}px;height:${s}px;border-radius:${Math.round(s * 0.22)}px;background:${b.bg};display:flex;align-items:center;justify-content:center">${svg('symbol', b.fg, Math.round(s * 0.5))}</div><p class="cap" style="margin-top:8px">${s} px</p></div>`).join('')}</div>`,
 

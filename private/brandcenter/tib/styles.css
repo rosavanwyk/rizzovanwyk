@@ -1,6 +1,6 @@
 /* TIB Design Language — site styles. Values mirror the Figma "Guideline · TIB" pages. */
 :root{
-  --deep-green:#051B0E; --header:#0C2515; --layer-02:#14311D; --mahogany:#0F0200;
+  --deep-green:#021208; --header:#0C2515; --layer-02:#14311D; --mahogany:#0F0200;
   --sand:#D2C5B5; --cream-text:#E3DAD3; --cream:#F2EEE8; --taupe:#A79885;
   --bronze:#6A4C1A; --gold:#886835; --panel:#ECE5D8; --panel-active:#E0D6C6;
   --line:#CFC5B8; --text-2:#685D54; --success:#91BE9F; --error:#D29886; --do:#326445; --dont:#8A4432;
