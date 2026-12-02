@@ -20,7 +20,7 @@
     const s = SVG[name]; if (!s) return '';
     return s.replace('<svg ', `<svg style="height:${height}px;width:auto;color:${color};${extra}" aria-hidden="true" `);
   };
-  const bgToggle = b => b.toggle ? `<div class="content bg-toggle" role="group" aria-label="Background"><button type="button" aria-pressed="true" data-bg="dark">On Deep Green</button><button type="button" aria-pressed="false" data-bg="light">On Craft</button></div>` : '';
+  const bgToggle = b => b.toggle ? `<div class="content bg-toggle" role="group" aria-label="Background"><button type="button" aria-pressed="false" data-bg="dark">On Deep Green</button><button type="button" aria-pressed="true" data-bg="light">On Craft</button></div>` : '';
   const icon = (name, h, value) => {
     if (name === 'linear-progress') {
       const w = h * 4.3, v = value ?? 63;
@@ -142,13 +142,13 @@
     avatar: b => head(b) + `<div class="content cols c2">${b.contexts.map(c => `<figure><div class="img-tile" style="aspect-ratio:1003/603;background-image:url('${esc(c.src)}')"></div>${cap(c.caption)}</figure>`).join('')}</div>
       <div style="display:flex;align-items:flex-end;gap:32px;margin-top:48px">${b.variants.map(v => b.sizes.map(s => `<div style="width:${s}px;height:${s}px;border-radius:50%;background:${v.circle};display:flex;align-items:center;justify-content:center">${svg('symbol', v.symbol, Math.round(s * 0.42))}</div>`).join('')).join('')}</div>`,
 
-    'icon-grid': b => head(b) + bgToggle(b) + `<div class="content cols c3 tight icon-set">${b.items.map(i => `<div class="icon-tile">${icon(i.icon, i.icon.includes('progress') ? (i.icon === 'radial-progress' ? 180 : 52) : 120, i.value)}<span class="nm">${esc(i.name)}</span><span class="ds">${esc(i.desc)}</span></div>`).join('')}</div>`,
+    'icon-grid': b => head(b) + bgToggle(b) + `<div class="content cols c3 tight icon-set${b.toggle ? ' light' : ''}">${b.items.map(i => `<div class="icon-tile">${icon(i.icon, i.icon.includes('progress') ? (i.icon === 'radial-progress' ? 180 : 52) : 120, i.value)}<span class="nm">${esc(i.name)}</span><span class="ds">${esc(i.desc)}</span></div>`).join('')}</div>`,
 
     'icon-construction': b => `<div class="grid"><div style="grid-column:1/span 10"><div class="icon-grid16">${icon(b.icon, 460)}</div>${cap(b.caption)}</div><div style="grid-column:12/span 5">${b.rules.map(r => `<div class="rule" style="margin-bottom:48px"><h3>${esc(r.title)}</h3><p>${esc(r.body)}</p></div>`).join('')}
       <div style="display:flex">${[['#F2EEE8', 'Top'], ['#6A4C1A', 'Line'], ['#886835', 'Accent'], ['#A79885', 'Figures']].map(([h, n]) => `<div style="flex:1"><div style="height:80px;background:${h};${h === '#F2EEE8' ? 'box-shadow:inset 0 0 0 1px var(--line)' : ''}"></div><p class="cap" style="margin-top:8px">${n}</p></div>`).join('')}</div></div></div>`,
 
-    'icon-thumbs': b => head(b) + bgToggle(b) + `<div class="content thumbs icon-set">${b.items.map(i => `<div class="thumb"><div class="icon-tile"><svg viewBox="${i.x} ${i.y} 48 48" width="64" height="64" aria-hidden="true"><use href="${esc(b.sprite)}#set"/></svg></div><p>${esc(i.name)}</p></div>`).join('')}</div>`,
-    'icon-sizes': b => head(b) + bgToggle(b) + `<div class="content icon-set" style="display:flex;align-items:flex-end;gap:32px">${b.sizes.map(s => `<div><div class="icon-tile" style="width:${s * 2 + 64}px;height:${s * 2 + 64}px">${icon(b.icon, s * 1.4)}</div><p class="cap" style="margin-top:8px">${s} px</p></div>`).join('')}</div>`,
+    'icon-thumbs': b => head(b) + `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${window.TIB_SVG.iconset}</defs></svg>` + bgToggle(b) + `<div class="content thumbs icon-set${b.toggle ? ' light' : ''}">${b.items.map(i => `<div class="thumb"><div class="icon-tile"><svg viewBox="${i.x} ${i.y} 48 48" width="64" height="64" aria-hidden="true"><use href="#tib-iconset"/></svg></div><p>${esc(i.name)}</p></div>`).join('')}</div>`,
+    'icon-sizes': b => head(b) + bgToggle(b) + `<div class="content icon-set${b.toggle ? ' light' : ''}" style="display:flex;align-items:flex-end;gap:32px">${b.sizes.map(s => `<div><div class="icon-tile" style="width:${s * 2 + 64}px;height:${s * 2 + 64}px">${icon(b.icon, s * 1.4)}</div><p class="cap" style="margin-top:8px">${s} px</p></div>`).join('')}</div>`,
 
     'icon-backgrounds': b => head(b) + `<div class="content cols c3 tight">${b.items.map(i => `<div><div class="icon-tile" style="background:${i.bg};height:280px;${i.bg === '#F2EEE8' ? 'box-shadow:inset 0 0 0 1px var(--line)' : ''}">${icon(b.icon, 180)}</div>${cap(i.label)}</div>`).join('')}</div>`,
 
