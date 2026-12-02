@@ -2825,13 +2825,139 @@
           "toggle": true
         },
         {
-          "type": "figure",
+          "type": "icon-thumbs",
           "id": "icon-set",
           "heading": "The full set",
-          "body": "Twenty-five line icons as one variant set: pick Name and Size. The stroke is optical, so every size reads as light as the master: 1 px at 48, 0.75 px at 24 and 0.5 px at 16. Lines in Gold, never filled except the single accent point.",
-          "src": "assets/v3/res-icons--set.jpg",
-          "alt": "Twenty-five TIB line icons, each at 48, 24 and 16 px",
-          "aspect": "3840 / 1360"
+          "body": "Twenty-five line icons as one variant set in Figma: pick Name and Size. Each comes at 48, 24 and 16 px, and the stroke is optical, so every size reads as light as the master: 1 px at 48, 0.75 px at 24 and 0.5 px at 16.",
+          "toggle": true,
+          "sprite": "assets/icons-48.svg",
+          "items": [
+            {
+              "name": "Switch",
+              "x": 24,
+              "y": 24
+            },
+            {
+              "name": "Documents",
+              "x": 368,
+              "y": 24
+            },
+            {
+              "name": "Linear progress",
+              "x": 712,
+              "y": 24
+            },
+            {
+              "name": "Search",
+              "x": 1056,
+              "y": 24
+            },
+            {
+              "name": "Focus",
+              "x": 1400,
+              "y": 24
+            },
+            {
+              "name": "Bloom",
+              "x": 24,
+              "y": 152
+            },
+            {
+              "name": "Exchange",
+              "x": 368,
+              "y": 152
+            },
+            {
+              "name": "Radial progress",
+              "x": 712,
+              "y": 152
+            },
+            {
+              "name": "Markets",
+              "x": 1056,
+              "y": 152
+            },
+            {
+              "name": "Goal",
+              "x": 1400,
+              "y": 152
+            },
+            {
+              "name": "Statement",
+              "x": 24,
+              "y": 280
+            },
+            {
+              "name": "Account",
+              "x": 368,
+              "y": 280
+            },
+            {
+              "name": "Security",
+              "x": 712,
+              "y": 280
+            },
+            {
+              "name": "Profile",
+              "x": 1056,
+              "y": 280
+            },
+            {
+              "name": "Growth",
+              "x": 1400,
+              "y": 280
+            },
+            {
+              "name": "Transfer",
+              "x": 24,
+              "y": 408
+            },
+            {
+              "name": "Fees",
+              "x": 368,
+              "y": 408
+            },
+            {
+              "name": "AI",
+              "x": 712,
+              "y": 408
+            },
+            {
+              "name": "Coin",
+              "x": 1056,
+              "y": 408
+            },
+            {
+              "name": "Filters",
+              "x": 1400,
+              "y": 408
+            },
+            {
+              "name": "Screening",
+              "x": 24,
+              "y": 536
+            },
+            {
+              "name": "Allocation",
+              "x": 368,
+              "y": 536
+            },
+            {
+              "name": "Unlocked",
+              "x": 712,
+              "y": 536
+            },
+            {
+              "name": "More",
+              "x": 1056,
+              "y": 536
+            },
+            {
+              "name": "Loading",
+              "x": 1400,
+              "y": 536
+            }
+          ]
         },
         {
           "type": "icon-grid",
