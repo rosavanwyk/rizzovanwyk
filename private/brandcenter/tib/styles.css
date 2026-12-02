@@ -73,7 +73,7 @@ main{min-width:0}
 .hero-full img{display:block;width:100%;height:100%;object-fit:cover}
 .hero-full.legacy{aspect-ratio:auto}
 .head-body{align-items:start}
-.lead{grid-column:1/span 10;font:300 28px/40px var(--f-text)}
+.lead{grid-column:1/span 13;max-width:72ch;font:300 28px/40px var(--f-text)}
 .anchors{grid-column:1/span 10;margin-top:48px;border-left:1px solid var(--line);list-style:none}
 .anchors a{display:block;padding:4px 0 4px 16px;line-height:24px}
 .anchors a:hover{text-decoration:underline}
@@ -180,12 +180,12 @@ td{border-bottom:1px solid var(--line);padding:12px 0;vertical-align:middle}
 .ltile{display:flex;align-items:center;justify-content:center;position:relative}
 .ltile.cl{box-shadow:inset 0 0 0 1px var(--line)}
 .ltile svg{display:block}
-.misuse .ltile{height:280px}
+.misuse .ltile{height:auto;aspect-ratio:352/280;container-type:inline-size;overflow:hidden}
 
 /* Clear space */
 .clear{background:var(--panel);aspect-ratio:928/600;display:flex;align-items:center;justify-content:center;container-type:inline-size}
-/* Lockup height H and clear space x (= boom height, 31.75/101 of H) scale with the panel */
-.clear .box{--h:18cqi;--x:calc(var(--h) * 31.75 / 101)}
+/* Lockup height H and clear space x (= beam height, 40.73/129 of H) scale with the panel */
+.clear .box{--h:18cqi;--x:calc(var(--h) * 40.73 / 129)}
 .clear .box svg{display:block}
 .clear .box{position:relative;outline:1px dashed var(--deep-green)}
 .clear .x{position:absolute;width:var(--x);height:var(--x);background:rgba(192,154,91,.45);display:flex;align-items:center;justify-content:center;font:400 20px var(--f-display)}

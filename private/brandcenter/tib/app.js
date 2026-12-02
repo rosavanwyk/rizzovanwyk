@@ -127,9 +127,10 @@
       if (i.effect === 'rotate') art = svg('lockup', fg, 64, 'transform:rotate(15deg)');
       if (i.effect === 'shadow') art = svg('lockup', fg, 64, 'filter:drop-shadow(6px 8px 6px rgba(0,0,0,.5))');
       if (i.effect === 'outline') art = svg('lockup', 'transparent', 64, `stroke:${fg};stroke-width:2`);
-      if (i.effect === 'respace') art = `<span style="display:flex;align-items:center;gap:56px">${svg('symbol', fg, 64)}<b style="font:500 76px/1 var(--f-text);color:${fg}">TIB</b></span>`;
-      if (i.effect === 'retype') art = `<span style="display:flex;align-items:center;gap:16px">${svg('symbol', fg, 64)}<span style="font:400 72px/1 var(--f-display);color:${fg}">TIB</span></span>`;
-      if (i.effect === 'rebuild') art = `<span style="display:flex;align-items:flex-end;gap:40px">${svg('symbol', fg, 64)}<b style="font:500 52px/1 var(--f-text);color:${fg}">TIB</b></span>`;
+      if (i.effect === 'respace') art = `<span style="display:flex;align-items:center;gap:15.9cqi">${svg('symbol', fg, 64)}<b style="font:500 21.6cqi/1 var(--f-text);color:${fg}">TIB</b></span>`;
+      if (i.effect === 'retype') art = `<span style="display:flex;align-items:center;gap:4.5cqi">${svg('symbol', fg, 64)}<span style="font:400 20.5cqi/1 var(--f-display);color:${fg}">TIB</span></span>`;
+      if (i.effect === 'rebuild') art = `<span style="display:flex;align-items:flex-end;gap:11.4cqi">${svg('symbol', fg, 64)}<b style="font:500 14.8cqi/1 var(--f-text);color:${fg}">TIB</b></span>`;
+      art = art.replace(/height:(\d+)px/g, (_, v) => `height:${(v / 352 * 100).toFixed(1)}cqi`);
       return `<div><div class="ltile" style="background:${bg}">${art}</div>${verdict(false, i.label)}</div>`;
     }).join('')}</div>`,
 

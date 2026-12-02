@@ -303,7 +303,7 @@
       "hero": {
         "type": "image",
         "src": "assets/hero/brand-story.jpg",
-        "alt": "Tabadulat in Latin and Arabic, with the sail"
+        "alt": "Tabadulat in Latin and Arabic, with the scale"
       },
       "blocks": [
         {
@@ -469,7 +469,7 @@
       "hero": {
         "type": "image",
         "src": "assets/hero/brand-messaging-v3.jpg",
-        "alt": "The sail with Trade. Invest. Build. in Cream on Mahogany"
+        "alt": "The scale with Trade. Invest. Build. in Cream on Mahogany"
       },
       "tabs": [
         "brand/who-we-are",
@@ -1602,7 +1602,7 @@
         "logo/tib-lockup",
         "logo/symbol"
       ],
-      "lead": "The lockup joins the sail, whose mast and boom form a T, with the TIB wordmark. It is our signature on everything we make: always the same drawing, the same spacing and one colour.",
+      "lead": "The lockup joins the scale, whose beam and stand form a T, with the TIB wordmark. It is our signature on everything we make: always the same drawing, the same spacing and one colour.",
       "hero": {
         "type": "image",
         "src": "assets/hero/logo-tib-lockup-v4.jpg",
@@ -1817,8 +1817,8 @@
           "type": "clear-space",
           "id": "usage",
           "heading": "Usage",
-          "body": "Clear space equals x, the height of the boom: about a third of the logo height. Nothing enters it, not even photography edges or text.",
-          "caption": "x = height of the boom ≈ 7.6u, about a third of H (u = H / 24)",
+          "body": "Clear space equals x, the height of the beam: about a third of the logo height. Nothing enters it, not even photography edges or text.",
+          "caption": "x = height of the beam ≈ 7.6u, about a third of H (u = H / 24)",
           "side": [
             {
               "title": "Alignment",
@@ -1862,7 +1862,7 @@
               }
             },
             {
-              "src": "assets/v3/lockup--photo-dont.jpg",
+              "src": "assets/photo-bangs.jpg",
               "do": false,
               "caption": "lockup over a face or a busy, light area",
               "logo": {
@@ -1930,11 +1930,11 @@
         "logo/tib-lockup",
         "logo/symbol"
       ],
-      "lead": "The sail is our shortest signature. A mast and a boom form a T for TIB, and the curved sail suggests movement and exchange. Use it alone when the brand is already clear.",
+      "lead": "The scale is our shortest signature. Its beam and stand form a T for TIB, and the scale stands for justice and fairness: balance in every exchange. Use it alone when the brand is already clear.",
       "hero": {
         "type": "image",
         "src": "assets/v3/symbol--hero.jpg",
-        "alt": "The sail symbol in Deep Green on Bronze"
+        "alt": "The scale symbol in Deep Green on Bronze"
       },
       "blocks": [
         {
@@ -1952,11 +1952,11 @@
               "26.3u"
             ],
             [
-              "Boom height (x)",
+              "Beam height (x)",
               "7.6u"
             ],
             [
-              "Sail base",
+              "Base width",
               "17.5u"
             ]
           ],
@@ -2017,10 +2017,11 @@
               "caption": "The symbol in Sand inside a fine circle, on Deep Green"
             },
             {
-              "src": "assets/v3/symbol--avatar-gold.jpg",
+              "src": "assets/v3/symbol--avatar-gold-v2.jpg",
               "caption": "Gold avatar"
             }
-          ]
+          ],
+          "aspect": "1822 / 1390"
         },
         {
           "type": "resources",
@@ -2037,11 +2038,11 @@
       "section": "Patterns",
       "navLabel": "Patterns",
       "title": "Patterns",
-      "lead": "Patterns carry the symbol beyond the logo. Outline is our lead treatment: the symbol enlarged and drawn as a single fine line, for everything customers see. Solid is secondary: bolder and more playful, for internal pieces, hiring and swag. Both are built from the symbol, its circle, boom and sail, or from our line icons.",
+      "lead": "Patterns carry the symbol beyond the logo. Outline is our lead treatment: the symbol enlarged and drawn as a single fine line, for everything customers see. Solid is secondary: bolder and more playful, for internal pieces, hiring and swag. Both are built from the symbol, its circle, beam and base, or from our line icons.",
       "hero": {
         "type": "image",
         "src": "assets/hero/patterns-outline-v2.jpg",
-        "alt": "The boom and sail of the symbol enlarged as a fine Gold line on Deep Green"
+        "alt": "The beam and base of the symbol enlarged as a fine Gold line on Deep Green"
       },
       "blocks": [
         {
@@ -2053,11 +2054,11 @@
           "aspect": "1 / 1",
           "items": [
             {
-              "src": "assets/patterns/outline-example-v2.jpg",
+              "src": "assets/v3/patterns--outline-example.jpg",
               "caption": "Outline · the lead treatment, for campaigns, the app, the website and anything customers see"
             },
             {
-              "src": "assets/patterns/solid-example.jpg",
+              "src": "assets/v3/patterns--solid-example.jpg",
               "caption": "Solid · secondary, for internal communication, hiring, events and swag. Never on premium, customer-facing pieces"
             }
           ]
@@ -2068,7 +2069,7 @@
           "items": [
             {
               "title": "Outline",
-              "body": "The symbol enlarged until only fragments remain: an arc of the circle, the edges of the sail, the line of the boom. A fine line, one colour. It works over photography."
+              "body": "The symbol enlarged until only fragments remain: an arc of the circle, the edges of the base, the line of the beam. A fine line, one colour. It works over photography."
             },
             {
               "title": "Solid",
