@@ -2271,9 +2271,9 @@
           "id": "icons",
           "heading": "Icons as patterns",
           "body": "Line icons follow the same two treatments: one icon enlarged as outline, or one icon repeated as a solid pattern. One source per piece; never mix icons with the symbol.",
-          "src": "assets/patterns/icon-outline-v2.jpg",
+          "src": "assets/patterns/icon-outline-v3.jpg",
           "aspect": "1504 / 400",
-          "caption": "Exchange, enlarged and cropped, for a piece about transfers.",
+          "caption": "Exchange, enlarged and cropped behind a headline.",
           "alt": "The Exchange icon enlarged in Gold on Deep Green"
         },
         {
@@ -2906,7 +2906,8 @@
             {
               "name": "Goal",
               "x": 1400,
-              "y": 152
+              "y": 152,
+              "vb": "1394 147 58 58"
             },
             {
               "name": "Statement",
@@ -3003,7 +3004,8 @@
               "name": "Radial progress",
               "desc": "92% sits in the centre of the ring"
             }
-          ]
+          ],
+          "toggle": true
         },
         {
           "type": "link",
