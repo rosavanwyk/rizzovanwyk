@@ -215,23 +215,29 @@
         {
           "type": "rules",
           "id": "foundations",
-          "heading": "Purpose, vision and mission",
-          "body": "Why TIB exists, where it is going and how it gets there.",
+          "heading": "Purpose, mission and vision",
+          "body": "Why we exist, what we do every day and the future we want.",
           "numbered": true,
           "items": [
             {
               "title": "Purpose",
-              "body": "To build wealth in good faith."
-            },
-            {
-              "title": "Vision",
-              "body": "A world where anyone can grow their wealth without compromising their values."
+              "body": "To make sure no one has to choose between building wealth and staying true to their faith.\n\nFor too long, Muslims have paid more to manage their money in line with their beliefs, through higher fees, weaker technology and uncertainty about Shariah compliance. Internally, we call this the Halal Tax. TIB exists to end it."
             },
             {
               "title": "Mission",
-              "body": "To give people intelligent tools, global opportunities and complete transparency, so every investment can be made in line with their faith."
+              "body": "Give Muslims an equal shot at building their legacy. Simple, fair and accessible, guided throughout by Shariah principles: a premium experience where you can trade, invest, save and spend, without worrying whether your money is acting against your values."
+            },
+            {
+              "title": "Vision",
+              "body": "To be the second wallet for Muslims: the AMEX and the Robinhood of the Islamic world, in one. Not only because values belong in your finances, but because fair finance makes financial sense. Designed for the globally connected Muslim, a reflection of the UAE’s melting pot, with no hidden fees and an honest product people trust."
             }
           ]
+        },
+        {
+          "type": "statement",
+          "id": "one-line",
+          "text": "Rooted in Islamic principles. Designed for everyone.",
+          "caption": "Who we are, in one line."
         },
         {
           "type": "text",
@@ -299,32 +305,73 @@
       "section": "Positioning",
       "navLabel": "Brand story",
       "title": "Brand story",
-      "lead": "TIB stands for The Islamic Brokerage: one place for all your investments and savings, wherever you are on your financial journey.",
+      "lead": "TIB is The Islamic Brokerage: one place for all your investments and savings, wherever you are on your financial journey.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/brand-story.jpg",
-        "alt": "Tabadulat in Latin and Arabic, with the scale"
+        "src": "assets/hero/brand-story-v2.jpg",
+        "alt": "The TIB lockup in Gold with Trade. Invest. Build. on Deep Green"
       },
       "blocks": [
+        {
+          "type": "text",
+          "id": "at-a-glance",
+          "heading": "TIB at a glance",
+          "body": "TIB is a premium, Shariah-compliant investing and savings app. It brings halal US stocks and ETFs, Murabaha savings plans and AI-powered research into one place, with Shariah screening built into every product and overseen by an independent Shariah Supervisory Board."
+        },
         {
           "type": "rules",
           "id": "name",
           "heading": "Our name",
-          "body": "One consumer brand, with the company behind it.",
+          "body": "TIB is the consumer brand. Always three capitals, never Tib or T.I.B. It stays in Latin letters in Arabic copy; the Arabic lockup with تِب is artwork for Arabic-led pieces only. The name works on three levels:",
           "items": [
             {
-              "title": "TIB",
-              "body": "The consumer brand. Always three capitals, never Tib or T.I.B. It stays in Latin letters in Arabic copy; the Arabic lockup with تِب is artwork for Arabic-led pieces only."
-            },
-            {
               "title": "The Islamic Brokerage",
-              "body": "What TIB stands for. Use it as the descriptor, after the name or under the lockup."
+              "body": "What TIB is, said plainly."
             },
             {
-              "title": "TIB by Tabadulat",
-              "body": "For corporate and B2B materials. Tabadulat, meaning exchange, is the company and the infrastructure behind TIB."
+              "title": "Tabadulat Islamic Brokerage",
+              "body": "Where it came from."
+            },
+            {
+              "title": "Trade. Invest. Build.",
+              "body": "Where it’s going: from brokerage to one place for your whole financial life."
             }
           ]
+        },
+        {
+          "type": "table",
+          "id": "tabadulat",
+          "heading": "How TIB relates to Tabadulat",
+          "body": "Tabadulat Limited is the company: the regulated business, the Shariah governance and the technology. TIB is the brand built on top of it, the name customers see in the app, on the website and in every campaign. The same infrastructure also lets banks and institutions offer Shariah-compliant investing to their own customers.\n\nTabadulat means “exchanges” in Arabic, which is the idea behind the logo: two parts coming together in exchange, connection and shared progress.",
+          "columns": [
+            "Name",
+            "Where to use it"
+          ],
+          "rows": [
+            [
+              "TIB",
+              "All customer-facing marketing, the app and social media."
+            ],
+            [
+              "TIB by Tabadulat, or Powered by Tabadulat",
+              "Corporate, investor and B2B partnership materials."
+            ],
+            [
+              "Tabadulat Limited",
+              "Legal and regulatory text, including the FSRA regulatory sentence, which must always name the regulated entity."
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "id": "samys-story",
+          "heading": "Samy’s story",
+          "body": "When Samy Mohamad decided to align his investments with his faith, he faced a difficult choice. He could pay significantly more, settle for fewer options, or compromise his principles.\n\nHaving spent years in professional trading, he believed there had to be a better way. So he set out to build it himself.\n\nWhat started as a personal frustration became Tabadulat: Shariah-compliant financial infrastructure that banks and institutions can plug into to offer modern investing. Samy then turned that same foundation towards everyday investors, and TIB was born: The Islamic Brokerage, bringing together halal investing, Murabaha savings, AI-powered research and Shariah governance built into every product.\n\nHis ambition goes further. Samy wants managing money to be simpler, smarter and more connected, bringing trading, investing and saving, and in time more of people’s everyday money, into one experience.\n\nTIB is the platform Samy wished he’d had. Because following your principles should never mean settling for less."
+        },
+        {
+          "type": "text",
+          "id": "story-use",
+          "body": "Use the story in the founder film, the About page, PR and launch content. Samy reviews and approves the final wording."
         },
         {
           "type": "rules",
@@ -1636,7 +1683,7 @@
           "type": "text",
           "id": "legal-requirements",
           "heading": "Legal requirements",
-          "body": "The TIB name, symbol and lockup are trademarks of Tabadulat Islamic Brokerage. Always use the master artwork from the brand library; add a registration mark only once registration is granted in that market."
+          "body": "The TIB name, symbol and lockup are trademarks of Tabadulat Limited. Always use the master artwork from the brand library; add a registration mark only once registration is granted in that market."
         },
         {
           "type": "logo-tiles",
@@ -2826,7 +2873,7 @@
           "heading": "The full set",
           "body": "Twenty-five line icons as one variant set in Figma: pick Name and Size. Each comes at 48, 24 and 16 px, and the stroke is optical, so every size reads as light as the master: 1 px at 48, 0.75 px at 24 and 0.5 px at 16.",
           "toggle": true,
-          "sprite": "assets/icons-48.svg",
+          "sprite": "assets/icons-48-v2.svg",
           "items": [
             {
               "name": "Switch",

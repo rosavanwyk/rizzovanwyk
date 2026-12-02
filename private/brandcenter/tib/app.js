@@ -35,7 +35,7 @@
   };
 
   // ---------- blocks
-  const head = b => `${b.heading ? `<h2 id="${b.id}">${esc(b.heading)}</h2>` : (b.id ? `<span id="${b.id}"></span>` : '')}${b.body ? `<p class="body">${txt(b.body)}</p>` : ''}`;
+  const head = b => `${b.heading ? `<h2 id="${b.id}">${esc(b.heading)}</h2>` : (b.id ? `<span id="${b.id}"></span>` : '')}${b.body ? b.body.split('\n\n').map(p => `<p class="body">${txt(p)}</p>`).join('') : ''}`;
   const cap = (s, cls = '') => s ? `<p class="cap ${cls}">${txt(s)}</p>` : '';
   const verdict = (ok, label) => `<div class="verdict ${ok ? 'do' : 'dont'}"></div><p class="cap">${ok ? 'Do' : 'Don’t'} · ${esc(label)}</p>`;
 
