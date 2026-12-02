@@ -2162,15 +2162,15 @@
           "items": [
             {
               "src": "assets/v3/patterns--radial-feed.jpg",
-              "caption": "Feed · 4:5"
+              "caption": "In use · a cropped detail"
             },
             {
               "src": "assets/v3/patterns--radial-story.jpg",
-              "caption": "Story · 9:16"
+              "caption": "In use · cropped closer"
             },
             {
               "src": "assets/v3/patterns--radial-web.jpg",
-              "caption": "Web · 16:9"
+              "caption": "In use · cropped wider"
             }
           ]
         },
@@ -2188,7 +2188,7 @@
             },
             {
               "title": "Scale, then crop",
-              "body": "Never show the whole pattern. Each format zooms in and crops, with the centre of the pattern on the centre of the format."
+              "body": "Never show the whole pattern. Zoom in and crop, keeping the centre of the pattern on the centre of the piece."
             }
           ]
         },
