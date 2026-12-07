@@ -51,7 +51,7 @@ const html = (body: string, status = 200) =>
 // The brand center uses relative paths ("assets/…"). Its page lives at
 // /clients/<client>/brandcenter (no trailing slash), so make them absolute.
 function absolutise(text: string, base: string) {
-  return text.replace(/(["'(])(\.\/)?(assets|build)\//g, `$1${base}/$3/`)
+  return text.replace(/(["'(])(\.\/)?(assets|build|downloads)\//g, `$1${base}/$3/`)
 }
 
 function indexHtml(source: string, base: string) {
