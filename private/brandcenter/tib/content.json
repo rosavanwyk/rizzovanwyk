@@ -443,8 +443,7 @@
         {
           "type": "statement",
           "id": "tagline",
-          "text": "Trade. Invest. Build.",
-          "caption": "Our line. It signs off the piece, once, and never sits next to another line."
+          "text": "Trade. Invest. Build."
         },
         {
           "type": "cards",
@@ -1410,7 +1409,7 @@
             {
               "bg": "#021208",
               "fg": "#3A2B4C",
-              "label": "Plum 70 on Deep Green · 1.8:1"
+              "label": "Plum 70 on Deep Green · 1.5:1"
             },
             {
               "bg": "#886835",
@@ -2118,7 +2117,7 @@
         {
           "type": "figure",
           "id": "layers",
-          "src": "assets/patterns/layers.jpg",
+          "src": "assets/patterns/layers-v2.jpg",
           "aspect": "1504 / 360",
           "alt": "Photograph at the back, pattern line in the middle, cut-out of the subject on top",
           "tight": true
@@ -2265,10 +2264,10 @@
           "id": "icons",
           "heading": "Icons as patterns",
           "body": "Line icons follow the same two treatments: one icon enlarged as outline, or one icon repeated as a solid pattern. One source per piece; never mix icons with the symbol.",
-          "src": "assets/patterns/icon-outline-v3.jpg",
+          "src": "assets/patterns/icon-outline-v4.jpg",
           "aspect": "1504 / 400",
-          "caption": "Exchange, enlarged and cropped behind a headline.",
-          "alt": "The Exchange icon enlarged in Gold on Deep Green"
+          "caption": "The Exchange icon, enlarged and cropped as an outline behind the line.",
+          "alt": "The Exchange icon enlarged as an outline on Deep Green, behind Trade. Invest. Build."
         },
         {
           "type": "rules",
@@ -2342,13 +2341,15 @@
             {
               "src": "assets/v3/photo-overview--portrait-1.jpg",
               "do": true,
-              "caption": "golden light, a contained expression"
+              "caption": "golden light, a contained expression",
+              "position": "50% 22%"
             },
             {
               "src": "assets/v3/photo-overview--portrait-1.jpg",
               "do": false,
               "caption": "cool, blue light: the same picture reads as stock",
-              "tint": "cold"
+              "tint": "cold",
+              "position": "50% 22%"
             }
           ]
         },

@@ -64,7 +64,7 @@
 
     rules: b => head(b) + `<div class="content cols c3" style="row-gap:64px">${b.items.map((i, n) => `<div>${b.numbered ? `<div style="font:400 80px/80px var(--f-display);color:var(--sand);margin-bottom:32px">0${n + 1}</div>` : ''}<div class="rule"><h3>${esc(i.title)}</h3><p>${txt(i.body)}</p></div></div>`).join('')}</div>`,
 
-    'type-scale': b => `<table class="scale"><tr><th>Token</th><th>Size / line height</th><th>Family</th><th>Example</th></tr>${b.rows.map(r => `<tr><td class="tk">${esc(r.token)}</td><td class="t2">${esc(r.spec)}</td><td class="t2">${esc(r.family)}</td><td style="font:400 ${r.size}px/${r.lh}px ${fontVar[r.font]};${r.tracking ? `letter-spacing:${r.tracking}em` : ''}">Fair finance</td></tr>`).join('')}</table>${b.note ? `<p class="t2" style="margin-top:24px;font-size:14px">${esc(b.note)}</p>` : ''}`,
+    'type-scale': b => `<table class="scale"><tr><th>Token</th><th>Size / line height</th><th>Family</th><th>Example</th></tr>${b.rows.map(r => `<tr><td class="tk">${esc(r.token)}</td><td class="t2">${esc(r.spec)}</td><td class="t2">${esc(r.family)}</td><td style="font:400 ${r.size}px/${r.lh}px ${fontVar[r.font]};${r.tracking ? `letter-spacing:${r.tracking}em` : ''}">${esc(r.sample || 'Trade. Invest. Build.')}</td></tr>`).join('')}</table>${b.note ? `<p class="t2" style="margin-top:24px;font-size:14px">${esc(b.note)}</p>` : ''}`,
 
     theory: b => head(b) + `<div class="content">${b.items.map(i => `<div class="theory-row"><div class="img" style="background-image:url('${esc(i.image)}')" role="img" aria-label="${esc(i.title)}"></div><div class="txt"><h3>${esc(i.title)}</h3><p>${esc(i.body)}</p><div class="chips">${(i.chips || []).map(c => `<span class="chip"><i style="background:${c.hex}"></i>${esc(c.label)}  ${c.hex}</span>`).join('')}</div></div></div>`).join('')}</div>`,
 
@@ -112,7 +112,7 @@
     'do-dont': b => head(b) + `<div class="content cols c2" style="row-gap:48px">${b.items.map(i => {
       const tint = i.tint === 'cold' ? '<div style="position:absolute;inset:0;background:#2D5B9A;mix-blend-mode:color;opacity:.85"></div>' : i.tint === 'flat' ? '<div style="position:absolute;inset:0;background:#000;opacity:.45"></div>' : '';
       const pos = i.logo ? (i.logo.position === 'bottom-left' ? 'left:48px;bottom:48px' : 'left:50%;top:18%;transform:translateX(-50%)') : '';
-      return `<figure><div class="img-tile" style="aspect-ratio:736/${i.logo ? 460 : 300};background-image:url('${esc(i.src)}')">${tint}${i.logo ? `<div style="position:absolute;${pos}">${svg('lockup', i.logo.fg, 48)}</div>` : ''}</div>${verdict(i.do, i.caption)}</figure>`;
+      return `<figure><div class="img-tile" style="aspect-ratio:736/${i.logo ? 460 : 300};background-image:url('${esc(i.src)}');background-position:${i.position || 'center'}">${tint}${i.logo ? `<div style="position:absolute;${pos}">${svg('lockup', i.logo.fg, 48)}</div>` : ''}</div>${verdict(i.do, i.caption)}</figure>`;
     }).join('')}</div>`,
 
     'logo-tiles': b => `${head(b)}${b.subheading ? `<h3 class="sub-h">${esc(b.subheading)}</h3>` : ''}<div class="${b.heading || b.body ? 'content ' : ''}cols c${b.columns}">${b.items.map(i => `<div><div class="ltile ${i.bg === '#F2EEE8' ? 'cl' : ''}" style="height:${b.height}px;background:${i.bg}">${i.src ? `<img src="${esc(i.src)}" alt="${esc(i.alt || i.caption || '')}" style="width:100%;height:100%;object-fit:cover">` : svg(i.logo, i.fg, i.logoHeight || b.logoHeight)}</div>${b.verdict ? verdict(false, i.caption) : cap(i.caption)}</div>`).join('')}</div>`,
