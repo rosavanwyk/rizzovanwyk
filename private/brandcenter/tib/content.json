@@ -2688,6 +2688,59 @@
           ]
         },
         {
+          "type": "image-grid",
+          "id": "dress-references",
+          "body": "Cultural references only, not a tonal moodboard. They show what people wear and how they wear it. Light, grading and expression still follow our photography rules: golden light, contained smiles, very few devices.",
+          "columns": 4,
+          "aspect": "4 / 5",
+          "items": [
+            {
+              "src": "assets/v4/refs/men-expat-egyptian-casual.jpg",
+              "caption": "Expat man · Egyptian casual"
+            },
+            {
+              "src": "assets/v4/refs/men-emirati-casual-headwear.jpg",
+              "caption": "Young Emirati man · casual headwear"
+            },
+            {
+              "src": "assets/v4/refs/men-uae-kandura-1.jpg",
+              "caption": "UAE · kandura, collarless round neck"
+            },
+            {
+              "src": "assets/v4/refs/men-uae-kandura-2.jpg",
+              "caption": "UAE · kandura, collarless round neck"
+            },
+            {
+              "src": "assets/v4/refs/men-ksa-thobe-shemagh.jpg",
+              "caption": "KSA · thobe, red and white shemagh, stiff stand collar"
+            },
+            {
+              "src": "assets/v4/refs/women-abaya-1.jpg",
+              "caption": "Women · abaya and hijab"
+            },
+            {
+              "src": "assets/v4/refs/women-abaya-2.jpg",
+              "caption": "Women · abaya and hijab"
+            },
+            {
+              "src": "assets/v4/refs/women-abaya-3.jpg",
+              "caption": "Women · abaya and hijab"
+            },
+            {
+              "src": "assets/v4/refs/women-abaya-4.jpg",
+              "caption": "Women · abaya and hijab"
+            },
+            {
+              "src": "assets/v4/refs/women-casual-hijab-1.jpg",
+              "caption": "Women · casual hijab outfits"
+            },
+            {
+              "src": "assets/v4/refs/women-casual-hijab-2.jpg",
+              "caption": "Women · casual hijab outfits"
+            }
+          ]
+        },
+        {
           "type": "rules",
           "tight": true,
           "items": [
@@ -2702,40 +2755,6 @@
             {
               "title": "Real range, never one look",
               "body": "Emiratis alone range widely in skin tone and features. Across a set, no single look should take over."
-            }
-          ]
-        },
-        {
-          "type": "image-grid",
-          "id": "looks-to-cast",
-          "heading": "Looks to cast",
-          "body": "The looks we need across the cast. We have references for each, but not yet in our tone: they are bright, smiley and built around a phone. Shoot or source them to the premium rules on the Overview page: contained smiles, golden light, very few devices.",
-          "columns": 3,
-          "aspect": "352 / 440",
-          "items": [
-            {
-              "placeholder": "Plain dark tee or fine knit, tailored trousers. Golden side light, a contained smile, phone low or out of shot.",
-              "caption": "Expat man · Egyptian casual"
-            },
-            {
-              "placeholder": "Kandura with the ghutra tied up as a hamdaniya. Seated and relaxed in late-day light.",
-              "caption": "Young Emirati man · casual headwear"
-            },
-            {
-              "placeholder": "White kandura, collarless with a round neck and the tassel at the neck. White ghutra and black agal.",
-              "caption": "Emirati man · kandura"
-            },
-            {
-              "placeholder": "Thobe with a stiff stand collar and a red and white shemagh. Never mixed with Emirati pieces.",
-              "caption": "Saudi man · thobe and shemagh"
-            },
-            {
-              "placeholder": "Abaya in black or soft neutrals with a hijab or shayla. Calm, eyes off the lens.",
-              "caption": "Woman · abaya and hijab"
-            },
-            {
-              "placeholder": "Everyday clothes with a hijab: knitwear, denim, a coat. Styled the way she wears it day to day.",
-              "caption": "Woman · casual hijab"
             }
           ]
         },
