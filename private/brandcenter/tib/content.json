@@ -2322,6 +2322,43 @@
           "body": "The camera sits at eye level, like a conversation across a table. We look with respect, never down, and we leave room for quiet. Every image should feel like a moment the person chose to share."
         },
         {
+          "type": "rules",
+          "id": "what-premium-means",
+          "heading": "What premium means",
+          "body": "Premium is restraint. Three things decide whether an image feels premium or like stock.",
+          "items": [
+            {
+              "title": "Contained smiles",
+              "body": "A quiet, closed smile or a calm, present expression. No big laughs or wide grins at the camera."
+            },
+            {
+              "title": "Golden light",
+              "body": "Warm, late-day light falling into deep shadow. Never cool, blue or bright midday daylight."
+            },
+            {
+              "title": "Very few devices",
+              "body": "Show people, not screens. A phone or laptop appears only when the story needs it, and never as the hero."
+            }
+          ]
+        },
+        {
+          "type": "do-dont",
+          "id": "premium-light",
+          "items": [
+            {
+              "src": "assets/v3/photo-overview--portrait-1.jpg",
+              "do": true,
+              "caption": "golden light, a contained expression"
+            },
+            {
+              "src": "assets/v3/photo-overview--portrait-1.jpg",
+              "do": false,
+              "caption": "cool, blue light: the same picture reads as stock",
+              "tint": "cold"
+            }
+          ]
+        },
+        {
           "type": "photo-cards",
           "id": "photo-types",
           "heading": "Photo types",
@@ -2674,6 +2711,40 @@
             {
               "title": "Real range, never one look",
               "body": "Emiratis alone range widely in skin tone and features. Across a set, no single look should take over."
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "looks-to-cast",
+          "heading": "Looks to cast",
+          "body": "The looks we need across the cast. We have references for each, but not yet in our tone: they are bright, smiley and built around a phone. Shoot or source them to the premium rules on the Overview page: contained smiles, golden light, very few devices.",
+          "columns": 3,
+          "aspect": "352 / 440",
+          "items": [
+            {
+              "placeholder": "Plain dark tee or fine knit, tailored trousers. Golden side light, a contained smile, phone low or out of shot.",
+              "caption": "Expat man · Egyptian casual"
+            },
+            {
+              "placeholder": "Kandura with the ghutra tied up as a hamdaniya. Seated and relaxed in late-day light.",
+              "caption": "Young Emirati man · casual headwear"
+            },
+            {
+              "placeholder": "White kandura, collarless with a round neck and the tassel at the neck. White ghutra and black agal.",
+              "caption": "Emirati man · kandura"
+            },
+            {
+              "placeholder": "Thobe with a stiff stand collar and a red and white shemagh. Never mixed with Emirati pieces.",
+              "caption": "Saudi man · thobe and shemagh"
+            },
+            {
+              "placeholder": "Abaya in black or soft neutrals with a hijab or shayla. Calm, eyes off the lens.",
+              "caption": "Woman · abaya and hijab"
+            },
+            {
+              "placeholder": "Everyday clothes with a hijab: knitwear, denim, a coat. Styled the way she wears it day to day.",
+              "caption": "Woman · casual hijab"
             }
           ]
         },
