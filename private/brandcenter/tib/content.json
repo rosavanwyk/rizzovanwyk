@@ -2741,24 +2741,6 @@
           ]
         },
         {
-          "type": "rules",
-          "tight": true,
-          "items": [
-            {
-              "title": "Women in every role",
-              "body": "With and without hijab, as the lead, not the plus-one."
-            },
-            {
-              "title": "Mixed groups",
-              "body": "African, East and Southeast Asian and Western residents as colleagues, teammates, friends and neighbours, in the same frames. Mixed groups are everyday life here, not a statement."
-            },
-            {
-              "title": "Real range, never one look",
-              "body": "Emiratis alone range widely in skin tone and features. Across a set, no single look should take over."
-            }
-          ]
-        },
-        {
           "type": "compare",
           "id": "faith",
           "heading": "Faith, with respect",
