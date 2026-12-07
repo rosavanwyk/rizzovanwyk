@@ -3500,156 +3500,6 @@
       ]
     },
     {
-      "slug": "resources/templates",
-      "area": "resources",
-      "section": "Templates",
-      "navLabel": "Templates",
-      "title": "Templates",
-      "lead": "We’ve kept it to 8 flexible templates that each work across several of our 6 content themes.",
-      "blocks": [
-        {
-          "type": "table",
-          "id": "templates",
-          "heading": "The eight templates",
-          "columns": [
-            "Template",
-            "Use"
-          ],
-          "rows": [
-            [
-              "T1 · Educational carousel",
-              "Step-by-step guides, one idea per slide"
-            ],
-            [
-              "T2 · News carousel",
-              "Market news and TIB Weekly"
-            ],
-            [
-              "T3 · Single post",
-              "Big number, announcement, savings plan card"
-            ],
-            [
-              "T4 · Story set",
-              "Stories"
-            ],
-            [
-              "T5 · Term explainer",
-              "One financial term, in English and Arabic"
-            ],
-            [
-              "T6 · Your questions",
-              "Real questions from followers, answered"
-            ],
-            [
-              "T7 · Chart post",
-              "One chart, one takeaway"
-            ],
-            [
-              "T8 · WhatsApp summary image",
-              "For our WhatsApp community"
-            ]
-          ],
-          "caption": "Examples of T3, T4, T6 and T8 are still in design."
-        },
-        {
-          "type": "image-grid",
-          "id": "t1",
-          "heading": "T1 · Educational carousel",
-          "body": "A question on the cover, one step per slide, and a single call to action at the end.",
-          "columns": 4,
-          "aspect": "4 / 5",
-          "items": [
-            {
-              "src": "assets/social/1131-25848.jpg",
-              "caption": "01 · Cover"
-            },
-            {
-              "src": "assets/social/1131-25856.jpg",
-              "caption": "02 · The short answer"
-            },
-            {
-              "src": "assets/social/1131-25863.jpg",
-              "caption": "03 · Compare"
-            },
-            {
-              "src": "assets/social/1131-25883.jpg",
-              "caption": "04 · Call to action"
-            }
-          ]
-        },
-        {
-          "type": "image-grid",
-          "id": "t2",
-          "heading": "T2 · News carousel",
-          "body": "One market fact, its source and date. For market news and TIB Weekly.",
-          "columns": 3,
-          "aspect": "4 / 5",
-          "items": [
-            {
-              "src": "assets/social/1130-25579.jpg",
-              "caption": "Light"
-            },
-            {
-              "src": "assets/social/1131-25989.jpg",
-              "caption": "Sand"
-            },
-            {
-              "src": "assets/social/1130-25679.jpg",
-              "caption": "Night Plum"
-            }
-          ]
-        },
-        {
-          "type": "image-grid",
-          "id": "t5",
-          "heading": "T5 · Term explainer",
-          "body": "One term in English and Arabic, explained in a sentence.",
-          "columns": 3,
-          "aspect": "4 / 5",
-          "items": [
-            {
-              "src": "assets/social/1125-25344.jpg",
-              "caption": "Light"
-            },
-            {
-              "src": "assets/social/1117-25313.jpg",
-              "caption": "Deep Green"
-            },
-            {
-              "src": "assets/social/1131-26026.jpg",
-              "caption": "Night Plum"
-            }
-          ]
-        },
-        {
-          "type": "image-grid",
-          "id": "t7",
-          "heading": "T7 · Chart post",
-          "body": "One chart and one takeaway. The highlight colour marks the single value that matters.",
-          "columns": 4,
-          "aspect": "4 / 5",
-          "items": [
-            {
-              "src": "assets/social/1117-25209.jpg",
-              "caption": "Light"
-            },
-            {
-              "src": "assets/social/1125-25370.jpg",
-              "caption": "Deep Green"
-            },
-            {
-              "src": "assets/social/1125-25466.jpg",
-              "caption": "Night Plum"
-            },
-            {
-              "src": "assets/social/1131-25996.jpg",
-              "caption": "Area chart"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "slug": "resources/downloads",
       "area": "resources",
       "section": "Downloads",
@@ -3660,7 +3510,7 @@
           "type": "downloads",
           "id": "files",
           "heading": "Files",
-          "columns": 3,
+          "columns": 4,
           "items": [
             {
               "title": "Logos",
@@ -3688,6 +3538,14 @@
                 "Google Fonts"
               ],
               "href": "#typography-typeface"
+            },
+            {
+              "title": "Photography",
+              "body": "The TIB photography library. Esraa will link it here.",
+              "formats": [
+                "JPG"
+              ],
+              "comingSoon": true
             }
           ]
         },
