@@ -265,12 +265,6 @@
           ]
         },
         {
-          "type": "text",
-          "id": "territory",
-          "heading": "Territory",
-          "body": "Principled financial progress, or principled financial freedom. The space TIB owns in every piece of communication; the final word is to be chosen with TIB."
-        },
-        {
           "type": "rules",
           "id": "audience",
           "heading": "Who we’re here for",
@@ -1928,7 +1922,7 @@
           "type": "resources",
           "id": "resources",
           "heading": "Files",
-          "body": "Master artwork: the TIB lockup and symbol in SVG, PDF and PNG, positive and reversed."
+          "body": "Master artwork: the TIB lockup and symbol in SVG, PDF and PNG, in Deep Green, Gold and Craft. Download them from Resources → Downloads."
         }
       ],
       "area": "brand"
@@ -2039,7 +2033,7 @@
           "type": "resources",
           "id": "resources",
           "heading": "Files",
-          "body": "Master artwork: the TIB lockup and symbol in SVG, PDF and PNG, positive and reversed. Ask the TIB brand team for the latest files."
+          "body": "Master artwork: the TIB lockup and symbol in SVG, PDF and PNG, in Deep Green, Gold and Craft. Download them from Resources → Downloads."
         }
       ],
       "area": "brand"
@@ -3492,22 +3486,22 @@
           "items": [
             {
               "title": "Logos",
-              "body": "The TIB lockup and symbol, positive and reversed.",
+              "body": "The TIB lockup, symbol, full-name and Arabic lockups in Deep Green, Gold and Craft.",
               "formats": [
                 "SVG",
                 "PDF",
                 "PNG"
               ],
-              "href": "#"
+              "href": "downloads/TIB-logos.zip"
             },
             {
               "title": "Icons",
-              "body": "The 25 line icons, at 48, 24 and 16 px.",
+              "body": "The 25 line icons at 48, 24 and 16 px, in Gold, Deep Green and Craft.",
               "formats": [
                 "SVG",
-                "Figma"
+                "PNG"
               ],
-              "href": "#"
+              "href": "downloads/TIB-icons.zip"
             },
             {
               "title": "Fonts",
@@ -3526,12 +3520,6 @@
               "comingSoon": true
             }
           ]
-        },
-        {
-          "type": "text",
-          "id": "access",
-          "heading": "Access",
-          "body": "Files marked Figma are shared with TIB teams and agencies on request. Ask the brand team for access."
         }
       ]
     },
