@@ -1607,12 +1607,6 @@
               "caption": "Night Plum with gradient light, symbol in Ochre 70"
             }
           ]
-        },
-        {
-          "type": "resources",
-          "id": "resources",
-          "heading": "Files",
-          "body": "The colour palette is in the TIB Figma library. Swatch files for Adobe apps and macOS are available from the brand team."
         }
       ],
       "area": "brand"
@@ -3679,26 +3673,8 @@
               "href": "#"
             },
             {
-              "title": "Fonts",
-              "body": "Marcellus, Marcellus SC, Readex Pro and Markazi Text, all under the SIL Open Font License.",
-              "formats": [
-                "Google Fonts"
-              ],
-              "href": "#typography-typeface"
-            },
-            {
-              "title": "Colour",
-              "body": "Core palette, families and photo palette as styles and swatches.",
-              "formats": [
-                "Figma styles",
-                "ASE",
-                "CLR"
-              ],
-              "href": "#"
-            },
-            {
               "title": "Icons",
-              "body": "The line icon set with progress icons.",
+              "body": "The 25 line icons, at 48, 24 and 16 px.",
               "formats": [
                 "SVG",
                 "Figma"
@@ -3706,37 +3682,12 @@
               "href": "#"
             },
             {
-              "title": "Photography",
-              "body": "Approved portraits, close-ups and details, graded to the photo palette.",
+              "title": "Fonts",
+              "body": "Marcellus, Marcellus SC, Readex Pro and Markazi Text, all under the SIL Open Font License.",
               "formats": [
-                "JPG"
+                "Google Fonts"
               ],
-              "href": "#"
-            },
-            {
-              "title": "Templates",
-              "body": "Presentation, social, email signature and stationery.",
-              "formats": [
-                "Figma",
-                "PPTX"
-              ],
-              "href": "#"
-            },
-            {
-              "title": "Product kit",
-              "body": "Components and tokens for the app, in both themes.",
-              "formats": [
-                "Figma"
-              ],
-              "href": "#"
-            },
-            {
-              "title": "This guideline",
-              "body": "The Figma file behind these pages.",
-              "formats": [
-                "Figma"
-              ],
-              "href": "#"
+              "href": "#typography-typeface"
             }
           ]
         },
