@@ -3190,7 +3190,7 @@
       "section": "Brand applications",
       "navLabel": "Brand applications",
       "title": "Brand applications",
-      "lead": "Finished pieces that show the system at work: social, presentations, print, product and campaigns. They set the bar every new piece should meet.",
+      "lead": "Finished pieces that show the system at work: social, presentations, product and campaigns. They set the bar every new piece should meet.",
       "hero": {
         "type": "image",
         "src": "assets/apps/v2/hero.jpg",
@@ -3362,28 +3362,6 @@
             {
               "src": "assets/apps/v2/p-editorial.jpg",
               "caption": "Key slide · editorial · Keynote · 16:9"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "id": "print",
-          "heading": "Print and stationery",
-          "body": "Business cards in the two dark brand colours."
-        },
-        {
-          "type": "image-grid",
-          "id": "business-cards",
-          "columns": 2,
-          "aspect": "736 / 552",
-          "items": [
-            {
-              "src": "assets/apps/v2/bc-1.jpg",
-              "caption": "Business card · Print · Business card"
-            },
-            {
-              "src": "assets/apps/v2/bc-2.jpg",
-              "caption": "Business card · alternate · Print · Business card"
             }
           ]
         },
