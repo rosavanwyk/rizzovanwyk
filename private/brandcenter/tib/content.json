@@ -2304,7 +2304,7 @@
       "lead": "We photograph the people TIB serves: close, calm and sure of themselves. Warm, low light and real moments make every image feel private and premium, never staged or sold.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/photography-overview.jpg",
+        "src": "assets/v4/ov-hero.jpg",
         "alt": "Portrait in warm side light"
       },
       "blocks": [
@@ -2339,17 +2339,17 @@
           "id": "premium-light",
           "items": [
             {
-              "src": "assets/v3/photo-overview--portrait-1.jpg",
+              "src": "assets/v4/ov-portrait-1.jpg",
               "do": true,
               "caption": "golden light, a contained expression",
-              "position": "50% 22%"
+              "position": "50% 30%"
             },
             {
-              "src": "assets/v3/photo-overview--portrait-1.jpg",
+              "src": "assets/v4/ov-portrait-1.jpg",
               "do": false,
               "caption": "cool, blue light: the same picture reads as stock",
               "tint": "cold",
-              "position": "50% 22%"
+              "position": "50% 30%"
             }
           ]
         },
@@ -2360,29 +2360,28 @@
           "body": "Four types cover every need. Most layouts use one; editorial pieces can pair two.",
           "items": [
             {
-              "src": "assets/photo-hijab.jpg",
-              "title": "Portraiture",
+              "src": "assets/v4/ov-type-portrait.jpg",
+              "title": "Premium portraits",
               "body": "Quiet conviction. One person, eye level, warm side light.",
-              "position": "50% 30%"
+              "position": "center"
             },
             {
-              "src": "assets/photo-closeup.jpg",
+              "src": "assets/v4/ov-type-closeup.jpg",
               "title": "Close-up",
               "body": "Closeness. Tight crops that let us feel the person.",
-              "position": "60% 30%"
+              "position": "center"
             },
             {
-              "src": "assets/photo-bangs.jpg",
+              "src": "assets/v4/ov-type-detail.jpg",
               "title": "Detail",
               "body": "Hands, fabrics and objects of value, in the same light.",
-              "position": "55% 95%",
-              "zoom": 1.9
+              "position": "center"
             },
             {
-              "src": "assets/photo-posters-v2.jpg",
+              "src": "assets/v4/ov-type-context.jpg",
               "title": "Context",
               "body": "The brand in the world: print, product and places.",
-              "position": "50% 50%"
+              "position": "center"
             }
           ]
         },
@@ -2395,12 +2394,12 @@
           "aspect": "736 / 640",
           "items": [
             {
-              "src": "assets/v3/photo-overview--portrait-1.jpg",
-              "position": "45% 30%"
+              "src": "assets/v4/ov-portrait-1.jpg",
+              "position": "center"
             },
             {
-              "src": "assets/v3/photo-overview--portrait-2.jpg",
-              "position": "50% 30%"
+              "src": "assets/v4/ov-portrait-2.jpg",
+              "position": "center"
             }
           ],
           "caption": "Portraiture · low key, warm, eye level"
@@ -2414,15 +2413,14 @@
           "aspect": "736 / 640",
           "items": [
             {
-              "src": "assets/v3/photo-overview--closeup.jpg",
+              "src": "assets/v4/ov-closeup.jpg",
               "caption": "Close-up",
-              "position": "60% 25%"
+              "position": "center"
             },
             {
-              "src": "assets/v3/photo-overview--detail.jpg",
+              "src": "assets/v4/ov-type-detail.jpg",
               "caption": "Detail",
-              "position": "55% 92%",
-              "zoom": 1.9
+              "position": "center"
             }
           ]
         }
@@ -2442,7 +2440,7 @@
       "lead": "A short brief for every shoot. Light, colour, composition and styling decide whether an image feels premium and intimate, or generic.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/photography-tips-and-techniques.jpg",
+        "src": "assets/v4/tips-hero.jpg",
         "alt": "Portrait graded towards Ochre and Mahogany"
       },
       "blocks": [
@@ -2507,7 +2505,7 @@
               ]
             }
           ],
-          "image": "assets/v3/photo-tips--graded.jpg",
+          "image": "assets/v4/tips-graded.jpg",
           "caption": "Photo palette · Ochre, Mahogany, Skin and Sage, 01 to 07"
         },
         {
@@ -2515,8 +2513,8 @@
           "id": "composition",
           "heading": "Composition",
           "body": "Place the subject off-centre and leave calm negative space on the darker side for type and the logo. Crop generously at the top, never at the joints.",
-          "image": "assets/photo-hijab.jpg",
-          "position": "0% 30%",
+          "image": "assets/v4/tips-composition.jpg",
+          "position": "center",
           "caption": "Subject on the right third, negative space on the left",
           "aside": {
             "heading": "Wardrobe and styling",
@@ -2548,26 +2546,24 @@
           "body": "If a photo could advertise any bank, it is not ours.",
           "items": [
             {
-              "src": "assets/v3/photo-tips--do-1.jpg",
+              "src": "assets/v4/tips-do-1.jpg",
               "do": true,
               "caption": "calm confidence, warm low light"
             },
             {
-              "src": "assets/v3/photo-tips--do-2.jpg",
+              "src": "assets/v4/tips-do-2.jpg",
               "do": true,
               "caption": "closeness and real expression"
             },
             {
-              "src": "assets/v3/photo-tips--dont-1.jpg",
+              "src": "assets/v4/tips-dont-cold.jpg",
               "do": false,
-              "caption": "cold or blue-tinted grading",
-              "tint": "cold"
+              "caption": "cold or blue-tinted grading"
             },
             {
-              "src": "assets/v3/photo-tips--dont-2.jpg",
+              "src": "assets/v4/tips-dont-flat.jpg",
               "do": false,
-              "caption": "flat black overlays that kill the blacks",
-              "tint": "flat"
+              "caption": "flat black overlays that kill the blacks"
             }
           ]
         },
@@ -2658,7 +2654,7 @@
           "aspect": "352 / 440",
           "items": [
             {
-              "src": "assets/v3/photo-cast--gulf-woman.jpg",
+              "src": "assets/v4/cast-gulf-woman.jpg",
               "caption": "Gulf · woman"
             },
             {
@@ -2674,15 +2670,15 @@
               "caption": "South Asia"
             },
             {
-              "src": "assets/v3/photo-cast--se-asia.jpg",
+              "src": "assets/v4/cast-se-asia.jpg",
               "caption": "Southeast Asia"
             },
             {
-              "src": "assets/v3/photo-cast--east-asia.jpg",
+              "src": "assets/v4/cast-east-asia.jpg",
               "caption": "East Asia"
             },
             {
-              "src": "assets/v3/photo-cast--europe.jpg",
+              "src": "assets/v4/cast-europe.jpg",
               "caption": "Europe"
             },
             {
