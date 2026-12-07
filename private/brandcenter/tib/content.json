@@ -1658,12 +1658,6 @@
           ]
         },
         {
-          "type": "text",
-          "id": "legal-requirements",
-          "heading": "Legal requirements",
-          "body": "The TIB name, symbol and lockup are trademarks of Tabadulat Limited. Always use the master artwork from the brand library; add a registration mark only once registration is granted in that market."
-        },
-        {
           "type": "logo-tiles",
           "id": "color",
           "heading": "Color",
