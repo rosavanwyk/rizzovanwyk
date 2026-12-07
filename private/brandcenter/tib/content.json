@@ -1575,7 +1575,7 @@
               "src": "assets/color-green.jpg"
             },
             {
-              "src": "assets/color-lockup-mahogany.jpg"
+              "src": "assets/color-lockup-mahogany-v2.jpg"
             },
             {
               "src": "assets/color-arabic-green-v2.jpg"
@@ -1630,7 +1630,7 @@
       "lead": "The lockup joins the scale, whose beam and stand form a T, with the TIB wordmark. It is our signature on everything we make: always the same drawing, the same spacing and one colour.",
       "hero": {
         "type": "image",
-        "src": "assets/hero/logo-tib-lockup-v4.jpg",
+        "src": "assets/hero/logo-tib-lockup-v5.jpg",
         "alt": "TIB lockup in Gold on Deep Green"
       },
       "blocks": [
