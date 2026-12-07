@@ -3127,10 +3127,10 @@
       "section": "Brand applications",
       "navLabel": "Brand applications",
       "title": "Brand applications",
-      "lead": "Example pieces that show the system at work: social, presentations, print and campaigns.",
+      "lead": "Finished pieces that show the system at work: social, presentations, print, product and campaigns. They set the bar every new piece should meet.",
       "hero": {
         "type": "image",
-        "src": "assets/apps/hero.jpg",
+        "src": "assets/apps/v2/hero.jpg",
         "alt": "A TIB story about gold on a phone"
       },
       "blocks": [
@@ -3147,24 +3147,86 @@
           "aspect": "4 / 5",
           "items": [
             {
-              "src": "assets/apps/s-carousel.jpg",
-              "caption": "Instagram · Carousel cover"
+              "src": "assets/apps/v2/s-carousel.jpg",
+              "caption": "How do I start investing in the UAE? · Instagram · Carousel cover"
             },
             {
-              "src": "assets/apps/s-single.jpg",
-              "caption": "Instagram · Single post"
+              "src": "assets/apps/v2/s-single.jpg",
+              "caption": "4.25% · Instagram · Single post"
             },
             {
-              "src": "assets/apps/s-term.jpg",
-              "caption": "Instagram · Term explainer"
+              "src": "assets/apps/v2/s-term.jpg",
+              "caption": "Sukuk · Word of the week · Instagram · Term explainer"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "social-posts-2",
+          "columns": 4,
+          "aspect": "4 / 5",
+          "items": [
+            {
+              "src": "assets/apps/v2/s-number.jpg",
+              "caption": "AED 125% · Instagram · Big number"
             },
             {
-              "src": "assets/apps/s-photo.jpg",
-              "caption": "Instagram · Photography"
+              "src": "assets/apps/v2/s-photo.jpg",
+              "caption": "Photo-led post · Instagram · Photography"
             },
             {
-              "src": "assets/apps/s-pattern.jpg",
-              "caption": "Instagram · Brand moment"
+              "src": "assets/apps/v2/s-reflection.jpg",
+              "caption": "Chapter 02 · Instagram · Reflection"
+            },
+            {
+              "src": "assets/apps/v2/s-pattern.jpg",
+              "caption": "Pattern post · Instagram · Brand moment"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "how-a-post-is-built",
+          "heading": "How a post is built",
+          "body": "The build guides behind the posts above: the kit of parts every post draws on, then how logo, type, colour, data and photography come together into finished feed posts."
+        },
+        {
+          "type": "figure",
+          "id": "guide-kit",
+          "src": "assets/apps/v2/g-kit.jpg",
+          "aspect": "1504 / 963",
+          "caption": "Kit of parts · Social · Build guide",
+          "alt": "Logo, type, colour, data and photography that TIB posts are built from"
+        },
+        {
+          "type": "figure",
+          "id": "guide-single",
+          "src": "assets/apps/v2/g-single.jpg",
+          "aspect": "1504 / 963",
+          "caption": "Single posts and carousel covers · Social · Build guide",
+          "alt": "How single posts and carousel covers are built"
+        },
+        {
+          "type": "figure",
+          "id": "guide-photo",
+          "src": "assets/apps/v2/g-photo.jpg",
+          "aspect": "1504 / 963",
+          "caption": "Photo-led posts · Social · Build guide",
+          "alt": "How photo-led posts are built"
+        },
+        {
+          "type": "image-grid",
+          "id": "guide-more",
+          "columns": 2,
+          "aspect": "736 / 471",
+          "items": [
+            {
+              "src": "assets/apps/v2/g-formats.jpg",
+              "caption": "Formats together · Social · Build guide"
+            },
+            {
+              "src": "assets/apps/v2/g-profile.jpg",
+              "caption": "On the profile grid · Instagram · Profile"
             }
           ]
         },
@@ -3181,36 +3243,36 @@
           "aspect": "352 / 762",
           "items": [
             {
-              "src": "assets/apps/st-1.jpg",
-              "caption": "Instagram · Story"
+              "src": "assets/apps/v2/st-1.jpg",
+              "caption": "Trade. Invest. Build. · Instagram · Story"
             },
             {
-              "src": "assets/apps/st-2.jpg",
-              "caption": "Instagram · Story"
+              "src": "assets/apps/v2/st-2.jpg",
+              "caption": "Gold beat every major index · Instagram · Story"
             },
             {
-              "src": "assets/apps/st-3.jpg",
-              "caption": "Instagram · Story · light"
+              "src": "assets/apps/v2/st-3.jpg",
+              "caption": "Trade. Invest. Build. · light · Instagram · Story"
             },
             {
-              "src": "assets/apps/st-4.jpg",
-              "caption": "Instagram · Story · photo"
+              "src": "assets/apps/v2/st-4.jpg",
+              "caption": "Gold beat every major index · photo · Instagram · Story"
             },
             {
-              "src": "assets/apps/st-5.jpg",
-              "caption": "Instagram · Story · light"
+              "src": "assets/apps/v2/st-5.jpg",
+              "caption": "Gold beat every major index · light · Instagram · Story"
             },
             {
-              "src": "assets/apps/st-6.jpg",
-              "caption": "Instagram · Story · photo"
+              "src": "assets/apps/v2/st-6.jpg",
+              "caption": "Tagline + photo · Instagram · Story"
             },
             {
-              "src": "assets/apps/st-7.jpg",
-              "caption": "Instagram · Story"
+              "src": "assets/apps/v2/st-7.jpg",
+              "caption": "Start with one ETF · Instagram · Story"
             },
             {
-              "src": "assets/apps/st-8.jpg",
-              "caption": "Story on device · mockup"
+              "src": "assets/apps/v2/st-8.jpg",
+              "caption": "Story on device · Mockup"
             }
           ]
         },
@@ -3223,16 +3285,20 @@
         {
           "type": "image-grid",
           "id": "decks",
-          "columns": 2,
+          "columns": 3,
           "aspect": "16 / 9",
           "items": [
             {
-              "src": "assets/apps/p-cover.jpg",
-              "caption": "Keynote · Presentation cover"
+              "src": "assets/apps/v2/p-cover.jpg",
+              "caption": "Presentation cover · Keynote · 16:9"
             },
             {
-              "src": "assets/apps/p-title.jpg",
-              "caption": "Keynote · Title slide"
+              "src": "assets/apps/v2/p-title.jpg",
+              "caption": "Title slide · Keynote · 16:9"
+            },
+            {
+              "src": "assets/apps/v2/p-editorial.jpg",
+              "caption": "Key slide · editorial · Keynote · 16:9"
             }
           ]
         },
@@ -3240,7 +3306,7 @@
           "type": "text",
           "id": "print",
           "heading": "Print and stationery",
-          "body": "Coming soon."
+          "body": "Business cards in the two dark brand colours."
         },
         {
           "type": "image-grid",
@@ -3249,12 +3315,12 @@
           "aspect": "736 / 552",
           "items": [
             {
-              "src": "assets/apps/bc-1.jpg",
-              "caption": "Print · Business card"
+              "src": "assets/apps/v2/bc-1.jpg",
+              "caption": "Business card · Print · Business card"
             },
             {
-              "src": "assets/apps/bc-2.jpg",
-              "caption": "Print · Business card, alternate"
+              "src": "assets/apps/v2/bc-2.jpg",
+              "caption": "Business card · alternate · Print · Business card"
             }
           ]
         },
@@ -3267,36 +3333,40 @@
         {
           "type": "figure",
           "id": "banner-dark",
-          "src": "assets/apps/ban-dark.jpg",
+          "src": "assets/apps/v2/ban-dark.jpg",
           "aspect": "1504 / 400",
-          "caption": "Digital banner · Web · dark",
+          "caption": "Icon outline · dark · Digital banner · Web",
           "alt": "TIB web banner on Deep Green"
         },
         {
           "type": "figure",
           "id": "banner-light",
-          "src": "assets/apps/ban-light.jpg",
+          "src": "assets/apps/v2/ban-light.jpg",
           "aspect": "1504 / 400",
-          "caption": "Digital banner · Web · light",
+          "caption": "Icon outline · light · Digital banner · Web",
           "alt": "TIB web banner on Craft"
         },
         {
           "type": "image-grid",
           "id": "posters",
-          "columns": 3,
+          "columns": 4,
           "aspect": "352 / 445",
           "items": [
             {
-              "src": "assets/apps/po-1.jpg",
-              "caption": "Poster"
+              "src": "assets/apps/v2/po-1.jpg",
+              "caption": "Trade. Invest. Build. · Poster"
             },
             {
-              "src": "assets/apps/po-2.jpg",
-              "caption": "Poster · Pattern"
+              "src": "assets/apps/v2/po-2.jpg",
+              "caption": "Trade. Invest. Build. · symbol · Poster"
             },
             {
-              "src": "assets/apps/po-4-v2.jpg",
-              "caption": "Poster · Figures"
+              "src": "assets/apps/v2/po-3.jpg",
+              "caption": "Trade Halal · Poster"
+            },
+            {
+              "src": "assets/apps/v2/po-4.jpg",
+              "caption": "78% · 32% · Poster"
             }
           ]
         },
@@ -3307,20 +3377,14 @@
           "aspect": "736 / 920",
           "items": [
             {
-              "src": "assets/apps/po-launch.jpg",
-              "caption": "Poster · Large format, launch"
+              "src": "assets/apps/v2/po-launch.jpg",
+              "caption": "Trade. Invest. Build. · launch · Poster · Large format"
             },
             {
-              "src": "assets/apps/po-rings.jpg",
-              "caption": "Poster · Large format, rings"
+              "src": "assets/apps/v2/po-rings.jpg",
+              "caption": "Trade. Invest. Build. · rings · Poster · Large format"
             }
           ]
-        },
-        {
-          "type": "text",
-          "id": "swag",
-          "heading": "Swag",
-          "body": "Coming soon."
         },
         {
           "type": "table",
