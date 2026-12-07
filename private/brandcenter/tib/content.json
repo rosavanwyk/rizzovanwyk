@@ -3299,8 +3299,8 @@
               "caption": "Gold beat every major index · Instagram · Story"
             },
             {
-              "src": "assets/apps/v2/st-3.jpg",
-              "caption": "Trade. Invest. Build. · light · Instagram · Story"
+              "src": "assets/apps/v2/st-3-tib.jpg",
+              "caption": "The Islamic Brokerage · light · Instagram · Story"
             },
             {
               "src": "assets/apps/v2/st-4.jpg",
@@ -3367,7 +3367,7 @@
         {
           "type": "figure",
           "id": "banner-light",
-          "src": "assets/apps/v2/ban-light.jpg",
+          "src": "assets/apps/v2/ban-light-tib.jpg",
           "aspect": "1504 / 400",
           "caption": "Icon outline · light · Digital banner · Web",
           "alt": "TIB web banner on Craft"
@@ -3407,8 +3407,8 @@
               "caption": "Trade. Invest. Build. · launch · Poster · Large format"
             },
             {
-              "src": "assets/apps/v2/po-rings.jpg",
-              "caption": "Trade. Invest. Build. · rings · Poster · Large format"
+              "src": "assets/apps/v2/po-rings-tib.jpg",
+              "caption": "The Islamic Brokerage · rings · Poster · Large format"
             }
           ]
         },
