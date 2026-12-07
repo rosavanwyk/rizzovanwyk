@@ -13,8 +13,7 @@
       {
         "label": "Resources",
         "area": "resources",
-        "href": "#resources-downloads",
-        "badge": "WIP"
+        "href": "#resources-downloads"
       },
       {
         "label": "Product",
