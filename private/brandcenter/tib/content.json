@@ -131,14 +131,6 @@
     },
     {
       "area": "resources",
-      "section": "Templates",
-      "pages": [
-        "resources/templates"
-      ],
-      "comingSoon": true
-    },
-    {
-      "area": "resources",
       "section": "Downloads",
       "pages": [
         "resources/downloads"
