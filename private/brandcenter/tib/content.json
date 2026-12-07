@@ -3478,37 +3478,26 @@
           "items": [
             {
               "title": "Logos",
-              "body": "The TIB lockup, symbol, full-name and Arabic lockups in Deep Green, Gold and Craft.",
-              "formats": [
-                "SVG",
-                "PDF",
-                "PNG"
-              ],
+              "body": "The TIB lockup, symbol, full-name and Arabic lockups in Deep Green, Gold and Craft. SVG, PDF and PNG.",
+              "formats": [],
               "href": "downloads/TIB-logos.zip"
             },
             {
               "title": "Icons",
-              "body": "The 25 line icons at 48, 24 and 16 px, in Gold, Deep Green and Craft.",
-              "formats": [
-                "SVG",
-                "PNG"
-              ],
+              "body": "The 25 line icons at 48, 24 and 16 px, in Gold, Deep Green and Craft. SVG and PNG.",
+              "formats": [],
               "href": "downloads/TIB-icons.zip"
             },
             {
               "title": "Fonts",
               "body": "Marcellus, Marcellus SC, Readex Pro and Markazi Text, all under the SIL Open Font License.",
-              "formats": [
-                "Google Fonts"
-              ],
+              "formats": [],
               "href": "#typography-typeface"
             },
             {
               "title": "Photography",
               "body": "The TIB photography library. Esraa will link it here.",
-              "formats": [
-                "JPG"
-              ],
+              "formats": [],
               "comingSoon": true
             }
           ]
