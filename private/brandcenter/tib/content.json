@@ -2650,40 +2650,46 @@
           "id": "who-we-photograph",
           "heading": "Who we photograph",
           "body": "TIB serves the whole Gulf: nationals and the many communities who live, work and invest there. Cast across them for campaigns, product, social and internal pieces, with the same light, styling and respect.",
-          "columns": 4,
-          "aspect": "352 / 440",
+          "columns": 2,
+          "aspect": "793 / 490",
           "items": [
             {
-              "src": "assets/v4/cast-gulf-woman.jpg",
-              "caption": "Gulf · woman"
+              "src": "assets/v4/mood/m01.jpg"
             },
             {
-              "placeholder": "Same brief: warm side light, plain background, one person, modest styling.",
-              "caption": "Gulf · man"
+              "src": "assets/v4/mood/m02.jpg"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "who-we-photograph-more",
+          "columns": 4,
+          "aspect": "4 / 5",
+          "items": [
+            {
+              "src": "assets/v4/mood/m03.jpg"
             },
             {
-              "placeholder": "Same brief: warm side light, plain background, one person, modest styling.",
-              "caption": "Levant and Egypt"
+              "src": "assets/v4/mood/m04.jpg"
             },
             {
-              "placeholder": "Same brief: warm side light, plain background, one person, modest styling.",
-              "caption": "South Asia"
+              "src": "assets/v4/mood/m05.jpg"
             },
             {
-              "src": "assets/v4/cast-se-asia.jpg",
-              "caption": "Southeast Asia"
+              "src": "assets/v4/mood/m06.jpg"
             },
             {
-              "src": "assets/v4/cast-east-asia.jpg",
-              "caption": "East Asia"
+              "src": "assets/v4/mood/m07.jpg"
             },
             {
-              "src": "assets/v4/cast-europe.jpg",
-              "caption": "Europe"
+              "src": "assets/v4/mood/m08.jpg"
             },
             {
-              "placeholder": "Same brief: warm side light, plain background, one person, modest styling.",
-              "caption": "Africa"
+              "src": "assets/v4/mood/m09.jpg"
+            },
+            {
+              "src": "assets/v4/mood/m10.jpg"
             }
           ]
         },
