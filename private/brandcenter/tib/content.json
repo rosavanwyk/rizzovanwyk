@@ -2321,16 +2321,17 @@
               "src": "assets/v4/ov-portrait-1.jpg",
               "do": true,
               "caption": "golden light, a contained expression",
-              "position": "50% 30%"
+              "position": "50% 25%"
             },
             {
               "src": "assets/v4/ov-portrait-1.jpg",
               "do": false,
               "caption": "cool, blue light: the same picture reads as stock",
               "tint": "cold",
-              "position": "50% 30%"
+              "position": "50% 25%"
             }
-          ]
+          ],
+          "aspect": "736/520"
         },
         {
           "type": "photo-cards",
@@ -2367,7 +2368,7 @@
         {
           "type": "image-grid",
           "id": "portraiture",
-          "heading": "Portraiture: Quiet conviction",
+          "heading": "Calm, confident, inspired.",
           "body": "Real customers and people like them, photographed as individuals, not as models. A relaxed posture, a gaze that is present, and one warm light that shapes the face.",
           "columns": 2,
           "aspect": "736 / 640",
@@ -3291,16 +3292,16 @@
           "aspect": "352 / 762",
           "items": [
             {
-              "src": "assets/apps/v2/st-1.jpg",
-              "caption": "Trade. Invest. Build. · Instagram · Story"
+              "src": "assets/apps/v2/st-1-tib.jpg",
+              "caption": "The Islamic Brokerage · Instagram · Story"
             },
             {
               "src": "assets/apps/v2/st-2.jpg",
               "caption": "Gold beat every major index · Instagram · Story"
             },
             {
-              "src": "assets/apps/v2/st-3-tib.jpg",
-              "caption": "The Islamic Brokerage · light · Instagram · Story"
+              "src": "assets/apps/v2/st-3.jpg",
+              "caption": "Trade. Invest. Build. · light · Instagram · Story"
             },
             {
               "src": "assets/apps/v2/st-4.jpg",
@@ -3379,8 +3380,8 @@
           "aspect": "352 / 445",
           "items": [
             {
-              "src": "assets/apps/v2/po-1.jpg",
-              "caption": "Trade. Invest. Build. · Poster"
+              "src": "assets/apps/v2/po-1-tib.jpg",
+              "caption": "The Islamic Brokerage · Poster"
             },
             {
               "src": "assets/apps/v2/po-2.jpg",
@@ -3407,8 +3408,8 @@
               "caption": "Trade. Invest. Build. · launch · Poster · Large format"
             },
             {
-              "src": "assets/apps/v2/po-rings-tib.jpg",
-              "caption": "The Islamic Brokerage · rings · Poster · Large format"
+              "src": "assets/apps/v2/po-rings.jpg",
+              "caption": "Trade. Invest. Build. · rings · Poster · Large format"
             }
           ]
         },

@@ -112,7 +112,7 @@
     'do-dont': b => head(b) + `<div class="content cols c2" style="row-gap:48px">${b.items.map(i => {
       const tint = i.tint === 'cold' ? '<div style="position:absolute;inset:0;background:#2D5B9A;mix-blend-mode:color;opacity:.85"></div>' : i.tint === 'flat' ? '<div style="position:absolute;inset:0;background:#000;opacity:.45"></div>' : '';
       const pos = i.logo ? (i.logo.position === 'bottom-left' ? 'left:48px;bottom:48px' : 'left:50%;top:18%;transform:translateX(-50%)') : '';
-      return `<figure><div class="img-tile" style="aspect-ratio:736/${i.logo ? 460 : 300};background-image:url('${esc(i.src)}');background-position:${i.position || 'center'}">${tint}${i.logo ? `<div style="position:absolute;${pos}">${svg('lockup', i.logo.fg, 48)}</div>` : ''}</div>${verdict(i.do, i.caption)}</figure>`;
+      return `<figure><div class="img-tile" style="aspect-ratio:${b.aspect || ('736/' + (i.logo ? 460 : 300))};background-image:url('${esc(i.src)}');background-position:${i.position || 'center'}">${tint}${i.logo ? `<div style="position:absolute;${pos}">${svg('lockup', i.logo.fg, 48)}</div>` : ''}</div>${verdict(i.do, i.caption)}</figure>`;
     }).join('')}</div>`,
 
     'logo-tiles': b => `${head(b)}${b.subheading ? `<h3 class="sub-h">${esc(b.subheading)}</h3>` : ''}<div class="${b.heading || b.body ? 'content ' : ''}cols c${b.columns}">${b.items.map(i => `<div><div class="ltile ${i.bg === '#F2EEE8' ? 'cl' : ''}" style="height:${b.height}px;background:${i.bg}">${i.src ? `<img src="${esc(i.src)}" alt="${esc(i.alt || i.caption || '')}" style="width:100%;height:100%;object-fit:cover">` : svg(i.logo, i.fg, i.logoHeight || b.logoHeight)}</div>${b.verdict ? verdict(false, i.caption) : cap(i.caption)}</div>`).join('')}</div>`,
