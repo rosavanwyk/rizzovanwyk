@@ -217,7 +217,7 @@
     const area = page.area || 'foundations';
     $('#header').innerHTML = `<a class="brand" href="#brand-who-we-are">${svg('symbol', '#A87835', 19)}<span><b>${esc(site.brand)}</b> ${esc(site.name)}</span></a>
       <nav>${site.topNav.map(n => n.comingSoon ? `<span class="soon" aria-disabled="true">${esc(n.label)}<small>Coming soon</small></span>` : `<a href="${esc(n.href)}" class="${n.area === area ? 'on' : ''}">${esc(n.label)}${n.badge ? `<small class="badge">${esc(n.badge)}</small>` : ''}</a>`).join('')}</nav>
-      <div class="lang">${site.languages.map((l, i) => `${i ? '<span>·</span>' : ''}<a href="#" class="${l.lang === 'ar' ? 'ar' : ''}" lang="${l.lang}">${esc(l.label)}</a>`).join('')}</div>`;
+      `;
 
     let lastGroup = null;
     $('#side').innerHTML = `<a class="titular" href="#${H(data.pages[0].slug)}" aria-label="Home: ${esc(data.pages[0].title)}">${esc(site.sidebarTitle)}</a><ul>${data.navigation.filter(s => (s.area || 'foundations') === area).map(s => {
