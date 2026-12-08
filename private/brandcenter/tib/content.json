@@ -88,6 +88,7 @@
       "section": "Logo",
       "pages": [
         "logo/tib-lockup",
+        "logo/brokerage-lockup",
         "logo/symbol"
       ],
       "area": "brand",
@@ -201,7 +202,8 @@
           "type": "statement",
           "id": "line",
           "text": "Trade. Invest. Build.",
-          "caption": "Our line. Use it once per piece, as the sign-off, written exactly like this."
+          "caption": "Our line. Use it once per piece, as the sign-off, written exactly like this.",
+          "tone": "mint"
         },
         {
           "type": "rules",
@@ -228,7 +230,8 @@
           "type": "statement",
           "id": "one-line",
           "text": "Rooted in Islamic principles. Designed for everyone.",
-          "caption": "Who we are, in one line."
+          "caption": "Who we are, in one line.",
+          "tone": "snow"
         },
         {
           "type": "text",
@@ -428,7 +431,8 @@
         {
           "type": "statement",
           "id": "tagline",
-          "text": "Trade. Invest. Build."
+          "text": "Trade. Invest. Build.",
+          "tone": "mint"
         },
         {
           "type": "cards",
@@ -1124,7 +1128,7 @@
       "section": "Color",
       "navLabel": "Color",
       "title": "Color",
-      "lead": "Our palette starts with three signature colours: Deep Green, Night Plum and Gold. Four core neutrals and five families of five even steps extend them, so screens, print and data speak one language.",
+      "lead": "Our palette starts with three signature colours: Deep Green, Night Plum and Gold. Light neutrals and Mint lead day to day, and five families of five even steps extend them, so screens, print and data speak one language.",
       "hero": {
         "type": "image",
         "src": "assets/v3/color--hero.jpg",
@@ -1207,7 +1211,7 @@
           "type": "palette-grid",
           "id": "green-at-the-core",
           "heading": "Core colours and families",
-          "body": "Seven core colours carry the brand: Deep Green, Night Plum and Gold as signatures, Deep Dark for depth, and Sand, Craft and Snow as neutrals. Five families of five steps extend them for interface and print, from 10 (lightest) to 100 (darkest).",
+          "body": "Eight core colours carry the brand: Deep Green, Night Plum and Gold as signatures, Deep Dark for depth, and Sand, Craft, Mint and Snow as light fields and neutrals. Five families of five steps extend them for interface and print, from 10 (lightest) to 100 (darkest).",
           "core": [
             [
               "Deep Green",
@@ -1232,6 +1236,10 @@
             [
               "Craft",
               "#F0EBE3"
+            ],
+            [
+              "Mint",
+              "#C5DACD"
             ],
             [
               "Snow",
@@ -1275,7 +1283,7 @@
               "#1F122F"
             ]
           },
-          "caption": "7 core colours and 5 families × 5 steps. Core colours are the brand; families exist for interface states and print. Chroma stays low at both ends, so no tint turns pastel and no shade turns muddy.",
+          "caption": "8 core colours and 5 families × 5 steps. Mint is Green 10 promoted to a core light field. Core colours are the brand; families exist for interface states and print. Chroma stays low at both ends, so no tint turns pastel and no shade turns muddy.",
           "steps": [
             10,
             30,
@@ -1305,8 +1313,34 @@
           "type": "proportion-bars",
           "id": "color-families",
           "heading": "Colour proportions",
-          "body": "Lead with one dark field and one light mark. Add colours only when a piece needs more layers, and keep the proportions shown here.",
+          "body": "Lead light. Across a feed or a set of pieces, about 70% is Craft, Snow and Mint, 20% is photography and 10% is dark. Single pieces then use one of the combinations below, and add colours only when they need more layers.",
           "bars": [
+            {
+              "name": "Light-led",
+              "caption": "Craft 45% · Snow 15% · Mint 10% · photography 20% · Deep Green 10%",
+              "segments": [
+                [
+                  "#F0EBE3",
+                  45
+                ],
+                [
+                  "#F6F5F3",
+                  15
+                ],
+                [
+                  "#C5DACD",
+                  10
+                ],
+                [
+                  "#A79885",
+                  20
+                ],
+                [
+                  "#021208",
+                  10
+                ]
+              ]
+            },
             {
               "name": "Four-colour",
               "caption": "Deep Green 50% · Craft 25% · Gold 12.5% · Sand 50 at 12.5%",
@@ -1316,7 +1350,7 @@
                   50
                 ],
                 [
-                  "#F2EEE8",
+                  "#F0EBE3",
                   25
                 ],
                 [
@@ -1389,22 +1423,79 @@
             {
               "bg": "#D2C5B5",
               "fg": "#886835",
-              "label": "Gold on Sand · 3.0:1"
+              "label": "Gold on Sand"
             },
             {
               "bg": "#021208",
               "fg": "#3A2B4C",
-              "label": "Plum 70 on Deep Green · 1.5:1"
+              "label": "Plum 70 on Deep Green"
             },
             {
               "bg": "#886835",
               "fg": "#D2C5B5",
-              "label": "Sand on Gold · 3.0:1"
+              "label": "Sand on Gold"
             },
             {
               "bg": "#D2C5B5",
               "fg": "#A79885",
-              "label": "Sand 50 on Sand · 1.7:1"
+              "label": "Sand 50 on Sand"
+            }
+          ],
+          "checksHeading": "Contrast checks",
+          "checks": [
+            {
+              "bg": "#021208",
+              "fg": "#F0EBE3",
+              "label": "Craft on Deep Green · Pass",
+              "ok": true
+            },
+            {
+              "bg": "#021208",
+              "fg": "#C7AA7E",
+              "label": "Gold 30 on Deep Green · Pass",
+              "ok": true
+            },
+            {
+              "bg": "#021208",
+              "fg": "#999187",
+              "label": "Sand on Deep Green · Pass",
+              "ok": true
+            },
+            {
+              "bg": "#C5DACD",
+              "fg": "#021208",
+              "label": "Deep Green on Mint · Pass",
+              "ok": true
+            },
+            {
+              "bg": "#F0EBE3",
+              "fg": "#021208",
+              "label": "Deep Green on Craft · Pass",
+              "ok": true
+            },
+            {
+              "bg": "#F0EBE3",
+              "fg": "#634F2E",
+              "label": "Gold on Craft · Pass",
+              "ok": true
+            },
+            {
+              "bg": "#021208",
+              "fg": "#634F2E",
+              "label": "Gold on Deep Green · Fail",
+              "ok": false
+            },
+            {
+              "bg": "#0F0200",
+              "fg": "#794D36",
+              "label": "Ochre 50 on Deep Dark · Fail",
+              "ok": false
+            },
+            {
+              "bg": "#F0EBE3",
+              "fg": "#999187",
+              "label": "Sand on Craft · Fail",
+              "ok": false
             }
           ]
         },
@@ -1412,23 +1503,27 @@
           "type": "rules",
           "id": "colour-rules",
           "heading": "Colour rules",
-          "body": "One field leads, text reads and Gold is used sparingly. Every piece has one background with a clear role, text that reads without effort, and Gold kept for what matters.",
+          "body": "One field leads, text reads, Gold is used sparingly. Every piece has one background with a clear role, text that reads without effort, and Gold kept for what matters.",
           "items": [
             {
+              "title": "Craft · Clarity",
+              "body": "The default field. Long reads, investing and savings guides, comparisons and light versions of figures. Snow, the coolest white, for product screens and white paper."
+            },
+            {
+              "title": "Mint · Calm",
+              "body": "A quiet tinted field in the feed: halal explainers, tips and simple statements, always with Deep Green text."
+            },
+            {
               "title": "Deep Green · The brand, markets and data",
-              "body": "News, figures, charts, product and institutional pieces. The default field."
+              "body": "News, figures, charts, product and institutional pieces. The default dark field."
             },
             {
               "title": "Deep Dark · Editorial",
-              "body": "Photography covers, campaigns and the manifesto. The third official dark."
+              "body": "Photography covers, campaigns and the manifesto."
             },
             {
               "title": "Night Plum · Reflection",
               "body": "Islamic finance, terms, community questions and section dividers. Never figures, charts or news."
-            },
-            {
-              "title": "Craft · Clarity",
-              "body": "Long reads, investing and savings guides, comparisons and light versions of figures. Snow, the coolest white, for product screens and white paper."
             },
             {
               "title": "Sand · Support",
@@ -1454,19 +1549,19 @@
             },
             {
               "title": "Text that reads",
-              "body": "Craft or Sand 10 on Deep Green, Deep Dark and Night Plum; Deep Green on light fields. At 1080 px: body 32 px minimum, captions and the regulatory line 22 to 24 px. 4.5:1 for text, 3:1 for the symbol and large figures."
+              "body": "Craft or Sand 10 on Deep Green, Deep Dark and Night Plum; Deep Green on Craft, Snow and Mint. At 1080 px: body 32 px minimum, captions and the regulatory line 22 to 24 px. 4.5:1 for text, 3:1 for the symbol and large figures."
             },
             {
               "title": "Families and data",
-              "body": "Dark steps as fields, mid steps as accents, light steps as text on dark. The 10 steps (Green 10, Sand 10, Plum 10) can also lead as a quiet tinted field in the feed, always with Deep Green text. Plum and Green 20 to 30 belong to product only; Ochre to photography and warm details. Charts sit on Deep Green or light, the highlight in Gold 50, the rest in Sand."
+              "body": "Dark steps as fields, mid steps as accents, light steps as text on dark. Mint (Green 10) leads as a tinted field; Sand 10 and Plum 10 can too, always with Deep Green text. Plum and Green 30 belong to product only; Ochre to photography and warm details. Charts sit on Deep Green or light, the highlight in Gold 50, the rest in Sand."
             },
             {
               "title": "Feed rhythm",
-              "body": "Rows one and two are light: two pieces on Craft, Snow or white and one photograph in natural light, moving position each row. Row three is the colour row: one dark anchor in Deep Green, Deep Dark or Night Plum, flanked by a tinted field in a 10 step and a warm photograph. One dark piece per nine, never more than one per row. Publish in sets of three, one full row at a time."
+              "body": "Rows one and two are light: two pieces on Craft, Snow or white and one photograph in natural light, moving position each row. Row three is the colour row: one dark anchor in Deep Green, Deep Dark or Night Plum, flanked by a Mint field and a warm photograph. One dark piece per nine, never more than one per row. Publish in sets of three, one full row at a time."
             },
             {
               "title": "Contrast",
-              "body": "On dark fields, text is Craft, Sand or Gold 20 only; never Gold, Ochre or Sand 40. Deep Green or Gold on light fields. Body text at least 32 px on a 1080 px post and WCAG AA 4.5:1; large headlines at least 3:1. Full ratios in Accessibility."
+              "body": "On dark fields, text is Craft, Sand or Gold 30 only; never Gold, Ochre or Sand 50. Deep Green or Gold on light fields. Body text at least 32 px on a 1080 px post and WCAG AA 4.5:1; large headlines at least 3:1. Full ratios in Accessibility."
             }
           ]
         },
@@ -1487,14 +1582,14 @@
           "type": "gradient",
           "id": "gradients",
           "heading": "Gradients",
-          "body": "One gradient, used as light rather than decoration: soft beams that fade from Night Plum through a plum glow into amber and gold, always at 50% opacity over Night Plum.",
+          "body": "One gradient, used as light rather than decoration: soft beams that fade from a deep night blue through a plum glow into amber and gold, always at 50% opacity over Night Plum.",
           "image": "assets/gradient-example.jpg",
           "caption": "Gradient light over Night Plum, with 1 px lines in Deep Dark and Deep Green",
           "stops": [
             {
               "pos": 0,
               "hex": "#111221",
-              "name": "Night"
+              "name": "Deep night"
             },
             {
               "pos": 50,
@@ -1533,8 +1628,8 @@
           "type": "contrast",
           "id": "accessibility",
           "heading": "Accessibility",
-          "body": "Text needs 4.5:1 against its background; large text, icons and the symbol need 3:1. Because every family shares the same lightness steps, the rule can be read as a step count.",
-          "light": "#F2EEE8",
+          "body": "Text needs 4.5:1 against its background; large text, icons and the symbol need 3:1. Because every family shares the same lightness steps, the rule can be read as a step count. Deep Green on Craft is 16.2:1 and on Mint 13.1:1.",
+          "light": "#F0EBE3",
           "dark": "#021208",
           "blindnessHeading": "Color blindness",
           "blindness": "Never rely on colour alone. Gains and losses always carry a sign and an arrow, and status colours always come with a label.",
@@ -1553,7 +1648,7 @@
           "type": "image-grid",
           "id": "color-in-action",
           "heading": "Color in action",
-          "body": "The same few colours across posters, product and print. Most pieces use two colours; add a third only when the piece needs it.",
+          "body": "The same few colours across posters, product and print. Most pieces use two colours, field and text; Gold is the accent.",
           "columns": 3,
           "items": [
             {
@@ -1607,6 +1702,7 @@
       "title": "TIB lockup",
       "tabs": [
         "logo/tib-lockup",
+        "logo/brokerage-lockup",
         "logo/symbol"
       ],
       "lead": "The lockup joins the scale, whose beam and stand form a T, with the TIB wordmark. It is our signature on everything we make: always the same drawing, the same spacing and one colour.",
@@ -1638,16 +1734,6 @@
               "alt": "The TIB symbol with تِب in Arabic, in Gold on Deep Green"
             }
           ]
-        },
-        {
-          "type": "figure",
-          "id": "secondary-logo",
-          "heading": "Secondary logo",
-          "body": "A lighter partner to the TIB lockup: the symbol with The Islamic Brokerage set in Marcellus SC. It suits calm, editorial pieces and works as a quiet sign-off at the foot of a post.",
-          "src": "assets/v5/sec-examples.jpg",
-          "aspect": "2616 / 1090",
-          "caption": "Deep Dark on Craft · Gold and Sand on Deep Green · As a sign-off on a light post",
-          "alt": "The secondary logo on Craft, on Deep Green and as a sign-off on a post"
         },
         {
           "type": "logo-tiles",
@@ -1933,12 +2019,90 @@
       "area": "brand"
     },
     {
+      "slug": "logo/brokerage-lockup",
+      "section": "Logo",
+      "navLabel": "Brokerage lockup",
+      "title": "Brokerage lockup",
+      "tabs": [
+        "logo/tib-lockup",
+        "logo/brokerage-lockup",
+        "logo/symbol"
+      ],
+      "lead": "A lighter partner to the TIB lockup: the scale with The Islamic Brokerage set in Marcellus SC. It suits calm, light and editorial pieces, and signs off a post without weighing it down.",
+      "hero": {
+        "type": "logo",
+        "bg": "#F0EBE3",
+        "logo": "secondary-lockup",
+        "fg": "#0F0200",
+        "logoHeight": 120
+      },
+      "area": "brand",
+      "blocks": [
+        {
+          "type": "rules",
+          "id": "when-to-use",
+          "heading": "When to use it",
+          "body": "Two lockups, one family. Pick one per piece.",
+          "items": [
+            {
+              "title": "Brokerage lockup",
+              "body": "Light-led social posts and stories, editorial pieces, campaign sign-offs and anywhere the full name helps people who do not know TIB yet."
+            },
+            {
+              "title": "TIB lockup",
+              "body": "The app, product screens, institutional and regulatory pieces, and small sizes where the full name would not read."
+            },
+            {
+              "title": "Never both",
+              "body": "Use one lockup per piece. Never set the name again in another typeface or rearrange the symbol and the name."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "in-use",
+          "heading": "In use",
+          "body": "Deep Dark on Craft, Gold or Sand on Deep Green, and as a quiet sign-off at the foot of a light post.",
+          "src": "assets/v5/sec-examples.jpg",
+          "aspect": "2616 / 1090",
+          "caption": "Deep Dark on Craft · Gold and Sand on Deep Green · As a sign-off on a light post",
+          "alt": "The secondary logo on Craft, on Deep Green and as a sign-off on a post"
+        },
+        {
+          "type": "rules",
+          "id": "colour",
+          "heading": "Colour",
+          "items": [
+            {
+              "title": "On light fields",
+              "body": "Deep Dark on Craft, Snow or Mint. This is the default."
+            },
+            {
+              "title": "On dark fields",
+              "body": "Craft, Sand or Gold on Deep Green, Deep Dark or Night Plum."
+            },
+            {
+              "title": "On photography",
+              "body": "Craft on a calm, darker part of the image; Deep Dark on light, creamy areas. Keep it clear of faces."
+            }
+          ]
+        },
+        {
+          "type": "resources",
+          "id": "resources",
+          "heading": "Files",
+          "body": "The Brokerage lockup in SVG, PDF and PNG, in Deep Green, Gold and Craft, is in the logo pack. Download it from Resources → Downloads."
+        }
+      ]
+    },
+    {
       "slug": "logo/symbol",
       "section": "Logo",
       "navLabel": "Symbol",
       "title": "Symbol",
       "tabs": [
         "logo/tib-lockup",
+        "logo/brokerage-lockup",
         "logo/symbol"
       ],
       "lead": "The scale is our shortest signature. Its beam and stand form a T for TIB, and the scale stands for justice and fairness: balance in every exchange. Use it alone when the brand is already clear.",
@@ -2346,6 +2510,80 @@
             }
           ],
           "aspect": "736/520"
+        },
+        {
+          "type": "image-grid",
+          "id": "tonal-moodboard",
+          "heading": "Tonal moodboard",
+          "body": "The tone to aim for: natural, warm light, creams and soft neutrals, and calm, contained expressions. Use it to brief photographers and to check a selection before it goes out.",
+          "columns": 3,
+          "aspect": "4 / 5",
+          "items": [
+            {
+              "src": "assets/v5/mood-light/l01.jpg"
+            },
+            {
+              "src": "assets/v5/mood-light/l02.jpg"
+            },
+            {
+              "src": "assets/v5/mood-light/l03.jpg"
+            },
+            {
+              "src": "assets/v5/mood-light/l04.jpg"
+            },
+            {
+              "src": "assets/v5/mood-light/l05.jpg"
+            },
+            {
+              "src": "assets/v5/mood-light/l06.jpg"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "tonal-moodboard-2",
+          "columns": 2,
+          "aspect": "793 / 490",
+          "items": [
+            {
+              "src": "assets/v5/mood/m01.jpg"
+            },
+            {
+              "src": "assets/v5/mood/m02.jpg"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "tonal-moodboard-3",
+          "columns": 4,
+          "aspect": "4 / 5",
+          "items": [
+            {
+              "src": "assets/v5/mood/m03.jpg"
+            },
+            {
+              "src": "assets/v5/mood/m04.jpg"
+            },
+            {
+              "src": "assets/v5/mood/m05.jpg"
+            },
+            {
+              "src": "assets/v5/mood/m06.jpg"
+            },
+            {
+              "src": "assets/v5/mood/m07.jpg"
+            },
+            {
+              "src": "assets/v5/mood/m08.jpg"
+            },
+            {
+              "src": "assets/v5/mood/m09.jpg"
+            },
+            {
+              "src": "assets/v5/mood/m10.jpg"
+            }
+          ]
         },
         {
           "type": "photo-cards",
