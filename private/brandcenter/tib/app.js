@@ -37,6 +37,7 @@
   // ---------- blocks
   const head = b => `${b.heading ? `<h2 id="${b.id}">${esc(b.heading)}</h2>` : (b.id ? `<span id="${b.id}"></span>` : '')}${b.body ? b.body.split('\n\n').map(p => `<p class="body">${txt(p)}</p>`).join('') : ''}`;
   const cap = (s, cls = '') => s ? `<p class="cap ${cls}">${txt(s)}</p>` : '';
+  const copyBtn = h => `<button type="button" class="hex-copy" data-copy="${esc(h)}" aria-label="Copy ${esc(h)}">${esc(h)}</button>`;
   const verdict = (ok, label) => `<div class="verdict ${ok ? 'do' : 'dont'}"></div><p class="cap">${ok ? 'Do' : 'Don’t'} · ${esc(label)}</p>`;
 
   const B = {
@@ -77,6 +78,63 @@
     'spec-tables': (b, ctx) => {
       const fam = ctx.families || {};
       return head(b) + `<div class="content cols c2">${b.families.map(n => `<table><tr><th></th><th>Name</th><th>HEX</th><th>RGB</th><th>CMYK</th></tr>${(fam[n] || []).map((h, i) => `<tr><td style="width:64px"><span class="sw lg" style="background:${h}"></span></td><td>${n} ${ctx.steps[i]}</td><td>${h}</td><td>${rgb(h).join(' ')}</td><td>${cmyk(h)}</td></tr>`).join('')}</table>`).join('')}</div>${cap(b.caption)}`;
+    },
+
+    // ---------- Color page (rebuilt)
+    'color-hierarchy': b => {
+      const sw = (i, cls) => `<div class="ch-sw ${cls}" style="background:${i.hex};color:${ink(i.hex)}"><span class="ch-n">${esc(i.name)}</span>${copyBtn(i.hex)}</div>`;
+      const row = (items, cls) => `<div class="ch-strip ${cls}">${items.map(i => `<div class="ch-item" style="flex:${i.weight || 1}">${sw(i, cls)}<p class="ch-role">${esc(i.role)}</p><p class="t2">${esc(i.use)}</p></div>`).join('')}</div>`;
+      const p = b.primary, x = b.extended;
+      return head(b) + `<div class="content ch">
+        <div class="ch-primary" style="background:${p.hex};color:${ink(p.hex)}"><span class="ch-tag">${esc(p.tag)}</span><span class="ch-big">${esc(p.name)}</span>${copyBtn(p.hex)}${svg('symbol', '#886835', 72, 'position:absolute;right:48px;bottom:48px')}</div>
+        <div class="grid ch-pnote"><p class="ch-role" style="grid-column:1/span 5">${esc(p.role)}</p><p class="t2" style="grid-column:7/span 9">${esc(p.use)}</p></div>
+        ${b.groups.map(g => `<h3 class="sub-h">${esc(g.heading)}</h3><p class="body">${esc(g.body)}</p>${row(g.items, g.size || '')}`).join('')}
+        <h3 class="sub-h">${esc(x.heading)}</h3><p class="body">${esc(x.body)}</p>
+        <div class="ch-fams">${Object.entries(x.families).map(([n, a]) => `<div><div class="ch-fam">${a.map(h => `<i style="background:${h}"></i>`).join('')}</div><p class="cap">${esc(n)} 10–100</p></div>`).join('')}</div>
+        <p style="margin-top:24px"><a class="ch-link" href="#" data-s="${esc(x.linkTo)}">${esc(x.link)}  ↓</a></p></div>`;
+    },
+
+    'color-combos': b => head(b) + `<div class="content combos">${b.items.map(i => {
+      const r = ratio(i.bg, i.fg), ar = i.accent ? ratio(i.bg, i.accent) : 0;
+      const labelColor = ar >= 4.5 ? i.accent : i.fg;
+      return `<figure class="combo"><div class="mini" style="background:${i.bg};color:${i.fg}">
+        ${i.symbol ? `<span class="m-sym">${svg('symbol', i.symbolColor || i.accent || i.fg, 26)}</span>` : '<span class="m-sym"></span>'}
+        <div class="m-body">${i.figure ? `<div class="m-fig" style="color:${i.accent}">${esc(i.figure)}</div>` : ''}<p class="m-title ${i.figure ? 'small' : ''}">${esc(i.title)}</p></div>
+        ${i.label ? `<p class="m-label" style="color:${labelColor}">${esc(i.label)}</p>` : '<span></span>'}
+      </div><figcaption><h3>${esc(i.name)}</h3><dl class="m-spec">
+        <div><dt>Background</dt><dd><i style="background:${i.bg}"></i>${esc(i.bgName)}</dd></div>
+        <div><dt>Text</dt><dd><i style="background:${i.fg}"></i>${esc(i.fgName)} · ${r.toFixed(1)}:1</dd></div>
+        ${i.accent ? `<div><dt>Accent</dt><dd><i style="background:${i.accent}"></i>${esc(i.accentName)} · ${ar.toFixed(1)}:1</dd></div>` : ''}
+      </dl></figcaption></figure>`;
+    }).join('')}</div>${cap(b.caption, 'mt')}`,
+
+    principles: b => {
+      const demo = {
+        light: `<div class="pd" style="display:flex"><i style="flex:3;background:#F0EBE3"></i><i style="flex:2;background:#F6F5F3"></i><i style="flex:1.4;background:#C5DACD"></i></div>`,
+        anchor: `<div class="pd" style="background:#021208;display:flex;align-items:center;justify-content:center">${svg('lockup', '#F0EBE3', 44)}</div>`,
+        restraint: `<div class="pd pd-type" style="background:#C5DACD;color:#021208"><span>Trade. Invest. Build.</span></div>`,
+        gold: `<div class="pd pd-type" style="background:#021208;color:#F0EBE3"><span class="pd-fig" style="color:#C7AA7E">0%</span><span class="pd-sm">commission on US stock and ETF trades</span></div>`,
+        clarity: `<div class="pd" style="display:flex"><div class="pd-aa" style="background:#F0EBE3;color:#021208">Aa<small>16.2:1 · Pass</small></div><div class="pd-aa" style="background:#F0EBE3;color:#999187">Aa<small style="color:#021208">2.6:1 · Fail</small></div></div>`
+      };
+      return head(b) + `<div class="content principles">${b.items.map((i, n) => `<div>${demo[i.demo] || ''}<div class="rule" style="margin-top:20px"><h3>0${n + 1}  ${esc(i.title)}</h3><p>${esc(i.body)}</p></div></div>`).join('')}</div>`;
+    },
+
+    balance: b => head(b) + `<div class="content bal">${b.segments.map(s => `<div style="flex:${s.weight}"><div class="bal-bar" style="${s.image ? `background:url('${esc(s.image)}') center/cover` : ''}">${(s.parts || []).map(h => `<i style="background:${h}"></i>`).join('')}</div><p class="bal-n">${esc(s.value)}</p><p class="ch-role">${esc(s.label)}</p><p class="t2">${esc(s.body)}</p></div>`).join('')}</div>${cap(b.caption, 'mt')}`,
+
+    a11y: b => {
+      const grade = r => r >= 4.5 ? ['Text', 'Normal text', 'g-text'] : r >= 3 ? ['Large', 'Large text only', 'g-large'] : ['Deco', 'Decorative only', 'g-deco'];
+      return head(b) + `<div class="content"><ul class="a11y-key">${[['g-text', 'Normal text', '4.5:1 or more'], ['g-large', 'Large text only', '3:1 to 4.5:1 · 24 px and up, or 19 px bold; also icons and the symbol'], ['g-deco', 'Decorative only', 'below 3:1 · never for text or meaning']].map(([c, t, d]) => `<li><span class="gb ${c}">${t}</span><span class="t2">${d}</span></li>`).join('')}</ul>
+        <div class="a11y">${b.groups.map(g => `<div><h3>On ${esc(g.name)}</h3><table>${g.rows.map(([n, h]) => { const r = ratio(g.bg, h), [, t, c] = grade(r); return `<tr><td><span class="aa" style="background:${g.bg};color:${h}">Aa</span></td><td>${esc(n)}</td><td class="t2">${r.toFixed(1)}:1</td><td><span class="gb ${c}">${t}</span></td></tr>`; }).join('')}</table></div>`).join('')}</div>
+        <h3 class="sub-h">${esc(b.blindnessHeading)}</h3><p class="body">${esc(b.blindness)}</p><div class="chips" style="margin-top:24px">${b.chips.map(c => `<span class="chip" style="background:#021208;color:${c.color};padding:8px 16px;border-radius:12px">${esc(c.text)}</span>`).join(' ')}</div></div>`;
+    },
+
+    'color-specs': b => {
+      const t = rows => `<table class="specs"><tr><th></th><th>Name</th><th>HEX</th><th>RGB</th><th>CMYK*</th>${rows.some(r => r[2]) ? '<th>Use</th>' : ''}</tr>${rows.map(([n, h, u]) => `<tr><td style="width:56px"><span class="sw lg" style="background:${h}"></span></td><td>${esc(n)}</td><td>${copyBtn(h)}</td><td class="t2">${rgb(h).join(' ')}</td><td class="t2">${cmyk(h)}</td>${u !== undefined ? `<td class="t2">${esc(u || '')}</td>` : ''}</tr>`).join('')}</table>`;
+      const steps = b.steps;
+      return head(b) + `<div class="content specs-wrap">
+        <h3 class="sub-h" style="margin-top:0">${esc(b.brandHeading)}</h3>${t(b.brand)}
+        ${b.sections.map(s => `<details class="disc"><summary><span>${esc(s.heading)}</span><span class="t2">${esc(s.summary)}</span></summary>${s.body ? `<p class="body" style="margin:16px 0 24px">${esc(s.body)}</p>` : ''}${s.families ? `<div class="cols c2">${Object.entries(s.families).map(([n, a]) => t(a.map((h, i) => [`${n} ${steps[i]}`, h]))).join('')}</div>` : t(s.rows)}</details>`).join('')}
+        ${cap(b.caption, 'mt')}<p class="t2" style="margin-top:16px">${esc(b.resources)}</p></div>`;
     },
 
     'proportion-bars': b => head(b) + `<div class="content">${b.bars.map(r => `<div class="bar-row"><div class="meta"><h3>${esc(r.name)}</h3><span class="cap">${esc(r.caption)}</span></div><div class="bar">${r.segments.map(([h, w]) => `<div style="flex:${w};background:${h};"></div>`).join('')}</div></div>`).join('')}</div>
@@ -211,7 +269,7 @@
     const seq = data.navigation.filter(n => (n.area || 'foundations') === (page.area || 'foundations') && !n.comingSoon).flatMap(n => n.pages).map(sl => pages.find(p => p.slug === sl)).filter(Boolean);
     const idx = seq.indexOf(page), prev = idx > 0 ? seq[idx - 1] : null, next = idx >= 0 && idx < seq.length - 1 ? seq[idx + 1] : null;
     const bySlug = s => pages.find(p => p.slug === s);
-    const pgb = pages.find(p => p.slug === 'color')?.blocks.find(b => b.type === 'palette-grid') || {}; const ctx = { families: pgb.families, steps: pgb.steps || [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] };
+    const pgb = pages.find(p => p.slug === 'color')?.blocks.find(b => b.families && !Array.isArray(b.families)) || pages.find(p => p.slug === 'color')?.blocks.flatMap(b => b.sections || []).find(x => x.families) || {}; const ctx = { families: pgb.families, steps: pgb.steps || [10, 20, 30, 40, 50, 60, 70, 80, 90, 100] };
     const site = data.site;
 
     const area = page.area || 'foundations';
@@ -290,6 +348,12 @@
   document.addEventListener('click', e => {
     const a = e.target.closest('a[data-s]'); if (!a) return;
     e.preventDefault(); document.getElementById(a.dataset.s)?.scrollIntoView({ behavior: 'smooth' });
+  });
+  document.addEventListener('click', async e => {
+    const c = e.target.closest('.hex-copy'); if (!c) return;
+    e.preventDefault(); e.stopPropagation();
+    try { await navigator.clipboard.writeText(c.dataset.copy); } catch (err) { const ta = document.createElement('textarea'); ta.value = c.dataset.copy; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (x) { /* ignore */ } ta.remove(); }
+    const was = c.textContent; c.textContent = 'Copied'; c.classList.add('done'); setTimeout(() => { c.textContent = was; c.classList.remove('done'); }, 1200);
   });
   async function load() {
     const url = window.TIB_CONTENT_URL || 'content.json';

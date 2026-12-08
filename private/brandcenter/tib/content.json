@@ -1128,453 +1128,380 @@
       "section": "Color",
       "navLabel": "Color",
       "title": "Color",
-      "lead": "Our palette starts with three signature colours: Deep Green, Night Plum and Gold. Light neutrals and Mint lead day to day, and five families of five even steps extend them, so screens, print and data speak one language.",
+      "lead": "Deep Green is our signature. Everyday work is light, warm and editorial, and richer colors add depth and emphasis when a piece needs them.",
       "hero": {
         "type": "image",
-        "src": "assets/v3/color--hero.jpg",
-        "alt": "Mosaic of the TIB palette around the symbol"
+        "src": "assets/v6/color-hero.jpg",
+        "alt": "The TIB palette in proportion: Deep Green with the symbol, then Mint, Craft, Snow and Sand"
       },
       "blocks": [
         {
-          "type": "theory",
-          "id": "why-these-colours",
-          "heading": "Why these colours",
-          "body": "Each colour has a job: green for growth and stability, plum for discretion, gold for value, and warm neutrals for people and calm. Together they read as calm and premium, never bright fintech.",
-          "items": [
-            {
-              "image": "assets/v3/color--theory-green.jpg",
-              "title": "Deep Green",
-              "chips": [
-                {
-                  "hex": "#021208",
-                  "label": "Deep Green"
-                }
-              ],
-              "body": "Green is the colour most associated with Islam and with the gardens of paradise; in finance it stands for growth and stability. Taken almost to black, it loses any fintech brightness and reads as depth, discretion and permanence. It is home: the background of the app and the field behind the symbol."
-            },
-            {
-              "image": "assets/v3/color--theory-plum.jpg",
-              "title": "Night Plum",
-              "chips": [
-                {
-                  "hex": "#170D23",
-                  "label": "Night Plum"
-                },
-                {
-                  "hex": "#3A2B4C",
-                  "label": "Plum 70"
-                }
-              ],
-              "body": "Our plum is almost night, warm rather than cold. It brings intimacy and a quiet premium, and lets the brand change mood without leaving the dark."
-            },
-            {
-              "image": "assets/v3/color--theory-gold.jpg",
-              "title": "Gold and Ochre",
-              "chips": [
-                {
-                  "hex": "#634F2E",
-                  "label": "Gold"
-                },
-                {
-                  "hex": "#794D36",
-                  "label": "Ochre 50"
-                }
-              ],
-              "body": "Gold and ochre recall coins, dinars and the metals money has always trusted. We use them sparingly, in the symbol and in fine lines, so they keep their value. As a field, ochre becomes earth and craft: solid, honest, made by hand."
-            },
-            {
-              "image": "assets/v3/color--theory-earths.jpg",
-              "title": "Warm earths and a cool green",
-              "chips": [
-                {
-                  "hex": "#999187",
-                  "label": "Sand"
-                },
-                {
-                  "hex": "#673B24",
-                  "label": "Ochre 70"
-                },
-                {
-                  "hex": "#886835",
-                  "label": "Gold 50"
-                },
-                {
-                  "hex": "#447558",
-                  "label": "Green 50"
-                }
-              ],
-              "body": "Sand, ochre and gold come from our photography: desert, wood, leather and skin in late light. They make the brand human and close. A pale green is the one cool note: calm and clarity, used to rest the eye."
-            }
-          ]
+          "type": "text",
+          "id": "color-philosophy",
+          "heading": "Color philosophy",
+          "body": "An oasis at dusk: a green so deep it reads as permanence, warm light neutrals, and the plum, gold and earth tones of late light. Private and premium, never bright fintech.\n\nGreen speaks of Islam and growth; gold and ochre of the metals money has always trusted. The neutrals come from our photography: desert, wood and skin in natural light."
         },
         {
-          "type": "palette-grid",
-          "id": "green-at-the-core",
-          "heading": "Core colours and families",
-          "body": "Eight core colours carry the brand: Deep Green, Night Plum and Gold as signatures, Deep Dark for depth, and Sand, Craft, Mint and Snow as light fields and neutrals. Five families of five steps extend them for interface and print, from 10 (lightest) to 100 (darkest).",
-          "core": [
-            [
-              "Deep Green",
-              "#021208"
-            ],
-            [
-              "Night Plum",
-              "#170D23"
-            ],
-            [
-              "Gold",
-              "#634F2E"
-            ],
-            [
-              "Deep Dark",
-              "#0F0200"
-            ],
-            [
-              "Sand",
-              "#999187"
-            ],
-            [
-              "Craft",
-              "#F0EBE3"
-            ],
-            [
-              "Mint",
-              "#C5DACD"
-            ],
-            [
-              "Snow",
-              "#F6F5F3"
-            ]
-          ],
-          "families": {
-            "Green": [
-              "#C5DACD",
-              "#93B3A0",
-              "#447558",
-              "#122B1C",
-              "#031C0D"
-            ],
-            "Sand": [
-              "#E6E2DC",
-              "#D2C5B5",
-              "#A79885",
-              "#78654D",
-              "#332718"
-            ],
-            "Gold": [
-              "#EBDCC7",
-              "#C7AA7E",
-              "#886835",
-              "#7F5E27",
-              "#251700"
-            ],
-            "Ochre": [
-              "#CAAC9D",
-              "#A07863",
-              "#794D36",
-              "#673B24",
-              "#452311"
-            ],
-            "Plum": [
-              "#D8CEE4",
-              "#C1B3D3",
-              "#8977A0",
-              "#3A2B4C",
-              "#1F122F"
-            ]
+          "type": "color-hierarchy",
+          "id": "color-hierarchy",
+          "heading": "Color hierarchy",
+          "body": "One primary color, an everyday palette and a set of accents. Importance is not the same as how often a color fills a background.",
+          "primary": {
+            "tag": "Primary brand color",
+            "name": "Deep Green",
+            "hex": "#021208",
+            "role": "The anchor of the identity.",
+            "use": "Our logo, typography and signature backgrounds. It leads where recognition matters most, without filling every piece."
           },
-          "caption": "8 core colours and 5 families × 5 steps. Mint is Green 10 promoted to a core light field. Core colours are the brand; families exist for interface states and print. Chroma stays low at both ends, so no tint turns pastel and no shade turns muddy.",
-          "steps": [
-            10,
-            30,
-            50,
-            70,
-            100
+          "groups": [
+            {
+              "heading": "Everyday palette",
+              "body": "Light, warm and approachable. Start most work here.",
+              "items": [
+                {
+                  "name": "Craft",
+                  "hex": "#F0EBE3",
+                  "role": "Default background",
+                  "use": "Warm and editorial. This page sits on Craft.",
+                  "weight": 1.3
+                },
+                {
+                  "name": "Snow",
+                  "hex": "#F6F5F3",
+                  "role": "Clean background",
+                  "use": "Crisp, for product, data and white paper."
+                },
+                {
+                  "name": "Mint",
+                  "hex": "#C5DACD",
+                  "role": "Soft color background",
+                  "use": "Green 10 as a field, always with Deep Green text."
+                },
+                {
+                  "name": "Sand",
+                  "hex": "#999187",
+                  "role": "Supporting neutral",
+                  "use": "Cards, frames and quiet fields; secondary text on dark."
+                }
+              ]
+            },
+            {
+              "heading": "Secondary and accent palette",
+              "body": "Depth, richness and emphasis, for when a piece needs it.",
+              "size": "short",
+              "items": [
+                {
+                  "name": "Night Plum",
+                  "hex": "#170D23",
+                  "role": "Rich editorial background",
+                  "use": "Reflective, editorial and campaign moments."
+                },
+                {
+                  "name": "Deep Dark",
+                  "hex": "#0F0200",
+                  "role": "Photography and editorial dark",
+                  "use": "Covers and photo-led pieces."
+                },
+                {
+                  "name": "Gold",
+                  "hex": "#634F2E",
+                  "role": "Accent",
+                  "use": "Figures, the symbol and fine lines. Gold 30 for text on dark."
+                },
+                {
+                  "name": "Ochre",
+                  "hex": "#794D36",
+                  "role": "Warm accent",
+                  "use": "Earthy fields and warm details."
+                }
+              ]
+            }
           ],
-          "headers": {
-            "Plum": "Night Plum"
+          "extended": {
+            "heading": "Extended palette",
+            "body": "Five tonal families, 10 to 100, for interfaces, charts and print. Supporting colors, not extra brand colors.",
+            "families": {
+              "Green": [
+                "#C5DACD",
+                "#93B3A0",
+                "#447558",
+                "#122B1C",
+                "#031C0D"
+              ],
+              "Sand": [
+                "#E6E2DC",
+                "#D2C5B5",
+                "#A79885",
+                "#78654D",
+                "#332718"
+              ],
+              "Gold": [
+                "#EBDCC7",
+                "#C7AA7E",
+                "#886835",
+                "#7F5E27",
+                "#251700"
+              ],
+              "Ochre": [
+                "#CAAC9D",
+                "#A07863",
+                "#794D36",
+                "#673B24",
+                "#452311"
+              ],
+              "Plum": [
+                "#D8CEE4",
+                "#C1B3D3",
+                "#8977A0",
+                "#3A2B4C",
+                "#1F122F"
+              ]
+            },
+            "link": "Full values in Specifications",
+            "linkTo": "specifications"
           }
         },
         {
-          "type": "spec-tables",
-          "id": "specifications",
-          "heading": "Specifications",
-          "body": "Use HEX and RGB on screen and CMYK for four-colour print. Match Gold with a metallic foil when the job allows it.",
-          "families": [
-            "Green",
-            "Sand",
-            "Gold",
-            "Ochre",
-            "Plum"
-          ],
-          "caption": "CMYK values are conversions for uncoated stock; proof Gold, Ochre and Night Plum before every print run."
-        },
-        {
-          "type": "proportion-bars",
-          "id": "color-families",
-          "heading": "Colour proportions",
-          "body": "Lead light. Across a feed or a set of pieces, about 70% is Craft, Snow and Mint, 20% is photography and 10% is dark. Single pieces then use one of the combinations below, and add colours only when they need more layers.",
-          "bars": [
+          "type": "color-combos",
+          "id": "color-combinations",
+          "heading": "Color combinations",
+          "body": "Eight starting points, not templates: one background, one text color and an optional accent.",
+          "caption": "Ratios calculated from the HEX values. On dark, Gold text is Gold 30 and the symbol Gold 50.",
+          "items": [
             {
-              "name": "Light-led",
-              "caption": "Craft 45% · Snow 15% · Mint 10% · photography 20% · Deep Green 10%",
-              "segments": [
-                [
-                  "#F0EBE3",
-                  45
-                ],
-                [
-                  "#F6F5F3",
-                  15
-                ],
-                [
-                  "#C5DACD",
-                  10
-                ],
-                [
-                  "#A79885",
-                  20
-                ],
-                [
-                  "#021208",
-                  10
-                ]
-              ]
+              "name": "Everyday light",
+              "bg": "#F0EBE3",
+              "bgName": "Craft",
+              "fg": "#021208",
+              "fgName": "Deep Green",
+              "accent": "#634F2E",
+              "accentName": "Gold",
+              "symbol": true,
+              "title": "How do I start investing in the UAE?",
+              "label": "A two-minute guide"
             },
             {
-              "name": "Four-colour",
-              "caption": "Deep Green 50% · Craft 25% · Gold 12.5% · Sand 50 at 12.5%",
-              "segments": [
-                [
-                  "#021208",
-                  50
-                ],
-                [
-                  "#F0EBE3",
-                  25
-                ],
-                [
-                  "#886835",
-                  12.5
-                ],
-                [
-                  "#A79885",
-                  12.5
-                ]
-              ]
+              "name": "Clean and neutral",
+              "bg": "#F6F5F3",
+              "bgName": "Snow",
+              "fg": "#021208",
+              "fgName": "Deep Green",
+              "accent": "#634F2E",
+              "accentName": "Gold",
+              "symbol": true,
+              "title": "Rooted in Islamic principles. Designed for everyone.",
+              "label": "Who we are"
             },
             {
-              "name": "Three-colour",
-              "caption": "Night Plum 50% · Gold 25% · Sand 25%",
-              "segments": [
-                [
-                  "#170D23",
-                  50
-                ],
-                [
-                  "#886835",
-                  25
-                ],
-                [
-                  "#D2C5B5",
-                  25
-                ]
-              ]
-            },
-            {
-              "name": "Two-colour",
-              "caption": "Deep Green 75% · Sand 25%",
-              "segments": [
-                [
-                  "#021208",
-                  75
-                ],
-                [
-                  "#D2C5B5",
-                  25
-                ]
-              ]
-            },
-            {
-              "name": "One-colour",
-              "caption": "Green 100 · 70 · 50 · 30, tone on tone",
-              "segments": [
-                [
-                  "#031C0D",
-                  25
-                ],
-                [
-                  "#122B1C",
-                  25
-                ],
-                [
-                  "#447558",
-                  25
-                ],
-                [
-                  "#93B3A0",
-                  25
-                ]
-              ]
-            }
-          ],
-          "avoidHeading": "Combinations to avoid",
-          "avoid": [
-            {
-              "bg": "#D2C5B5",
-              "fg": "#886835",
-              "label": "Gold on Sand"
-            },
-            {
-              "bg": "#021208",
-              "fg": "#3A2B4C",
-              "label": "Plum 70 on Deep Green"
-            },
-            {
-              "bg": "#886835",
-              "fg": "#D2C5B5",
-              "label": "Sand on Gold"
-            },
-            {
-              "bg": "#D2C5B5",
-              "fg": "#A79885",
-              "label": "Sand 50 on Sand"
-            }
-          ],
-          "checksHeading": "Contrast checks",
-          "checks": [
-            {
-              "bg": "#021208",
-              "fg": "#F0EBE3",
-              "label": "Craft on Deep Green · Pass",
-              "ok": true
-            },
-            {
-              "bg": "#021208",
-              "fg": "#C7AA7E",
-              "label": "Gold 30 on Deep Green · Pass",
-              "ok": true
-            },
-            {
-              "bg": "#021208",
-              "fg": "#999187",
-              "label": "Sand on Deep Green · Pass",
-              "ok": true
-            },
-            {
+              "name": "Soft color",
               "bg": "#C5DACD",
+              "bgName": "Mint",
               "fg": "#021208",
-              "label": "Deep Green on Mint · Pass",
-              "ok": true
+              "fgName": "Deep Green",
+              "accent": "#634F2E",
+              "accentName": "Gold",
+              "symbol": true,
+              "title": "Trade. Invest. Build."
             },
             {
-              "bg": "#F0EBE3",
-              "fg": "#021208",
-              "label": "Deep Green on Craft · Pass",
-              "ok": true
-            },
-            {
-              "bg": "#F0EBE3",
-              "fg": "#634F2E",
-              "label": "Gold on Craft · Pass",
-              "ok": true
-            },
-            {
+              "name": "Signature Deep Green",
               "bg": "#021208",
-              "fg": "#634F2E",
-              "label": "Gold on Deep Green · Fail",
-              "ok": false
+              "bgName": "Deep Green",
+              "fg": "#F0EBE3",
+              "fgName": "Craft",
+              "accent": "#C7AA7E",
+              "accentName": "Gold 30",
+              "symbolColor": "#886835",
+              "symbol": true,
+              "figure": "0%",
+              "title": "commission on US stock and ETF trades"
             },
             {
+              "name": "Rich editorial",
+              "bg": "#170D23",
+              "bgName": "Night Plum",
+              "fg": "#F0EBE3",
+              "fgName": "Craft",
+              "accent": "#C7AA7E",
+              "accentName": "Gold 30",
+              "symbolColor": "#886835",
+              "symbol": true,
+              "title": "Shariah through proof, not decoration."
+            },
+            {
+              "name": "Photography-led dark",
               "bg": "#0F0200",
-              "fg": "#794D36",
-              "label": "Ochre 50 on Deep Dark · Fail",
-              "ok": false
+              "bgName": "Deep Dark",
+              "fg": "#F0EBE3",
+              "fgName": "Craft",
+              "accent": "#C7AA7E",
+              "accentName": "Gold 30",
+              "symbolColor": "#886835",
+              "symbol": true,
+              "title": "The Islamic Brokerage",
+              "label": "Trade. Invest. Build."
             },
             {
-              "bg": "#F0EBE3",
-              "fg": "#999187",
-              "label": "Sand on Craft · Fail",
-              "ok": false
+              "name": "Warm and earthy",
+              "bg": "#673B24",
+              "bgName": "Ochre 70",
+              "fg": "#F0EBE3",
+              "fgName": "Craft",
+              "accent": "#EBDCC7",
+              "accentName": "Gold 10",
+              "symbol": true,
+              "title": "Trade Halal"
+            },
+            {
+              "name": "Quiet neutral",
+              "bg": "#999187",
+              "bgName": "Sand",
+              "fg": "#021208",
+              "fgName": "Deep Green",
+              "accent": "#170D23",
+              "accentName": "Night Plum",
+              "symbol": true,
+              "title": "Build wealth in line with faith."
             }
           ]
         },
         {
-          "type": "rules",
-          "id": "colour-rules",
-          "heading": "Colour rules",
-          "body": "One field leads, text reads, Gold is used sparingly. Every piece has one background with a clear role, text that reads without effort, and Gold kept for what matters.",
+          "type": "principles",
+          "id": "working-with-color",
+          "heading": "Working with color",
           "items": [
             {
-              "title": "Craft · Clarity",
-              "body": "The default field. Long reads, investing and savings guides, comparisons and light versions of figures. Snow, the coolest white, for product screens and white paper."
+              "demo": "light",
+              "title": "Lead with light.",
+              "body": "Craft, Snow and Mint create an open, calm and approachable brand experience. Use them as the starting point for everyday communications."
             },
             {
-              "title": "Mint · Calm",
-              "body": "A quiet tinted field in the feed: halal explainers, tips and simple statements, always with Deep Green text."
+              "demo": "anchor",
+              "title": "Anchor the brand in Deep Green.",
+              "body": "Deep Green is our defining brand color. Use it for typography, signature backgrounds and moments where brand recognition matters most."
             },
             {
-              "title": "Deep Green · The brand, markets and data",
-              "body": "News, figures, charts, product and institutional pieces. The default dark field."
+              "demo": "restraint",
+              "title": "Use color with restraint.",
+              "body": "Choose one dominant background and a contrasting text color. Introduce secondary colors only when they serve a clear purpose."
             },
             {
-              "title": "Deep Dark · Editorial",
-              "body": "Photography covers, campaigns and the manifesto."
+              "demo": "gold",
+              "title": "Make Gold meaningful.",
+              "body": "Use Gold selectively for important details, figures and graphic elements. Choose the tone for the background: Gold on light, Gold 30 on dark."
             },
             {
-              "title": "Night Plum · Reflection",
-              "body": "Islamic finance, terms, community questions and section dividers. Never figures, charts or news."
-            },
-            {
-              "title": "Sand · Support",
-              "body": "Secondary fields, cards and photo frames. Never the lead."
+              "demo": "clarity",
+              "title": "Prioritize clarity.",
+              "body": "Always ensure sufficient contrast and legibility. Color should support the message, never compete with it."
             }
           ]
         },
         {
-          "type": "figure",
-          "id": "gold-never-a-field",
-          "src": "assets/v3/color--rules-gold.jpg",
-          "alt": "4.25% in Gold on Deep Green: Gold marks only the key figure",
-          "caption": "Gold is never a field for text-led pieces; the logo alone may sit on Gold 30 or Gold 70. Gold marks only the key figure, the term, the symbol or a fine line. Text stays in Craft on dark and in Deep Green on light; never Gold for paragraphs, labels or the regulatory line.",
-          "aspect": "1504 / 240"
-        },
-        {
-          "type": "rules",
-          "id": "colour-rules-use",
-          "items": [
+          "type": "balance",
+          "id": "color-balance",
+          "heading": "Color balance",
+          "body": "Across a feed, a campaign or a deck, most pieces are light. An indicative balance, not a formula for a single design.",
+          "caption": "Feed rhythm and publishing guidance are in Brand applications → Social media.",
+          "segments": [
             {
-              "title": "One field per piece",
-              "body": "One background leads. Two colours per piece: field and text; the Gold accent is earned. Fields only meet photography, or a divider inside a carousel."
+              "weight": 70,
+              "value": "~70%",
+              "label": "Light-led",
+              "parts": [
+                "#F0EBE3",
+                "#F6F5F3",
+                "#C5DACD"
+              ],
+              "body": "Craft, Snow and Mint. Open, calm and easy to read."
             },
             {
-              "title": "Text that reads",
-              "body": "Craft or Sand 10 on Deep Green, Deep Dark and Night Plum; Deep Green on Craft, Snow and Mint. At 1080 px: body 32 px minimum, captions and the regulatory line 22 to 24 px. 4.5:1 for text, 3:1 for the symbol and large figures."
+              "weight": 20,
+              "value": "~20%",
+              "label": "Photography",
+              "image": "assets/v5/mood-light/l02.jpg",
+              "body": "Warmth, people and variety."
             },
             {
-              "title": "Families and data",
-              "body": "Dark steps as fields, mid steps as accents, light steps as text on dark. Mint (Green 10) leads as a tinted field; Sand 10 and Plum 10 can too, always with Deep Green text. Plum and Green 30 belong to product only; Ochre to photography and warm details. Charts sit on Deep Green or light, the highlight in Gold 50, the rest in Sand."
-            },
-            {
-              "title": "Feed rhythm",
-              "body": "Rows one and two are light: two pieces on Craft, Snow or white and one photograph in natural light, moving position each row. Row three is the colour row: one dark anchor in Deep Green, Deep Dark or Night Plum, flanked by a Mint field and a warm photograph. One dark piece per nine, never more than one per row. Publish in sets of three, one full row at a time."
-            },
-            {
-              "title": "Contrast",
-              "body": "On dark fields, text is Craft, Sand or Gold 30 only; never Gold, Ochre or Sand 50. Deep Green or Gold on light fields. Body text at least 32 px on a 1080 px post and WCAG AA 4.5:1; large headlines at least 3:1. Full ratios in Accessibility."
+              "weight": 10,
+              "value": "~10%",
+              "label": "Dark",
+              "parts": [
+                "#021208",
+                "#170D23",
+                "#0F0200"
+              ],
+              "body": "Signature moments and emphasis."
             }
           ]
         },
         {
           "type": "image-grid",
-          "id": "feed-mix",
-          "columns": 2,
-          "aspect": "1 / 1",
+          "id": "color-in-action",
+          "heading": "Color in action",
+          "body": "One palette across social, web and product, without everything looking the same.",
+          "columns": 3,
+          "aspect": "4 / 5",
           "items": [
             {
-              "src": "assets/v5/colour-feed.jpg",
-              "caption": "Feed rhythm: two light rows, then one colour row with a single dark anchor.",
-              "alt": "Nine-post grid: Craft, Snow and photography in rows one and two; warm photography, Deep Dark and Green 10 in row three"
+              "src": "assets/apps/v2/s-carousel.jpg",
+              "caption": "Craft · Social carousel"
+            },
+            {
+              "src": "assets/apps/v2/s-photo.jpg",
+              "caption": "Photography-led · Social"
+            },
+            {
+              "src": "assets/apps/v2/s-term.jpg",
+              "caption": "Deep Green · Term explainer"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "color-in-action-web",
+          "src": "assets/apps/v2/ban-light-tib.jpg",
+          "aspect": "1504 / 400",
+          "caption": "Craft · Website banner",
+          "alt": "TIB web banner on Craft",
+          "tight": true
+        },
+        {
+          "type": "phones",
+          "id": "color-in-action-product",
+          "tight": true,
+          "items": [
+            {
+              "src": "assets/screen-light-1.jpg",
+              "caption": "Product · light"
+            },
+            {
+              "src": "assets/screen-dark-1.jpg",
+              "caption": "Product · dark"
+            },
+            {
+              "src": "assets/apps/v2/st-3.jpg",
+              "caption": "Mint · Story"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "tone-on-tone",
+          "tight": true,
+          "columns": 3,
+          "items": [
+            {
+              "src": "assets/v3/color--use-1.jpg",
+              "caption": "Tone on tone · Sand, symbol in Plum 70"
+            },
+            {
+              "src": "assets/v3/color--use-2.jpg",
+              "caption": "Warm pairing · Ochre 70, symbol in Skin 04"
+            },
+            {
+              "src": "assets/v3/color--use-3.jpg",
+              "caption": "Night with gradient light, symbol in Ochre 70"
             }
           ]
         },
@@ -1582,14 +1509,14 @@
           "type": "gradient",
           "id": "gradients",
           "heading": "Gradients",
-          "body": "One gradient, used as light rather than decoration: soft beams that fade from a deep night blue through a plum glow into amber and gold, always at 50% opacity over Night Plum.",
+          "body": "One gradient, used as light rather than decoration.",
           "image": "assets/gradient-example.jpg",
-          "caption": "Gradient light over Night Plum, with 1 px lines in Deep Dark and Deep Green",
+          "caption": "Gradient light at 50% opacity over Night",
           "stops": [
             {
               "pos": 0,
               "hex": "#111221",
-              "name": "Deep night"
+              "name": "Night"
             },
             {
               "pos": 50,
@@ -1609,30 +1536,220 @@
           ],
           "rules": [
             {
-              "title": "Use it for",
-              "body": "Hero moments, covers and data highlights such as a score or a milestone."
+              "title": "When to use it",
+              "body": "Hero moments, covers and data highlights such as a milestone."
             },
             {
-              "title": "Never",
-              "body": "Behind long text, on buttons, or with more than one gradient per screen."
+              "title": "How to use it",
+              "body": "As soft beams at 50% opacity over Night. One gradient per screen or page."
+            },
+            {
+              "title": "When to avoid it",
+              "body": "Behind long text, on buttons and on light backgrounds."
             }
           ]
         },
         {
-          "type": "text",
-          "id": "color-in-ui",
-          "heading": "Color in UI",
-          "body": "Will be available in the Product Design System (coming soon)."
-        },
-        {
-          "type": "contrast",
+          "type": "a11y",
           "id": "accessibility",
           "heading": "Accessibility",
-          "body": "Text needs 4.5:1 against its background; large text, icons and the symbol need 3:1. Because every family shares the same lightness steps, the rule can be read as a step count. Deep Green on Craft is 16.2:1 and on Mint 13.1:1.",
-          "light": "#F0EBE3",
-          "dark": "#021208",
-          "blindnessHeading": "Color blindness",
-          "blindness": "Never rely on colour alone. Gains and losses always carry a sign and an arrow, and status colours always come with a label.",
+          "body": "Every pairing is checked against WCAG AA from its HEX values.",
+          "groups": [
+            {
+              "name": "Craft",
+              "bg": "#F0EBE3",
+              "rows": [
+                [
+                  "Deep Green",
+                  "#021208"
+                ],
+                [
+                  "Gold",
+                  "#634F2E"
+                ],
+                [
+                  "Ochre 50",
+                  "#794D36"
+                ],
+                [
+                  "Green 50",
+                  "#447558"
+                ],
+                [
+                  "Gold 50",
+                  "#886835"
+                ],
+                [
+                  "Sand",
+                  "#999187"
+                ]
+              ]
+            },
+            {
+              "name": "Snow",
+              "bg": "#F6F5F3",
+              "rows": [
+                [
+                  "Deep Green",
+                  "#021208"
+                ],
+                [
+                  "Gold",
+                  "#634F2E"
+                ],
+                [
+                  "Green 50",
+                  "#447558"
+                ],
+                [
+                  "Sand",
+                  "#999187"
+                ]
+              ]
+            },
+            {
+              "name": "Mint",
+              "bg": "#C5DACD",
+              "rows": [
+                [
+                  "Deep Green",
+                  "#021208"
+                ],
+                [
+                  "Gold",
+                  "#634F2E"
+                ],
+                [
+                  "Green 50",
+                  "#447558"
+                ]
+              ]
+            },
+            {
+              "name": "Sand",
+              "bg": "#999187",
+              "rows": [
+                [
+                  "Deep Green",
+                  "#021208"
+                ],
+                [
+                  "Night Plum",
+                  "#170D23"
+                ],
+                [
+                  "Craft",
+                  "#F0EBE3"
+                ]
+              ]
+            },
+            {
+              "name": "Deep Green",
+              "bg": "#021208",
+              "rows": [
+                [
+                  "Craft",
+                  "#F0EBE3"
+                ],
+                [
+                  "Mint",
+                  "#C5DACD"
+                ],
+                [
+                  "Gold 10",
+                  "#EBDCC7"
+                ],
+                [
+                  "Gold 30",
+                  "#C7AA7E"
+                ],
+                [
+                  "Sand",
+                  "#999187"
+                ],
+                [
+                  "Gold 50",
+                  "#886835"
+                ],
+                [
+                  "Gold",
+                  "#634F2E"
+                ]
+              ]
+            },
+            {
+              "name": "Night Plum",
+              "bg": "#170D23",
+              "rows": [
+                [
+                  "Craft",
+                  "#F0EBE3"
+                ],
+                [
+                  "Gold 30",
+                  "#C7AA7E"
+                ],
+                [
+                  "Sand",
+                  "#999187"
+                ],
+                [
+                  "Gold 50",
+                  "#886835"
+                ],
+                [
+                  "Gold",
+                  "#634F2E"
+                ]
+              ]
+            },
+            {
+              "name": "Deep Dark",
+              "bg": "#0F0200",
+              "rows": [
+                [
+                  "Craft",
+                  "#F0EBE3"
+                ],
+                [
+                  "Gold 30",
+                  "#C7AA7E"
+                ],
+                [
+                  "Sand",
+                  "#999187"
+                ],
+                [
+                  "Ochre 50",
+                  "#794D36"
+                ]
+              ]
+            },
+            {
+              "name": "Ochre 70",
+              "bg": "#673B24",
+              "rows": [
+                [
+                  "Craft",
+                  "#F0EBE3"
+                ],
+                [
+                  "Gold 10",
+                  "#EBDCC7"
+                ],
+                [
+                  "Gold 30",
+                  "#C7AA7E"
+                ],
+                [
+                  "Sand",
+                  "#999187"
+                ]
+              ]
+            }
+          ],
+          "blindnessHeading": "Never rely on color alone",
+          "blindness": "Gains and losses always carry a sign and an arrow, and status colors always come with a label.",
           "chips": [
             {
               "text": "+4.2%  ▲",
@@ -1645,52 +1762,182 @@
           ]
         },
         {
-          "type": "image-grid",
-          "id": "color-in-action",
-          "heading": "Color in action",
-          "body": "The same few colours across posters, product and print. Most pieces use two colours, field and text; Gold is the accent.",
-          "columns": 3,
-          "items": [
+          "type": "color-specs",
+          "id": "specifications",
+          "heading": "Specifications",
+          "body": "HEX and RGB for screen, CMYK for print. Click a HEX value to copy it.",
+          "brandHeading": "Brand colors",
+          "steps": [
+            10,
+            30,
+            50,
+            70,
+            100
+          ],
+          "brand": [
+            [
+              "Deep Green",
+              "#021208",
+              "Primary"
+            ],
+            [
+              "Craft",
+              "#F0EBE3",
+              "Everyday"
+            ],
+            [
+              "Snow",
+              "#F6F5F3",
+              "Everyday"
+            ],
+            [
+              "Mint",
+              "#C5DACD",
+              "Everyday · Green 10"
+            ],
+            [
+              "Sand",
+              "#999187",
+              "Everyday · supporting"
+            ],
+            [
+              "Night Plum",
+              "#170D23",
+              "Secondary"
+            ],
+            [
+              "Deep Dark",
+              "#0F0200",
+              "Secondary"
+            ],
+            [
+              "Gold",
+              "#634F2E",
+              "Accent"
+            ],
+            [
+              "Ochre",
+              "#794D36",
+              "Accent · Ochre 50"
+            ]
+          ],
+          "sections": [
             {
-              "src": "assets/color-quad.jpg"
+              "heading": "Extended tonal palette",
+              "summary": "5 families × 5 steps",
+              "families": {
+                "Green": [
+                  "#C5DACD",
+                  "#93B3A0",
+                  "#447558",
+                  "#122B1C",
+                  "#031C0D"
+                ],
+                "Sand": [
+                  "#E6E2DC",
+                  "#D2C5B5",
+                  "#A79885",
+                  "#78654D",
+                  "#332718"
+                ],
+                "Gold": [
+                  "#EBDCC7",
+                  "#C7AA7E",
+                  "#886835",
+                  "#7F5E27",
+                  "#251700"
+                ],
+                "Ochre": [
+                  "#CAAC9D",
+                  "#A07863",
+                  "#794D36",
+                  "#673B24",
+                  "#452311"
+                ],
+                "Plum": [
+                  "#D8CEE4",
+                  "#C1B3D3",
+                  "#8977A0",
+                  "#3A2B4C",
+                  "#1F122F"
+                ]
+              },
+              "steps": [
+                10,
+                30,
+                50,
+                70,
+                100
+              ],
+              "body": "Plum 10 to 100 is the interface family; Night Plum stays the brand color."
             },
             {
-              "src": "assets/color-green.jpg"
+              "heading": "Product colors",
+              "summary": "Status colors for gains and losses",
+              "body": "Full tokens will live in the Product design system.",
+              "rows": [
+                [
+                  "Success",
+                  "#91BE9F",
+                  "Gains and confirmations, on dark"
+                ],
+                [
+                  "Error",
+                  "#D29886",
+                  "Losses and errors, on dark"
+                ]
+              ]
             },
             {
-              "src": "assets/color-lockup-mahogany-v2.jpg"
-            },
-            {
-              "src": "assets/color-arabic-green-v2.jpg"
-            },
-            {
-              "src": "assets/color-sand-v2.jpg"
-            },
-            {
-              "src": "assets/color-bronze.jpg"
+              "heading": "Photography and gradient colors",
+              "summary": "Not brand colors",
+              "body": "Only inside graded photography, tone-on-tone symbols and the gradient. Never for text or backgrounds.",
+              "rows": [
+                [
+                  "Night",
+                  "#111221",
+                  "Gradient base"
+                ],
+                [
+                  "Plum glow",
+                  "#4A2E6B",
+                  "Gradient"
+                ],
+                [
+                  "Amber",
+                  "#986831",
+                  "Gradient"
+                ],
+                [
+                  "Gold (gradient)",
+                  "#D8B15D",
+                  "Gradient"
+                ],
+                [
+                  "Skin 04",
+                  "#A37251",
+                  "Photography palette · symbol on Ochre 70"
+                ],
+                [
+                  "Skin 06",
+                  "#BF9672",
+                  "Photography palette"
+                ],
+                [
+                  "Sage 05",
+                  "#6E847B",
+                  "Photography palette"
+                ],
+                [
+                  "Plum layer",
+                  "#391D3D",
+                  "Tone-on-tone symbol"
+                ]
+              ]
             }
-          ]
-        },
-        {
-          "type": "image-grid",
-          "id": "other-uses-of-colour",
-          "heading": "Other uses of colour",
-          "body": "Beyond Deep Green, the palette allows tone-on-tone and warm pairings. The symbol always takes a quieter step of a neighbouring family.",
-          "columns": 3,
-          "items": [
-            {
-              "src": "assets/v3/color--use-1.jpg",
-              "caption": "Sand, symbol in Plum 70"
-            },
-            {
-              "src": "assets/v3/color--use-2.jpg",
-              "caption": "Ochre 70, symbol in Skin 04 from the photo palette"
-            },
-            {
-              "src": "assets/v3/color--use-3.jpg",
-              "caption": "Night Plum with gradient light, symbol in Ochre 70"
-            }
-          ]
+          ],
+          "caption": "*Calculated, indicative CMYK. Proof Gold, Ochre and Night Plum before print; use metallic foil for Gold where possible.",
+          "resources": "Figma: TIB_03 color styles. Palette as .ase and .clr on request."
         }
       ],
       "area": "brand"
@@ -3474,7 +3721,21 @@
           "aspect": "736/919",
           "caption": "Feed rhythm · example · Instagram · Profile grid",
           "heading": "Two light rows, one colour row.",
-          "body": "Rows one and two: two pieces on Craft, Snow or white and one photograph in natural light, moving position each row. Row three is the colour row: one dark anchor flanked by a tinted 10 step and a warm photograph. One dark piece per nine, never more than one per row. Publish in sets of three so the rows stay aligned. Full rule in Colour rules (Color)."
+          "body": "Rows one and two are light: two pieces on Craft, Snow or white and one photograph in natural light, moving position each row. Row three is the color row: one dark anchor in Deep Green, Deep Dark or Night Plum, flanked by a Mint piece and a warm photograph. One dark piece per nine, never more than one per row. Publish in sets of three, one full row at a time."
+        },
+        {
+          "type": "image-grid",
+          "id": "feed-rhythm-diagram",
+          "tight": true,
+          "columns": 2,
+          "aspect": "1 / 1",
+          "items": [
+            {
+              "src": "assets/v5/colour-feed.jpg",
+              "caption": "Feed rhythm: two light rows, then one color row with a single dark anchor.",
+              "alt": "Nine-post grid: Craft, Snow and photography in rows one and two; warm photography, Deep Dark and Mint in row three"
+            }
+          ]
         },
         {
           "type": "image-grid",
