@@ -222,7 +222,7 @@ td{border-bottom:1px solid var(--line);padding:12px 0;vertical-align:middle}
 .pager a small{display:block;font-size:14px;color:#447558;margin-bottom:4px}
 .pager a:hover span{text-decoration:underline;text-underline-offset:6px}
 .pager a span{font-size:24px;line-height:32px}
-.pager a.prev{background:#F6F5F3;box-shadow:inset 0 0 0 1px var(--line)}.pager a.next{background:#C5DACD}
+.pager a.prev{background:#F6F5F3}.pager a.next{background:#C5DACD}
 .pager span:empty{display:none}.pager:has(span:empty) a{grid-column:1/-1}.pager a.next{text-align:right}
 
 @media (max-width:1200px){
@@ -253,7 +253,7 @@ table.gen td{padding:14px 16px 14px 0}
 .statement .ar{font:500 clamp(56px,6vw,96px)/1.25 var(--f-ar);color:var(--sand);text-align:right;margin-top:24px}
 .statement .sym{position:absolute;left:64px;bottom:64px}
 .statement.mint{background:#C5DACD;color:var(--deep-green)}
-.statement.snow{background:#F6F5F3;color:var(--deep-green);box-shadow:inset 0 0 0 1px var(--line)}
+.statement.snow{background:#F6F5F3;color:var(--deep-green)}
 .statement.mint .ar,.statement.snow .ar{color:#634F2E}
 .statement.dark{background:var(--deep-green);color:var(--cream-text)}
 .faq,.tl{border-top:1px solid var(--line);padding:20px 0 24px;align-items:start}
