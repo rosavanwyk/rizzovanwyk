@@ -2657,6 +2657,32 @@
         },
         {
           "type": "image-grid",
+          "id": "who-we-photograph-light",
+          "columns": 3,
+          "aspect": "4 / 5",
+          "items": [
+            {
+              "src": "assets/v5/mood-light/l01.jpg"
+            },
+            {
+              "src": "assets/v5/mood-light/l02.jpg"
+            },
+            {
+              "src": "assets/v5/mood-light/l03.jpg"
+            },
+            {
+              "src": "assets/v5/mood-light/l04.jpg"
+            },
+            {
+              "src": "assets/v5/mood-light/l05.jpg"
+            },
+            {
+              "src": "assets/v5/mood-light/l06.jpg"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
           "id": "who-we-photograph-more",
           "columns": 4,
           "aspect": "4 / 5",
