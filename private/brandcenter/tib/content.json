@@ -1450,7 +1450,7 @@
           "items": [
             {
               "title": "One field per piece",
-              "body": "One background leads. Two colours per piece, field and text, with Gold only as an accent. Fields only meet photography, or a divider inside a carousel."
+              "body": "One background leads. Two colours per piece: field and text; the Gold accent is earned. Fields only meet photography, or a divider inside a carousel."
             },
             {
               "title": "Text that reads",
@@ -1458,11 +1458,15 @@
             },
             {
               "title": "Families and data",
-              "body": "Dark steps as fields, mid steps as accents, light steps as text on dark. Plum and Green 10 to 30 are for product and light logo backgrounds, never marketing fields; Ochre to photography and warm details. Charts sit on Deep Green or light, the highlight in Gold 50, the rest in Sand."
+              "body": "Dark steps as fields, mid steps as accents, light steps as text on dark. The 10 steps (Green 10, Sand 10, Plum 10) can also lead as a quiet tinted field in the feed, always with Deep Green text. Plum and Green 20 to 30 belong to product only; Ochre to photography and warm details. Charts sit on Deep Green or light, the highlight in Gold 50, the rest in Sand."
             },
             {
-              "title": "In the feed",
-              "body": "Out of every nine posts: three to four in Deep Green, two to three in photography or Deep Dark, two in Craft and one in Night Plum. Never two of the same field in a row, except green. Night Plum never sits next to another dark field in the same piece."
+              "title": "Feed rhythm",
+              "body": "Rows one and two are light: two pieces on Craft, Snow or white and one photograph in natural light, moving position each row. Row three is the colour row: one dark anchor in Deep Green, Deep Dark or Night Plum, flanked by a tinted field in a 10 step and a warm photograph. One dark piece per nine, never more than one per row. Publish in sets of three, one full row at a time."
+            },
+            {
+              "title": "Contrast",
+              "body": "On dark fields, text is Craft, Sand or Gold 20 only; never Gold, Ochre or Sand 40. Deep Green or Gold on light fields. Body text at least 32 px on a 1080 px post and WCAG AA 4.5:1; large headlines at least 3:1. Full ratios in Accessibility."
             }
           ]
         },
@@ -1473,9 +1477,9 @@
           "aspect": "1 / 1",
           "items": [
             {
-              "src": "assets/v3/color--rules-feed.jpg",
-              "caption": "A nine-post feed: one field per post, never two of the same dark side by side.",
-              "alt": "A nine-post feed mixing Deep Green, photography, Craft, Green 100, Ochre 100, Deep Dark and Night Plum"
+              "src": "assets/v5/colour-feed.jpg",
+              "caption": "Feed rhythm: two light rows, then one colour row with a single dark anchor.",
+              "alt": "Nine-post grid: Craft, Snow and photography in rows one and two; warm photography, Deep Dark and Green 10 in row three"
             }
           ]
         },
@@ -1634,6 +1638,16 @@
               "alt": "The TIB symbol with تِب in Arabic, in Gold on Deep Green"
             }
           ]
+        },
+        {
+          "type": "figure",
+          "id": "secondary-logo",
+          "heading": "Secondary logo",
+          "body": "A lighter partner to the TIB lockup: the symbol with The Islamic Brokerage set in Marcellus SC. It suits calm, editorial pieces and works as a quiet sign-off at the foot of a post.",
+          "src": "assets/v5/sec-examples.jpg",
+          "aspect": "2616 / 1090",
+          "caption": "Deep Dark on Craft · Gold and Sand on Deep Green · As a sign-off on a light post",
+          "alt": "The secondary logo on Craft, on Deep Green and as a sign-off on a post"
         },
         {
           "type": "logo-tiles",
@@ -3190,6 +3204,15 @@
           "body": "Feed posts from the TIB channel: carousel covers, single posts, term explainers and brand moments."
         },
         {
+          "type": "media-text",
+          "id": "feed-rhythm",
+          "image": "assets/v5/feed-rhythm.jpg",
+          "aspect": "736/919",
+          "caption": "Feed rhythm · example · Instagram · Profile grid",
+          "heading": "Two light rows, one colour row.",
+          "body": "Rows one and two: two pieces on Craft, Snow or white and one photograph in natural light, moving position each row. Row three is the colour row: one dark anchor flanked by a tinted 10 step and a warm photograph. One dark piece per nine, never more than one per row. Publish in sets of three so the rows stay aligned. Full rule in Colour rules (Color)."
+        },
+        {
           "type": "image-grid",
           "id": "social-posts",
           "columns": 3,
@@ -3478,7 +3501,7 @@
           "items": [
             {
               "title": "Logos",
-              "body": "The TIB lockup, symbol, full-name and Arabic lockups in Deep Green, Gold and Craft. SVG, PDF and PNG.",
+              "body": "The TIB lockup, symbol, full-name, Arabic and secondary logos in Deep Green, Gold and Craft. SVG, PDF and PNG.",
               "formats": [],
               "href": "downloads/TIB-logos.zip"
             },
