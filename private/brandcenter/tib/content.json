@@ -3079,8 +3079,32 @@
           "type": "photo-palette",
           "id": "color-grading",
           "heading": "Color grading",
-          "body": "Grade towards the photo palette. Shadows fall into Mahogany, walls and light into Ochre, skin into Skin and wardrobe into Sage. Deep blacks, protected highlights and a fine grain; never a flat black overlay.",
+          "body": "Grade towards the photo palette. Most images are light: walls, wardrobe and highlights sit in Cream and Snow. Shadows fall into Mahogany, warm light into Ochre, skin into Skin and darker wardrobe into Sage. Protected highlights, soft blacks and a fine grain; never a flat black overlay.",
           "families": [
+            {
+              "name": "Cream",
+              "swatches": [
+                "#584534",
+                "#7C5B45",
+                "#9E7B5D",
+                "#B09B85",
+                "#C6BBAC",
+                "#D6CDC4",
+                "#EAE3D7"
+              ]
+            },
+            {
+              "name": "Snow",
+              "swatches": [
+                "#7B776E",
+                "#8B837A",
+                "#A3A19B",
+                "#C2C3C3",
+                "#CBCED0",
+                "#DCDFDF",
+                "#F6F5F3"
+              ]
+            },
             {
               "name": "Ochre",
               "swatches": [
@@ -3131,7 +3155,7 @@
             }
           ],
           "image": "assets/v4/tips-graded.jpg",
-          "caption": "Photo palette · Ochre, Mahogany, Skin and Sage, 01 to 07"
+          "caption": "Photo palette · Cream, Snow, Ochre, Mahogany, Skin and Sage, 01 to 07"
         },
         {
           "type": "composition",
@@ -3171,9 +3195,9 @@
           "body": "If a photo could advertise any bank, it is not ours.",
           "items": [
             {
-              "src": "assets/v4/tips-do-1.jpg",
+              "src": "assets/v7/tips-do-light.jpg",
               "do": true,
-              "caption": "calm confidence, warm low light"
+              "caption": "calm confidence, warm natural light"
             },
             {
               "src": "assets/v4/tips-do-2.jpg",
@@ -3271,55 +3295,71 @@
           ]
         },
         {
-          "type": "image-grid",
+          "type": "mix",
           "id": "who-we-photograph",
           "heading": "Who we photograph",
-          "body": "TIB serves the whole Gulf: nationals and the many communities who live, work and invest there. Cast across them for campaigns, product, social and internal pieces, with the same light, styling and respect.",
-          "columns": 2,
-          "aspect": "793 / 490",
+          "body": "Our first market is the UAE, and our casting should look like it. Across a campaign, a feed or a shoot, people appear in roughly the proportions they live there: South Asian communities are around half the population, Emiratis and other Arabs about a quarter. Balance it across the set, not in every frame.",
           "items": [
             {
-              "src": "assets/v5/mood/m01.jpg"
+              "range": "~38%",
+              "label": "Indian",
+              "weight": 38,
+              "hex": "#021208"
             },
             {
-              "src": "assets/v5/mood/m02.jpg"
+              "range": "13–17%",
+              "label": "Pakistani",
+              "weight": 15,
+              "hex": "#447558"
+            },
+            {
+              "range": "11–12%",
+              "label": "Emirati",
+              "weight": 11.5,
+              "hex": "#93B3A0"
+            },
+            {
+              "range": "10–12%",
+              "label": "Other Arab: Egyptian, Jordanian, Syrian and more",
+              "weight": 11,
+              "hex": "#C5DACD"
+            },
+            {
+              "range": "10–15%",
+              "label": "Western, African and other",
+              "weight": 12.5,
+              "hex": "#999187"
+            },
+            {
+              "range": "7–9.5%",
+              "label": "Bangladeshi",
+              "weight": 8.25,
+              "hex": "#A79885"
+            },
+            {
+              "range": "6–7%",
+              "label": "Filipino",
+              "weight": 6.5,
+              "hex": "#78654D"
+            },
+            {
+              "range": "~4.7%",
+              "label": "Iranian",
+              "weight": 4.7,
+              "hex": "#332718"
             }
-          ]
+          ],
+          "caption": "UAE population by nationality, approximate ranges. Use as a casting guide, not a quota. Update when TIB enters a new market."
         },
         {
           "type": "image-grid",
-          "id": "who-we-photograph-light",
-          "columns": 3,
-          "aspect": "4 / 5",
-          "items": [
-            {
-              "src": "assets/v5/mood-light/l01.jpg"
-            },
-            {
-              "src": "assets/v5/mood-light/l02.jpg"
-            },
-            {
-              "src": "assets/v5/mood-light/l03.jpg"
-            },
-            {
-              "src": "assets/v5/mood-light/l04.jpg"
-            },
-            {
-              "src": "assets/v5/mood-light/l05.jpg"
-            },
-            {
-              "src": "assets/v5/mood-light/l06.jpg"
-            }
-          ]
-        },
-        {
-          "type": "image-grid",
-          "id": "who-we-photograph-more",
+          "id": "who-we-photograph-people",
           "columns": 4,
           "aspect": "4 / 5",
           "items": [
             {
-              "src": "assets/v5/mood/m03.jpg"
+              "src": "assets/v5/mood/m01.jpg",
+              "position": "38% center"
             },
             {
               "src": "assets/v5/mood/m04.jpg"
@@ -3328,16 +3368,17 @@
               "src": "assets/v5/mood/m05.jpg"
             },
             {
-              "src": "assets/v5/mood/m06.jpg"
+              "src": "assets/v5/mood/m02.jpg",
+              "position": "62% center"
             },
             {
               "src": "assets/v5/mood/m07.jpg"
             },
             {
-              "src": "assets/v5/mood/m08.jpg"
+              "src": "assets/v5/mood/m09.jpg"
             },
             {
-              "src": "assets/v5/mood/m09.jpg"
+              "src": "assets/v5/mood/m06.jpg"
             },
             {
               "src": "assets/v5/mood/m10.jpg"
@@ -3395,7 +3436,8 @@
               "src": "assets/v4/refs/women-casual-hijab-2.jpg",
               "caption": "Women · casual hijab outfits"
             }
-          ]
+          ],
+          "heading": "Dress references"
         },
         {
           "type": "compare",
@@ -4226,7 +4268,8 @@
                 "Colour page: jump links to Palette, Using colour, Accessibility and Specifications.",
                 "Typography: Marcellus SC retired; labels use Marcellus in uppercase, tracked +80. Type tester readout fixed.",
                 "Messaging: copy buttons on all external copy; boilerplate and About us in copy-ready blocks.",
-                "Color is now three pages: Our colors, Working with color (balance, combinations and use), and Technical considerations."
+                "Color is now three pages: Our colors, Working with color (balance, combinations and use), and Technical considerations.",
+                "Photography: Who we photograph shows the UAE population mix as a casting guide; Cream and Snow join the photo palette; a lighter Do example."
               ]
             },
             {
