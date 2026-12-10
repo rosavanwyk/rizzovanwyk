@@ -79,7 +79,10 @@
     {
       "section": "Color",
       "pages": [
-        "color"
+        "color",
+        "color/balance-combinations",
+        "color/working-with-color",
+        "color/technical"
       ],
       "area": "brand",
       "group": "Brand foundations"
@@ -1139,10 +1142,11 @@
       "firstGap": 32
     },
     {
-      "slug": "color",
       "section": "Color",
-      "navLabel": "Color",
-      "title": "Color",
+      "area": "brand",
+      "slug": "color",
+      "title": "Our colors",
+      "navLabel": "Our colors",
       "lead": "Deep Green is our signature. Everyday work is light, warm and editorial, and richer colors add depth and emphasis when a piece needs them.",
       "blocks": [
         {
@@ -1517,8 +1521,63 @@
               ]
             },
             "link": "Full values in Specifications",
-            "linkTo": "specifications"
+            "linkTo": "specifications",
+            "linkPage": "color/technical"
           }
+        }
+      ],
+      "tabs": [
+        "color",
+        "color/balance-combinations",
+        "color/working-with-color",
+        "color/technical"
+      ]
+    },
+    {
+      "section": "Color",
+      "area": "brand",
+      "slug": "color/balance-combinations",
+      "title": "Color balance and combinations",
+      "navLabel": "Color balance and combinations",
+      "lead": "How much of each color to use, and which colors work together.",
+      "blocks": [
+        {
+          "type": "balance",
+          "id": "color-balance",
+          "heading": "Color balance",
+          "body": "Across a feed, a campaign or a deck, most pieces are light. An indicative balance, not a formula for a single design.",
+          "caption": "Feed rhythm and publishing guidance are in Brand applications → Social media.",
+          "segments": [
+            {
+              "weight": 70,
+              "value": "~70%",
+              "label": "Light-led",
+              "parts": [
+                "#F0EBE3",
+                "#F6F5F3",
+                "#C5DACD"
+              ],
+              "body": "Craft, Snow and Mint. Open, calm and easy to read."
+            },
+            {
+              "weight": 20,
+              "value": "~20%",
+              "label": "Photography",
+              "image": "assets/v5/mood-light/l02.jpg",
+              "body": "Warmth, people and variety."
+            },
+            {
+              "weight": 10,
+              "value": "~10%",
+              "label": "Dark",
+              "parts": [
+                "#021208",
+                "#170D23",
+                "#0F0200"
+              ],
+              "body": "Signature moments and emphasis."
+            }
+          ]
         },
         {
           "type": "color-combos",
@@ -1661,7 +1720,23 @@
               "body": "Secondary fields, cards and photo frames. Never the lead."
             }
           ]
-        },
+        }
+      ],
+      "tabs": [
+        "color",
+        "color/balance-combinations",
+        "color/working-with-color",
+        "color/technical"
+      ]
+    },
+    {
+      "section": "Color",
+      "area": "brand",
+      "slug": "color/working-with-color",
+      "title": "Working with color",
+      "navLabel": "Working with color",
+      "lead": "Color in real layouts, the rules that keep it consistent, and what to avoid.",
+      "blocks": [
         {
           "type": "principles",
           "id": "working-with-color",
@@ -1701,44 +1776,6 @@
           "alt": "4.25% in Gold on Deep Green: Gold marks only the key figure",
           "caption": "Gold is never a field for text-led pieces; the logo alone may sit on Gold 30 or Gold 70. Gold marks only the key figure, the term, the symbol or a fine line. Text stays in Craft on dark and in Deep Green on light; never Gold for paragraphs, labels or the regulatory line.",
           "aspect": "1504 / 240"
-        },
-        {
-          "type": "balance",
-          "id": "color-balance",
-          "heading": "Color balance",
-          "body": "Across a feed, a campaign or a deck, most pieces are light. An indicative balance, not a formula for a single design.",
-          "caption": "Feed rhythm and publishing guidance are in Brand applications → Social media.",
-          "segments": [
-            {
-              "weight": 70,
-              "value": "~70%",
-              "label": "Light-led",
-              "parts": [
-                "#F0EBE3",
-                "#F6F5F3",
-                "#C5DACD"
-              ],
-              "body": "Craft, Snow and Mint. Open, calm and easy to read."
-            },
-            {
-              "weight": 20,
-              "value": "~20%",
-              "label": "Photography",
-              "image": "assets/v5/mood-light/l02.jpg",
-              "body": "Warmth, people and variety."
-            },
-            {
-              "weight": 10,
-              "value": "~10%",
-              "label": "Dark",
-              "parts": [
-                "#021208",
-                "#170D23",
-                "#0F0200"
-              ],
-              "body": "Signature moments and emphasis."
-            }
-          ]
         },
         {
           "type": "image-grid",
@@ -1814,7 +1851,23 @@
               "body": "Behind long text, on buttons and on light backgrounds."
             }
           ]
-        },
+        }
+      ],
+      "tabs": [
+        "color",
+        "color/balance-combinations",
+        "color/working-with-color",
+        "color/technical"
+      ]
+    },
+    {
+      "section": "Color",
+      "area": "brand",
+      "slug": "color/technical",
+      "title": "Technical considerations",
+      "navLabel": "Technical considerations",
+      "lead": "Contrast checks, and the values for screen and print.",
+      "blocks": [
         {
           "type": "a11y",
           "id": "accessibility",
@@ -2142,24 +2195,11 @@
           "resources": "Colour styles live in the TIB_03 Figma file. Swatch files for Adobe apps (.ase) and Mac (.clr) on request."
         }
       ],
-      "area": "brand",
-      "jump": [
-        {
-          "id": "green-at-the-core",
-          "label": "Palette"
-        },
-        {
-          "id": "color-combinations",
-          "label": "Using colour"
-        },
-        {
-          "id": "accessibility",
-          "label": "Accessibility"
-        },
-        {
-          "id": "specifications",
-          "label": "Specifications"
-        }
+      "tabs": [
+        "color",
+        "color/balance-combinations",
+        "color/working-with-color",
+        "color/technical"
       ]
     },
     {
@@ -4280,7 +4320,8 @@
                 "Accessibility: list numbers now in Gold so they pass contrast; “Decorative only” is now “Not for text”.",
                 "Colour page: jump links to Palette, Using colour, Accessibility and Specifications.",
                 "Typography: Marcellus SC retired; labels use Marcellus in uppercase, tracked +80. Type tester readout fixed.",
-                "Messaging: copy buttons on all external copy; boilerplate and About us in copy-ready blocks."
+                "Messaging: copy buttons on all external copy; boilerplate and About us in copy-ready blocks.",
+                "Color is now four pages: Our colors, Color balance and combinations, Working with color, and Technical considerations."
               ]
             },
             {

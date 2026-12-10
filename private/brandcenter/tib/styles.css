@@ -385,7 +385,9 @@ table.gen td{padding:14px 16px 14px 0}
 @media (max-width:1000px){.mosaic{grid-template-columns:repeat(3,1fr);grid-template-rows:none;grid-auto-rows:120px}.mosaic .mc{grid-column:auto!important;grid-row:auto!important}.fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .mc[style*="#F6F5F3"]{box-shadow:inset 0 0 0 1px var(--line)}
-.side li a:hover{background:var(--cream)}
+.side li.sec:hover,.side li.sub:hover>a,.side li.sec:not(:has(.chev))>a:hover{background:var(--cream)}
+.side li.sec:hover .chev{color:var(--deep-green)}
+.side .chev:hover{background:transparent}
 .anchors{display:flex;flex-wrap:wrap;gap:8px 32px;border-left:0;grid-column:1/-1}.anchors a{padding:0;border-bottom:1px solid var(--line)}.anchors a:hover{text-decoration:none;border-color:var(--deep-green)}
 .copyblocks{display:flex;flex-direction:column;gap:24px;max-width:960px}
 .card.cb{min-height:0;gap:20px;padding:40px}

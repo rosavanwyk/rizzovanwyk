@@ -97,7 +97,7 @@
         ${b.groups.map(g => `<h3 class="sub-h">${esc(g.heading)}</h3><p class="body">${esc(g.body)}</p>${row(g.items, g.size || '')}`).join('')}
         <h3 class="sub-h">${esc(x.heading)}</h3><p class="body">${esc(x.body)}</p>
         <div class="ch-fams">${Object.entries(x.families).map(([n, a]) => `<div><div class="ch-fam">${a.map(h => `<i style="background:${h}"></i>`).join('')}</div><p class="cap">${esc(n)} 10–100</p></div>`).join('')}</div>
-        <p style="margin-top:24px"><a class="ch-link" href="#" data-s="${esc(x.linkTo)}">${esc(x.link)}  ↓</a></p></div>`;
+        <p style="margin-top:24px">${x.linkPage ? `<a class="ch-link" href="#${H(x.linkPage)}">${esc(x.link)}  →</a>` : `<a class="ch-link" href="#" data-s="${esc(x.linkTo)}">${esc(x.link)}  ↓</a>`}</p></div>`;
     },
 
     'color-combos': b => head(b) + `<div class="content combos">${b.items.map(i => {
