@@ -7,7 +7,7 @@
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const AR = /[؀-ۿ]/;
   const txt = s => esc(s).replace(/&lt;ar&gt;(.*?)&lt;\/ar&gt;/g, '<span class="ar">$1</span>').replace(/([\w.+-]+@[\w-]+\.[\w.]+\w)/g, '<a href="mailto:$1" style="text-decoration:underline">$1</a>');
-  const fontVar = { readex: 'var(--f-text)', markazi: 'var(--f-ar)', marcellus: 'var(--f-display)', 'marcellus-sc': 'var(--f-sc)' };
+  const fontVar = { readex: 'var(--f-text)', markazi: 'var(--f-ar)', marcellus: 'var(--f-display)', 'marcellus-sc': 'var(--f-display);text-transform:uppercase' };
 
   // colour maths
   const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
@@ -49,17 +49,17 @@
     resources: b => `<h3 id="${b.id}">${esc(b.heading)}</h3><p class="t2" style="margin-top:8px">${txt(b.body)}</p>`,
     link: b => `<a id="${b.id}" class="anchors" style="display:inline-block;margin:0" href="${esc(b.href)}"><span style="display:block;padding:8px 16px;font-weight:500">${esc(b.label)}  →</span></a>`,
 
-    'specimen-columns': b => head(b) + `<div class="content cols c4">${b.columns.map(c => `<div class="spec-col ${c.dir === 'rtl' ? 'rtl' : ''}"><h3>${esc(c.family)}</h3><p class="cap role">${esc(c.role)}</p>${c.items.map(i => `<div class="row" ${c.dir ? 'dir="rtl"' : ''} style="font-family:${fontVar[c.font]};font-weight:${i.weight || 400};${c.font === 'marcellus-sc' ? 'letter-spacing:.06em' : ''}">${esc(i.text)}</div>`).join('')}</div>`).join('')}</div>`,
+    'specimen-columns': b => head(b) + `<div class="content cols c${Math.min(b.columns.length, 4)}">${b.columns.map(c => `<div class="spec-col ${c.dir === 'rtl' ? 'rtl' : ''}"><h3>${esc(c.family)}</h3><p class="cap role">${esc(c.role)}</p>${c.items.map(i => `<div class="row" ${c.dir ? 'dir="rtl"' : ''} style="font-family:${fontVar[c.font]};font-weight:${i.weight || 400};${c.font === 'marcellus-sc' ? 'letter-spacing:.06em' : ''}">${esc(i.text)}</div>`).join('')}</div>`).join('')}</div>`,
 
     'type-tester': b => head(b) + `<div class="content tester" data-tester>
       <div class="controls">
         <select data-k="family"><option value="var(--f-text)">Readex Pro</option><option value="var(--f-display)">Marcellus</option></select>
-        <span class="t2">Weight</span><input type="range" min="200" max="700" step="100" value="400" data-k="weight"><b data-out>Regular · 400</b>
+        <span class="t2">Weight</span><input type="range" min="200" max="700" step="100" value="400" data-k="weight"><b data-out class="t-out">Regular · 400</b>
         <span class="t2">Size</span><input type="number" value="64" min="16" max="160" data-k="size">
         <div class="seg"><button class="on" data-script="lat">Latin</button><button data-script="ar" class="ar">العربية</button></div>
       </div>
       <div class="sample" contenteditable="true" spellcheck="false"><div class="lat">${esc(b.latin)}</div><div class="ar" dir="rtl">${esc(b.arabic)}</div><div class="pg">${esc(b.pangram)}</div></div>
-    </div>${cap(b.caption)}`,
+    </div><p class="cap" data-tcap aria-live="polite"></p>`,
 
     'feature-cards': b => head(b) + `<div class="content cols c4">${b.items.map(i => `<div class="fcard"><div class="box" style="font-family:${fontVar[i.font]};font-weight:${i.weight || 400};${i.font === 'marcellus-sc' ? 'letter-spacing:.08em' : ''}">${txt(i.sample)}</div><h3>${esc(i.title)}</h3><p>${esc(i.body)}</p></div>`).join('')}</div>`,
 
@@ -315,12 +315,15 @@
     const sample = $('.sample', t), out = $('[data-out]', t);
     const names = { 200: 'ExtraLight', 300: 'Light', 400: 'Regular', 500: 'Medium', 600: 'SemiBold', 700: 'Bold' };
     const apply = () => {
-      const fam = $('[data-k=family]', t).value, w = $('[data-k=weight]', t).value, s = $('[data-k=size]', t).value;
+      const fam = $('[data-k=family]', t).value, slider = $('[data-k=weight]', t), mar = fam.includes('display'), s = $('[data-k=size]', t).value;
+      slider.disabled = mar; const w = mar ? 400 : slider.value;
       const lat = $('.lat', sample); lat.style.fontFamily = fam; lat.style.fontWeight = w; lat.style.fontSize = s + 'px'; lat.style.lineHeight = Math.round(s * 1.25) + 'px';
       const ar = $('.ar', sample); ar.style.fontWeight = Math.max(400, Math.min(700, w)); ar.style.fontSize = Math.round(s * 0.875) + 'px'; ar.style.lineHeight = Math.round(s * 1.375) + 'px';
-      out.textContent = `${names[w]} · ${w}`;
+      const aw = Math.max(400, Math.min(700, w));
+      out.textContent = mar ? 'Regular · one weight' : `${names[w]} · ${w}`;
+      $('[data-tcap]', t).textContent = `Latin: ${mar ? 'Marcellus' : 'Readex Pro'} ${names[w]} at ${s} px. Arabic: Markazi Text ${names[aw]} at ${Math.round(s * 0.875)} px.`;
     };
-    t.addEventListener('input', apply);
+    t.addEventListener('input', apply); t.addEventListener('change', apply); apply();
     t.querySelectorAll('[data-script]').forEach(btn => btn.addEventListener('click', () => {
       t.querySelectorAll('[data-script]').forEach(b => b.classList.toggle('on', b === btn));
       $('.lat', sample).style.display = btn.dataset.script === 'lat' ? '' : 'none';

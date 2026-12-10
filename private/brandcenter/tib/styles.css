@@ -4,7 +4,7 @@
   --sand:#D2C5B5; --cream-text:#E3DAD3; --cream:#F2EEE8; --taupe:#A79885;
   --bronze:#6A4C1A; --gold:#886835; --panel:#ECE5D8; --panel-active:#E0D6C6;
   --line:#CFC5B8; --text-2:#685D54; --success:#91BE9F; --error:#D29886; --do:#326445; --dont:#8A4432;
-  --f-display:"Marcellus",serif; --f-sc:"Marcellus SC",serif; --f-text:"Readex Pro Variable","Readex Pro",sans-serif; --f-ar:"Markazi Text Variable","Markazi Text",serif;
+  --f-display:"Marcellus",serif; --f-sc:"Marcellus",serif; --f-text:"Readex Pro Variable","Readex Pro",sans-serif; --f-ar:"Markazi Text Variable","Markazi Text",serif;
   --header-h:48px; --side-w:288px; --col:64px; --gutter:32px; --content:1504px;
   --icon-line:#7F5E27; --icon-accent:#886835;
 }
@@ -398,3 +398,5 @@ table.gen td{padding:14px 16px 14px 0}
 .rule .cb-btn{margin-top:16px;align-self:flex-start}
 .linecard{min-height:0;padding:40px;gap:16px;max-width:960px}
 .lc-line{font:400 clamp(28px,3vw,40px)/1.2 var(--f-display);color:var(--deep-green)}
+.t-out{white-space:nowrap;min-width:150px}
+.tester input[type=range]:disabled{opacity:.35;cursor:not-allowed}

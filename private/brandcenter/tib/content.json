@@ -798,7 +798,7 @@
           "type": "specimen-columns",
           "id": "subfamilies",
           "heading": "Subfamilies",
-          "body": "Readex Pro is a variable family with six named weights. Markazi Text has four weights for Arabic. Marcellus comes in one weight with a small-caps companion for labels.",
+          "body": "Readex Pro is a variable family with six named weights. Markazi Text has four weights for Arabic. Marcellus comes in one weight; for labels, set it in uppercase, tracked +80.",
           "columns": [
             {
               "family": "Readex Pro",
@@ -873,25 +873,6 @@
                   "text": "& ? ! @ % €"
                 }
               ]
-            },
-            {
-              "family": "Marcellus SC",
-              "role": "Latin · Labels, very occasional use",
-              "font": "marcellus-sc",
-              "items": [
-                {
-                  "text": "Marcellus SC Regular"
-                },
-                {
-                  "text": "Halal · screened"
-                },
-                {
-                  "text": "Trade. Invest. Build."
-                },
-                {
-                  "text": "Since 2026"
-                }
-              ]
             }
           ]
         },
@@ -902,8 +883,7 @@
           "body": "Try the families at real sizes. Readex Pro and Markazi Text are paired by size and weight, so a line in either script feels the same.",
           "latin": "Invest with a clear conscience. Halal portfolios, explained in plain words.",
           "arabic": "استثمر بضميرٍ مرتاح. محافظ حلال نشرحها بكلمات بسيطة.",
-          "pangram": "The quick brown fox jumps over the lazy dog  0123456789",
-          "caption": "Latin: Readex Pro Regular at 64 px. Arabic: Markazi Text Regular at 56 px."
+          "pangram": "The quick brown fox jumps over the lazy dog  0123456789"
         },
         {
           "type": "feature-cards",
@@ -935,8 +915,8 @@
             {
               "sample": "Halal",
               "font": "marcellus-sc",
-              "title": "Small caps labels",
-              "body": "Marcellus SC, tracked +80, for short labels."
+              "title": "Uppercase labels",
+              "body": "Marcellus in uppercase, tracked +80, for short labels."
             }
           ]
         },
@@ -944,7 +924,7 @@
           "type": "lists",
           "id": "language-support",
           "heading": "Language support",
-          "body": "Readex Pro covers Latin, Latin Extended and Vietnamese. Markazi Text covers Arabic and Latin and sets every Arabic line. Marcellus and Marcellus SC cover Latin and Latin Extended for display.",
+          "body": "Readex Pro covers Latin, Latin Extended and Vietnamese. Markazi Text covers Arabic and Latin and sets every Arabic line. Marcellus covers Latin and Latin Extended for display.",
           "columns": [
             {
               "title": "Readex Pro",
@@ -955,7 +935,7 @@
               ]
             },
             {
-              "title": "Marcellus · Marcellus SC",
+              "title": "Marcellus",
               "items": [
                 "Latin",
                 "Latin Extended"
@@ -983,10 +963,6 @@
             {
               "label": "Marcellus on Google Fonts",
               "href": "https://fonts.google.com/specimen/Marcellus"
-            },
-            {
-              "label": "Marcellus SC on Google Fonts",
-              "href": "https://fonts.google.com/specimen/Marcellus+SC"
             },
             {
               "label": "Markazi Text on Google Fonts",
@@ -1029,7 +1005,7 @@
           "items": [
             {
               "title": "Sentence case, always",
-              "body": "Headlines, buttons, navigation and body text are always in sentence case. Uppercase is the exception, used only when needed: small tags and labels, or Marcellus in print for extra elegance. Marcellus SC labels are always tracked +80."
+              "body": "Headlines, buttons, navigation and body text are always in sentence case. Uppercase is the exception, used only when needed: small tags and labels, or Marcellus in print for extra elegance. Marcellus labels in uppercase are always tracked +80."
             },
             {
               "title": "Align to the start",
@@ -1088,7 +1064,7 @@
             {
               "token": "label-01",
               "spec": "12 / 16 · +80",
-              "family": "Marcellus SC",
+              "family": "Marcellus, uppercase",
               "font": "marcellus-sc",
               "size": 12,
               "lh": 16,
@@ -1173,7 +1149,7 @@
           "type": "core-mosaic",
           "id": "green-at-the-core",
           "heading": "Green at the core",
-          "body": "Deep Green leads. Night Plum and Gold are the signatures, Deep Dark adds depth, and Craft, Snow and Sand are the neutrals, with Mint (Green 10) as the soft field. Five families of five steps extend them for interface and print, from 10 (lightest) to 100 (darkest).",
+          "body": "Every colour in the TIB palette, from 10 (lightest) to 100 (darkest). How each one is used is set out below.",
           "cells": [
             {
               "name": "Deep Green",
@@ -2519,7 +2495,7 @@
         "logo/brokerage-lockup",
         "logo/symbol"
       ],
-      "lead": "A lighter partner to the TIB lockup: the scale with The Islamic Brokerage set in Marcellus SC. It suits calm, light and editorial pieces, and signs off a post without weighing it down.",
+      "lead": "A lighter partner to the TIB lockup: the scale with The Islamic Brokerage set in Marcellus uppercase. It suits calm, light and editorial pieces, and signs off a post without weighing it down.",
       "hero": {
         "type": "logo",
         "bg": "#F0EBE3",
@@ -4263,7 +4239,7 @@
             },
             {
               "title": "Fonts",
-              "body": "Marcellus, Marcellus SC, Readex Pro and Markazi Text, all under the SIL Open Font License.",
+              "body": "Marcellus, Readex Pro and Markazi Text, all under the SIL Open Font License.",
               "formats": [],
               "href": "#typography-typeface",
               "cta": "View"
@@ -4302,7 +4278,9 @@
                 "Reordered Why people choose TIB (Principles first) and Personality.",
                 "Colour page: light-led hero, why these colours, full palette grid and the Gold rule are back; old product screens, tone-on-tone row, product and gradient colour tables removed.",
                 "Accessibility: list numbers now in Gold so they pass contrast; “Decorative only” is now “Not for text”.",
-                "Colour page: jump links to Palette, Using colour, Accessibility and Specifications."
+                "Colour page: jump links to Palette, Using colour, Accessibility and Specifications.",
+                "Typography: Marcellus SC retired; labels use Marcellus in uppercase, tracked +80. Type tester readout fixed.",
+                "Messaging: copy buttons on all external copy; boilerplate and About us in copy-ready blocks."
               ]
             },
             {
@@ -4542,7 +4520,7 @@
             ],
             [
               "Labels",
-              "Marcellus SC 12 · +80 · Gold"
+              "Marcellus uppercase 12 · +80 · Gold"
             ]
           ],
           "note": "Values measured from the current dark app screens."
@@ -4766,7 +4744,7 @@
             ],
             [
               "label-01",
-              "Marcellus SC · +80",
+              "Marcellus uppercase · +80",
               "Markazi Text 500",
               "12 / 16",
               "Section labels"
@@ -4959,7 +4937,7 @@
             ],
             [
               "Labels",
-              "Marcellus SC 12 · +80 · Gold"
+              "Marcellus uppercase 12 · +80 · Gold"
             ]
           ],
           "note": "Values measured from the current dark app screens."
