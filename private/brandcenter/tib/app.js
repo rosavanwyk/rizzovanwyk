@@ -219,6 +219,7 @@
 
     phones: b => head(b) + `<div class="content" style="display:grid;grid-template-columns:${b.items.length > 3 ? 'repeat(6,minmax(0,1fr))' : 'repeat(3,minmax(0,320px))'};gap:${b.items.length > 3 ? 32 : 64}px">${b.items.map(i => `<figure><div class="phone" style="aspect-ratio:${b.items.length > 3 ? '224/560' : '320/640'}"><img src="${esc(i.src)}" alt="${esc(i.caption)}" loading="lazy"></div>${cap(i.caption)}</figure>`).join('')}</div>`,
 
+    'copy-block': b => head(b) + `<div class="content copyblocks">${b.items.map(i => `<div class="card cb"><div class="cb-top"><h4>${esc(i.title)}</h4><button type="button" class="cb-btn" data-copy="${esc(i.body)}" aria-label="Copy ${esc(i.title)}">Copy</button></div><p class="cb-text">${esc(i.body)}</p></div>`).join('')}</div>`,
     cards: b => head(b) + `<div class="content cols c${b.columns || 3}">${b.items.map(i => `<${i.href ? `a href="${esc(i.href)}"` : 'div'} class="card">${i.label ? `<p class="cap" style="margin:0 0 8px">${esc(i.label)}</p>` : ''}<h4>${esc(i.title)}${tag(i.tag)}</h4><p>${esc(i.body)}</p>${i.meta ? `<p class="cap">${esc(i.meta)}</p>` : ''}${i.href ? '<span class="arrow">→</span>' : ''}</${i.href ? 'a' : 'div'}>`).join('')}</div>`,
 
     table: b => head(b) + `<div class="content tbl-wrap"><table class="gen"><tr>${b.columns.map((c, j) => `<th style="width:${j === 0 ? 2 : 1}fr">${esc(c)}</th>`).join('')}</tr>${b.rows.map(r => `<tr>${r.map((v, j) => `<td class="${j ? 't2' : 'k'}">${esc(v)}</td>`).join('')}</tr>`).join('')}</table></div>${cap(b.caption)}`,
@@ -354,7 +355,7 @@
     e.preventDefault(); document.getElementById(a.dataset.s)?.scrollIntoView({ behavior: 'smooth' });
   });
   document.addEventListener('click', async e => {
-    const c = e.target.closest('.hex-copy'); if (!c) return;
+    const c = e.target.closest('.hex-copy, .cb-btn'); if (!c) return;
     e.preventDefault(); e.stopPropagation();
     try { await navigator.clipboard.writeText(c.dataset.copy); } catch (err) { const ta = document.createElement('textarea'); ta.value = c.dataset.copy; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (x) { /* ignore */ } ta.remove(); }
     const was = c.textContent; c.textContent = 'Copied'; c.classList.add('done'); setTimeout(() => { c.textContent = was; c.classList.remove('done'); }, 1200);

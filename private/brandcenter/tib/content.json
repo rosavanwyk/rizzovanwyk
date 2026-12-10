@@ -471,24 +471,30 @@
           ]
         },
         {
-          "type": "rules",
+          "type": "copy-block",
           "id": "boilerplate",
           "heading": "Boilerplate",
+          "tag": "external",
+          "body": "Use as written. Copy the version that fits the space.",
           "items": [
             {
               "title": "One line",
               "body": "TIB is where to build wealth in line with your faith using intelligent financial tools."
             }
-          ],
-          "body": "Use as written.",
-          "tag": "external"
+          ]
         },
         {
-          "type": "text",
+          "type": "copy-block",
           "id": "about-us",
           "heading": "About us",
           "tag": "external",
-          "body": "TIB makes ethical finance the easiest choice.\n\nRooted in timeless Shariah principles, TIB is here to eliminate the Halal Tax, the premium you pay for sticking to your ethics. For too long, brokers and banks have been benefitting by charging you for practicing your faith through your finances. So you’ve been paying a premium for sticking to your ethics, because that is what’s best for you and your legacy.\n\nTIB is here to stop that.\n\nShariah-compliant trading, investing and saving should be fairly priced and accessible to all. So TIB brings you the platform that unites access to the world of options with transparent pricing to build a portfolio you are proud of.\n\nTrade, Invest and Build all in one place. Access only Shariah-compliant options, and build wealth you’re glad to see grow.\n\nTIB is where your ethics are great for your wealth."
+          "body": "For the website, press and partner pages.",
+          "items": [
+            {
+              "title": "About us",
+              "body": "TIB makes ethical finance the easiest choice.\n\nRooted in timeless Shariah principles, TIB is here to eliminate the Halal Tax, the premium you pay for sticking to your ethics. For too long, brokers and banks have been benefitting by charging you for practicing your faith through your finances. So you’ve been paying a premium for sticking to your ethics, because that is what’s best for you and your legacy.\n\nTIB is here to stop that.\n\nShariah-compliant trading, investing and saving should be fairly priced and accessible to all. So TIB brings you the platform that unites access to the world of options with transparent pricing to build a portfolio you are proud of.\n\nTrade, Invest and Build all in one place. Access only Shariah-compliant options, and build wealth you’re glad to see grow.\n\nTIB is where your ethics are great for your wealth."
+            }
+          ]
         },
         {
           "type": "text",

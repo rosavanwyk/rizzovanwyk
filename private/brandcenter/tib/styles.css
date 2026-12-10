@@ -387,3 +387,10 @@ table.gen td{padding:14px 16px 14px 0}
 .mc[style*="#F6F5F3"]{box-shadow:inset 0 0 0 1px var(--line)}
 .side li a:hover{background:var(--cream)}
 .anchors{display:flex;flex-wrap:wrap;gap:8px 32px;border-left:0;grid-column:1/-1}.anchors a{padding:0;border-bottom:1px solid var(--line)}.anchors a:hover{text-decoration:none;border-color:var(--deep-green)}
+.copyblocks{display:flex;flex-direction:column;gap:24px;max-width:960px}
+.card.cb{min-height:0;gap:20px;padding:40px}
+.cb-top{display:flex;align-items:baseline;justify-content:space-between;gap:24px}
+.cb-text{font:400 20px/30px var(--f-text);white-space:pre-line;max-width:62ch}
+.cb-btn{font:500 14px/20px var(--f-text);background:none;border:0;padding:6px 0;color:var(--deep-green);cursor:pointer;border-bottom:1px solid currentColor}
+.cb-btn:focus-visible{outline:2px solid var(--deep-green);outline-offset:4px}
+.cb-btn.done{border-color:transparent}
