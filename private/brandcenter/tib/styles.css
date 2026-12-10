@@ -407,3 +407,5 @@ table.gen td{padding:14px 16px 14px 0}
 /* Snow is the page colour: outline anything filled with it, and the light-led balance bar as one box */
 .bal-bar{outline:1px solid var(--line);outline-offset:-1px}
 [style*="background:#F6F5F3"],[style*="background:#f6f5f3"],[style*="background: #F6F5F3"]{outline:1px solid var(--line);outline-offset:-1px}
+.statement .st-copy{position:absolute;top:24px;right:32px}
+.hero-full.legacy .hero-logo{aspect-ratio:1632/557}

@@ -201,22 +201,6 @@
       "lead": "TIB helps people invest, save and build wealth in line with their values: fairly, transparently and responsibly.",
       "blocks": [
         {
-          "type": "legend",
-          "id": "copy-tags",
-          "heading": "Internal and external copy",
-          "body": "Every piece of copy in this section is tagged, so you know what can be published.",
-          "items": [
-            {
-              "tag": "external",
-              "body": "Customer-facing. Use word for word."
-            },
-            {
-              "tag": "internal",
-              "body": "Guides the team. Don’t publish as written."
-            }
-          ]
-        },
-        {
           "type": "statement",
           "id": "line",
           "text": "Trade. Invest. Build.",
@@ -300,22 +284,6 @@
       "title": "Brand story",
       "lead": "TIB is The Islamic Brokerage: one place for all your investments and savings, wherever you are on your financial journey.",
       "blocks": [
-        {
-          "type": "legend",
-          "id": "copy-tags-story",
-          "heading": "Internal and external copy",
-          "body": "Every piece of copy in this section is tagged, so you know what can be published.",
-          "items": [
-            {
-              "tag": "external",
-              "body": "Customer-facing. Use word for word."
-            },
-            {
-              "tag": "internal",
-              "body": "Guides the team. Don’t publish as written."
-            }
-          ]
-        },
         {
           "type": "text",
           "id": "at-a-glance",
@@ -453,22 +421,6 @@
       "title": "Messaging",
       "lead": "Everything we say grows from one positioning: TIB makes it possible to build wealth in line with faith.",
       "blocks": [
-        {
-          "type": "legend",
-          "id": "copy-tags-messaging",
-          "heading": "Internal and external copy",
-          "body": "Every piece of copy in this section is tagged, so you know what can be published.",
-          "items": [
-            {
-              "tag": "external",
-              "body": "Customer-facing. Use word for word."
-            },
-            {
-              "tag": "internal",
-              "body": "Guides the team. Don’t publish as written."
-            }
-          ]
-        },
         {
           "type": "statement",
           "id": "core-message",
@@ -1748,16 +1700,13 @@
               "demo": "clarity",
               "title": "Prioritize clarity.",
               "body": "Always ensure sufficient contrast and legibility. Color should support the message, never compete with it."
+            },
+            {
+              "demo": "field",
+              "title": "Gold is never a field.",
+              "body": "Gold marks only the key figure, the term, the symbol or a fine line. Text stays in Craft on dark and Deep Green on light. The logo alone may sit on Gold 30 or Gold 70."
             }
           ]
-        },
-        {
-          "type": "figure",
-          "id": "gold-never-a-field",
-          "src": "assets/v3/color--rules-gold.jpg",
-          "alt": "4.25% in Gold on Deep Green: Gold marks only the key figure",
-          "caption": "Gold is never a field for text-led pieces; the logo alone may sit on Gold 30 or Gold 70. Gold marks only the key figure, the term, the symbol or a fine line. Text stays in Craft on dark and in Deep Green on light; never Gold for paragraphs, labels or the regulatory line.",
-          "aspect": "1504 / 240"
         },
         {
           "type": "image-grid",
@@ -2193,11 +2142,6 @@
         "logo/symbol"
       ],
       "lead": "The lockup joins the scale, whose beam and stand form a T, with the TIB wordmark. It is our signature on everything we make: always the same drawing, the same spacing and one colour.",
-      "hero": {
-        "type": "image",
-        "src": "assets/hero/logo-tib-lockup-v5.jpg",
-        "alt": "TIB lockup in Gold on Deep Green"
-      },
       "blocks": [
         {
           "type": "logo-tiles",
@@ -2586,25 +2530,6 @@
             {
               "src": "assets/v7/brokerage-ex-6.jpg",
               "caption": "Snow · Symbol at the top, one-line wordmark below"
-            }
-          ]
-        },
-        {
-          "type": "rules",
-          "id": "colour",
-          "heading": "Colour",
-          "items": [
-            {
-              "title": "On light fields",
-              "body": "Deep Dark on Craft, Snow or Mint. This is the default."
-            },
-            {
-              "title": "On dark fields",
-              "body": "Craft, Sand or Gold on Deep Green, Deep Dark or Night Plum."
-            },
-            {
-              "title": "On photography",
-              "body": "Craft on a calm, darker part of the image; Deep Dark on light, creamy areas. Keep it clear of faces."
             }
           ]
         },

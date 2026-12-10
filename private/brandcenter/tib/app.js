@@ -67,7 +67,7 @@
 
     buttons: b => head(b) + `<div class="content btns">${b.items.map(i => `<a class="btn" href="${esc(i.href)}" target="_blank" rel="noopener"><span>${esc(i.label)}</span><span>→</span></a>`).join('')}</div>`,
 
-    rules: b => head(b) + `<div class="content cols c3" style="row-gap:64px">${b.items.map((i, n) => `<div>${b.numbered ? `<div aria-hidden="true" style="font:400 80px/80px var(--f-display);color:var(--gold);margin-bottom:32px">0${n + 1}</div>` : ''}<div class="rule"><h3>${esc(i.title)}${tag(i.tag)}</h3><p>${txt(i.body)}</p>${copyExt(i.tag, i.copy || i.body)}</div></div>`).join('')}</div>`,
+    rules: b => head(b) + `<div class="content cols c3" style="row-gap:64px">${b.items.map((i, n) => `<div>${b.numbered ? `<div aria-hidden="true" style="font:400 80px/80px var(--f-display);color:var(--gold);margin-bottom:32px">0${n + 1}</div>` : ''}<div class="rule"><h3>${esc(i.title)}${tag(i.tag)}</h3><p>${txt(i.body)}</p></div></div>`).join('')}</div>`,
 
     'type-scale': b => `<table class="scale"><tr><th>Token</th><th>Size / line height</th><th>Family</th><th>Example</th></tr>${b.rows.map(r => `<tr><td class="tk">${esc(r.token)}</td><td class="t2">${esc(r.spec)}</td><td class="t2">${esc(r.family)}</td><td style="font:400 ${r.size}px/${r.lh}px ${fontVar[r.font]};${r.tracking ? `letter-spacing:${r.tracking}em` : ''}">${esc(r.sample || 'Trade. Invest. Build.')}</td></tr>`).join('')}</table>${b.note ? `<p class="t2" style="margin-top:24px;font-size:14px">${esc(b.note)}</p>` : ''}`,
 
@@ -120,6 +120,7 @@
         anchor: `<div class="pd" style="background:#021208;display:flex;align-items:center;justify-content:center">${svg('lockup', '#F0EBE3', 44)}</div>`,
         restraint: `<div class="pd pd-type" style="background:#C5DACD;color:#021208"><span>Trade. Invest. Build.</span></div>`,
         gold: `<div class="pd pd-type" style="background:#021208;color:#F0EBE3"><span class="pd-fig" style="color:#C7AA7E">0%</span><span class="pd-sm">commission on US stock and ETF trades</span></div>`,
+        field: `<div class="pd pd-type" style="background:#021208;color:#F0EBE3"><span class="pd-fig" style="color:#C7AA7E">4.25%</span><span class="pd-sm" style="border-top:1px solid #C7AA7E;padding-top:10px">Gold marks the figure. The field stays Deep Green.</span></div>`,
         clarity: `<div class="pd" style="display:flex"><div class="pd-aa" style="background:#F0EBE3;color:#021208">Aa<small>16.2:1 · Pass</small></div><div class="pd-aa" style="background:#F0EBE3;color:#999187">Aa<small style="color:#021208">2.6:1 · Fail</small></div></div>`
       };
       return head(b) + `<div class="content principles">${b.items.map((i, n) => `<div>${demo[i.demo] || ''}<div class="rule" style="margin-top:20px"><h3>0${n + 1}  ${esc(i.title)}</h3><p>${esc(i.body)}</p></div></div>`).join('')}</div>`;
@@ -228,7 +229,7 @@
 
     compare: b => head(b) + `<div class="content cols c2">${[[b.left, 0, 'do'], [b.right, 1, 'dont']].map(([lab, k, cls]) => `<div><div class="verdict ${cls}"></div><p style="font-size:14px;font-weight:500;margin:8px 0 12px">${esc(lab)}</p>${b.rows.map(r => `<p class="cmp ${k ? 't2' : ''}">${esc(r[k])}</p>`).join('')}</div>`).join('')}</div>`,
 
-    statement: b => `${b.tag || b.caption ? `<div class="statement-cap">${tag(b.tag)}${cap(b.caption)}${copyExt(b.tag, b.text)}</div>` : ''}<div class="statement"${b.id ? ` id="${b.id}"` : ''}><p class="lat">${esc(b.text)}</p>${b.arabic ? `<p class="ar" dir="rtl">${esc(b.arabic)}</p>` : ''}</div>`,
+    statement: b => `${b.tag || b.caption ? `<div class="statement-cap">${tag(b.tag)}${cap(b.caption)}</div>` : ''}<div class="statement"${b.id ? ` id="${b.id}"` : ''}>${b.tag === 'external' ? `<button type="button" class="cb-btn st-copy" data-copy="${esc(b.text)}" aria-label="Copy: ${esc(b.text)}">Copy text</button>` : ''}<p class="lat">${esc(b.text)}</p>${b.arabic ? `<p class="ar" dir="rtl">${esc(b.arabic)}</p>` : ''}</div>`,
 
     faq: b => head(b) + `<div class="content">${b.items.map(i => `<div class="faq grid"><h3>${esc(i.q)}</h3><p>${esc(i.a)}</p></div>`).join('')}</div>`,
 
