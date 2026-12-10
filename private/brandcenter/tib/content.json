@@ -199,13 +199,6 @@
       "lead": "TIB helps people invest, save and build wealth in line with their values: fairly, transparently and responsibly.",
       "blocks": [
         {
-          "type": "statement",
-          "id": "line",
-          "text": "Trade. Invest. Build.",
-          "caption": "Our line. Use it once per piece, as the sign-off, written exactly like this.",
-          "tag": "external"
-        },
-        {
           "type": "legend",
           "id": "copy-tags",
           "heading": "Internal and external copy",
@@ -213,13 +206,20 @@
           "items": [
             {
               "tag": "external",
-              "body": "Customer-facing. Use it word for word in the app, on the website and in campaigns."
+              "body": "Customer-facing. Use word for word."
             },
             {
               "tag": "internal",
-              "body": "Guides the team. Use it to brief and to decide, but don’t publish it as written."
+              "body": "Guides the team. Don’t publish as written."
             }
           ]
+        },
+        {
+          "type": "statement",
+          "id": "line",
+          "text": "Trade. Invest. Build.",
+          "caption": "Our line. Use it once per piece, as the sign-off, written exactly like this.",
+          "tag": "external"
         },
         {
           "type": "rules",
@@ -253,16 +253,12 @@
           "tag": "internal"
         },
         {
-          "type": "rules",
+          "type": "line-card",
           "id": "promise",
           "heading": "Promise",
           "tag": "internal",
-          "items": [
-            {
-              "title": "Financial possibilities grounded in timeless principles.",
-              "body": "Speaks to the range of what TIB makes possible, and works with the mission."
-            }
-          ]
+          "text": "Financial possibilities grounded in timeless principles.",
+          "note": "Speaks to the range of what TIB makes possible, and works with the mission."
         },
         {
           "type": "rules",
@@ -302,6 +298,22 @@
       "title": "Brand story",
       "lead": "TIB is The Islamic Brokerage: one place for all your investments and savings, wherever you are on your financial journey.",
       "blocks": [
+        {
+          "type": "legend",
+          "id": "copy-tags-story",
+          "heading": "Internal and external copy",
+          "body": "Every piece of copy in this section is tagged, so you know what can be published.",
+          "items": [
+            {
+              "tag": "external",
+              "body": "Customer-facing. Use word for word."
+            },
+            {
+              "tag": "internal",
+              "body": "Guides the team. Don’t publish as written."
+            }
+          ]
+        },
         {
           "type": "text",
           "id": "at-a-glance",
@@ -440,6 +452,22 @@
       "lead": "Everything we say grows from one positioning: TIB makes it possible to build wealth in line with faith.",
       "blocks": [
         {
+          "type": "legend",
+          "id": "copy-tags-messaging",
+          "heading": "Internal and external copy",
+          "body": "Every piece of copy in this section is tagged, so you know what can be published.",
+          "items": [
+            {
+              "tag": "external",
+              "body": "Customer-facing. Use word for word."
+            },
+            {
+              "tag": "internal",
+              "body": "Guides the team. Don’t publish as written."
+            }
+          ]
+        },
+        {
           "type": "statement",
           "id": "core-message",
           "text": "Build wealth in line with your faith",
@@ -495,12 +523,6 @@
               "body": "TIB makes ethical finance the easiest choice.\n\nRooted in timeless Shariah principles, TIB is here to eliminate the Halal Tax, the premium you pay for sticking to your ethics. For too long, brokers and banks have been benefitting by charging you for practicing your faith through your finances. So you’ve been paying a premium for sticking to your ethics, because that is what’s best for you and your legacy.\n\nTIB is here to stop that.\n\nShariah-compliant trading, investing and saving should be fairly priced and accessible to all. So TIB brings you the platform that unites access to the world of options with transparent pricing to build a portfolio you are proud of.\n\nTrade, Invest and Build all in one place. Access only Shariah-compliant options, and build wealth you’re glad to see grow.\n\nTIB is where your ethics are great for your wealth."
             }
           ]
-        },
-        {
-          "type": "text",
-          "id": "status",
-          "heading": "Status",
-          "body": "Draft for review by the TIB brand, compliance and Shariah teams. Figures marked [x] are to be confirmed by Product."
         }
       ],
       "tabs": [
@@ -509,8 +531,7 @@
         "brand/messaging",
         "brand/voice-and-tone",
         "brand/content-guidelines"
-      ],
-      "navBadge": "TBD"
+      ]
     },
     {
       "slug": "brand/voice-and-tone",
