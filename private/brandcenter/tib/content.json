@@ -2996,7 +2996,7 @@
           "id": "tonal-moodboard",
           "heading": "Tonal moodboard",
           "body": "The tone to aim for: natural, warm light, creams and soft neutrals, and calm, contained expressions. Use it to brief photographers and to check a selection before it goes out.",
-          "columns": 3,
+          "columns": 4,
           "aspect": "4 / 5",
           "items": [
             {
@@ -3016,29 +3016,15 @@
             },
             {
               "src": "assets/v5/mood-light/l06.jpg"
-            }
-          ]
-        },
-        {
-          "type": "image-grid",
-          "id": "tonal-moodboard-2",
-          "columns": 2,
-          "aspect": "793 / 490",
-          "items": [
-            {
-              "src": "assets/v5/mood/m01.jpg"
             },
             {
-              "src": "assets/v5/mood/m02.jpg"
-            }
-          ]
-        },
-        {
-          "type": "image-grid",
-          "id": "tonal-moodboard-3",
-          "columns": 4,
-          "aspect": "4 / 5",
-          "items": [
+              "src": "assets/v5/mood/m01.jpg",
+              "position": "38% center"
+            },
+            {
+              "src": "assets/v5/mood/m02.jpg",
+              "position": "62% center"
+            },
             {
               "src": "assets/v5/mood/m03.jpg"
             },
