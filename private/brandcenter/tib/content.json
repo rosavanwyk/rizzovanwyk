@@ -80,7 +80,6 @@
       "section": "Color",
       "pages": [
         "color",
-        "color/balance-combinations",
         "color/working-with-color",
         "color/technical"
       ],
@@ -1528,7 +1527,6 @@
       ],
       "tabs": [
         "color",
-        "color/balance-combinations",
         "color/working-with-color",
         "color/technical"
       ]
@@ -1536,10 +1534,10 @@
     {
       "section": "Color",
       "area": "brand",
-      "slug": "color/balance-combinations",
-      "title": "Color balance and combinations",
-      "navLabel": "Color balance and combinations",
-      "lead": "How much of each color to use, and which colors work together.",
+      "slug": "color/working-with-color",
+      "title": "Working with color",
+      "navLabel": "Working with color",
+      "lead": "How much of each color to use, which colors work together, and the rules that keep it consistent in real layouts.",
       "blocks": [
         {
           "type": "balance",
@@ -1720,23 +1718,7 @@
               "body": "Secondary fields, cards and photo frames. Never the lead."
             }
           ]
-        }
-      ],
-      "tabs": [
-        "color",
-        "color/balance-combinations",
-        "color/working-with-color",
-        "color/technical"
-      ]
-    },
-    {
-      "section": "Color",
-      "area": "brand",
-      "slug": "color/working-with-color",
-      "title": "Working with color",
-      "navLabel": "Working with color",
-      "lead": "Color in real layouts, the rules that keep it consistent, and what to avoid.",
-      "blocks": [
+        },
         {
           "type": "principles",
           "id": "working-with-color",
@@ -1855,7 +1837,6 @@
       ],
       "tabs": [
         "color",
-        "color/balance-combinations",
         "color/working-with-color",
         "color/technical"
       ]
@@ -2197,7 +2178,6 @@
       ],
       "tabs": [
         "color",
-        "color/balance-combinations",
         "color/working-with-color",
         "color/technical"
       ]
@@ -4321,7 +4301,7 @@
                 "Colour page: jump links to Palette, Using colour, Accessibility and Specifications.",
                 "Typography: Marcellus SC retired; labels use Marcellus in uppercase, tracked +80. Type tester readout fixed.",
                 "Messaging: copy buttons on all external copy; boilerplate and About us in copy-ready blocks.",
-                "Color is now four pages: Our colors, Color balance and combinations, Working with color, and Technical considerations."
+                "Color is now three pages: Our colors, Working with color (balance, combinations and use), and Technical considerations."
               ]
             },
             {
