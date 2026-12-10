@@ -2515,6 +2515,40 @@
           "alt": "The secondary logo on Craft, on Deep Green and as a sign-off on a post"
         },
         {
+          "type": "image-grid",
+          "id": "more-examples",
+          "heading": "More examples",
+          "body": "The lockup across the palette: centred as a cover, split to the edges, or as a quiet sign-off.",
+          "columns": 3,
+          "aspect": "4 / 5",
+          "items": [
+            {
+              "src": "assets/v7/brokerage-ex-1.jpg",
+              "caption": "Craft · Gold symbol, Deep Green wordmark, centred"
+            },
+            {
+              "src": "assets/v7/brokerage-ex-2.jpg",
+              "caption": "Deep Green · Gold symbol, Sand wordmark, split to the edges"
+            },
+            {
+              "src": "assets/v7/brokerage-ex-3.jpg",
+              "caption": "Craft · Sign-off on a headline piece, one-line lockup"
+            },
+            {
+              "src": "assets/v7/brokerage-ex-4.jpg",
+              "caption": "Sand · Craft symbol, Deep Green wordmark, corners"
+            },
+            {
+              "src": "assets/v7/brokerage-ex-5.jpg",
+              "caption": "Deep Dark · Gold symbol, Sand wordmark, sign-off"
+            },
+            {
+              "src": "assets/v7/brokerage-ex-6.jpg",
+              "caption": "Snow · Symbol at the top, one-line wordmark below"
+            }
+          ]
+        },
+        {
           "type": "rules",
           "id": "colour",
           "heading": "Colour",
