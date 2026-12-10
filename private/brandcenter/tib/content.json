@@ -3,7 +3,7 @@
     "brand": "TIB",
     "name": "Digital Brand Book",
     "sidebarTitle": "The\nIslamic\nBrokerage",
-    "updated": "Last updated 7 December 2026",
+    "updated": "Last updated 10 December 2026",
     "topNav": [
       {
         "label": "Brand center",
@@ -203,58 +203,64 @@
           "id": "line",
           "text": "Trade. Invest. Build.",
           "caption": "Our line. Use it once per piece, as the sign-off, written exactly like this.",
-          "tone": "mint"
+          "tag": "external"
+        },
+        {
+          "type": "legend",
+          "id": "copy-tags",
+          "heading": "Internal and external copy",
+          "body": "Every piece of copy in this section is tagged, so you know what can be published.",
+          "items": [
+            {
+              "tag": "external",
+              "body": "Customer-facing. Use it word for word in the app, on the website and in campaigns."
+            },
+            {
+              "tag": "internal",
+              "body": "Guides the team. Use it to brief and to decide, but don’t publish it as written."
+            }
+          ]
         },
         {
           "type": "rules",
           "id": "foundations",
           "heading": "Purpose, mission and vision",
-          "body": "Why we exist, what we do every day and the future we want.",
+          "body": "Why we exist, what we do every day and the future we want. Mission and vision each have options for review with TIB.",
           "numbered": true,
           "items": [
             {
               "title": "Purpose",
-              "body": "To make sure no one has to choose between building wealth and staying true to their faith.\n\nFor too long, Muslims have paid more to manage their money in line with their beliefs, through higher fees, weaker technology and uncertainty about Shariah compliance. Internally, we call this the Halal Tax. TIB exists to end it."
+              "body": "To make sure no one has to choose between building wealth and staying true to their faith.\n\nFor too long, Muslims have paid more to manage their money in line with their beliefs, through higher fees, weaker technology and uncertainty about Shariah compliance. Internally, we call this the Halal Tax. TIB exists to end it.",
+              "tag": "internal"
             },
             {
               "title": "Mission",
-              "body": "Give Muslims an equal shot at building their legacy. Simple, fair and accessible, guided throughout by Shariah principles: a premium experience where you can trade, invest, save and spend, without worrying whether your money is acting against your values."
+              "body": "Option 1 · To rebuild the world’s financial possibilities through timeless principles.\n\nOption 2 · To make financial possibilities built on timeless Shariah principles accessible to all.\n\nOption 3 · To bring financial possibilities built on timeless Shariah principles within everyone’s reach.",
+              "tag": "external"
             },
             {
               "title": "Vision",
-              "body": "To be the second wallet for Muslims: the AMEX and the Robinhood of the Islamic world, in one. Not only because values belong in your finances, but because fair finance makes financial sense. Designed for the globally connected Muslim, a reflection of the UAE’s melting pot, with no hidden fees and an honest product people trust."
+              "body": "Option 1 · To create a future where Shariah-guided finance is a natural choice for everyone.\n\nOption 2 · To make ethical finance the easiest choice.",
+              "tag": "external"
             }
           ]
-        },
-        {
-          "type": "statement",
-          "id": "one-line",
-          "text": "Rooted in Islamic principles. Designed for everyone.",
-          "caption": "Who we are, in one line.",
-          "tone": "snow"
         },
         {
           "type": "text",
           "id": "positioning",
           "heading": "Positioning",
-          "body": "TIB makes it possible to build wealth in line with faith. That means intelligent financial tools, global opportunities and complete transparency that put the value back in people’s hands."
+          "body": "TIB makes it possible to build wealth in line with faith. That means intelligent financial tools, global opportunities and complete transparency that put the value back in people’s hands.",
+          "tag": "internal"
         },
         {
-          "type": "cards",
+          "type": "rules",
           "id": "promise",
           "heading": "Promise",
-          "body": "Two options, for review with TIB.",
-          "columns": 2,
+          "tag": "internal",
           "items": [
             {
-              "title": "Build your future, grounded in timeless principles.",
-              "body": "Speaks to the person and their long-term goals.",
-              "label": "Option 1"
-            },
-            {
               "title": "Financial possibilities grounded in timeless principles.",
-              "body": "Speaks to the range of what TIB makes possible.",
-              "label": "Option 2"
+              "body": "Speaks to the range of what TIB makes possible, and works with the mission."
             }
           ]
         },
@@ -276,7 +282,8 @@
               "title": "Goal-oriented savers",
               "body": "Individuals and families looking for Murabaha savings plans with a clear expected profit, flexible options and transparent terms."
             }
-          ]
+          ],
+          "tag": "internal"
         }
       ],
       "tabs": [
@@ -299,7 +306,8 @@
           "type": "text",
           "id": "at-a-glance",
           "heading": "TIB at a glance",
-          "body": "TIB is a premium, Shariah-compliant investing and savings app. It brings halal US stocks and ETFs, Murabaha savings plans and AI-powered research into one place, with Shariah screening built into every product and overseen by an independent Shariah Supervisory Board."
+          "body": "TIB is a Shariah-compliant investing and savings app. It brings halal US stocks and ETFs, Murabaha savings plans and AI-powered research into one place, with Shariah screening built into every product and overseen by an independent Shariah Supervisory Board.",
+          "tag": "internal"
         },
         {
           "type": "rules",
@@ -319,7 +327,8 @@
               "title": "Trade. Invest. Build.",
               "body": "Where it’s going: from brokerage to one place for your whole financial life."
             }
-          ]
+          ],
+          "tag": "external"
         },
         {
           "type": "table",
@@ -352,6 +361,10 @@
           "numbered": true,
           "items": [
             {
+              "title": "Principles",
+              "body": "Stay true to your values."
+            },
+            {
               "title": "Simplicity",
               "body": "Everything you need, in one place."
             },
@@ -366,12 +379,9 @@
             {
               "title": "Opportunity",
               "body": "More ways to build wealth, globally."
-            },
-            {
-              "title": "Principles",
-              "body": "Stay true to your values."
             }
-          ]
+          ],
+          "tag": "internal"
         },
         {
           "type": "text",
@@ -386,30 +396,31 @@
           "body": "How we want to be perceived: comfortable alongside established banks and global asset managers, with a distinctive, contemporary identity.",
           "items": [
             {
-              "title": "Confident",
-              "body": "We know our subject and speak with conviction. Never arrogant or intimidating."
-            },
-            {
-              "title": "Human",
-              "body": "Approachable, warm and relatable. We speak to people as individuals, not financial experts."
-            },
-            {
-              "title": "Clear",
-              "body": "We make complex financial information easy to understand, without jargon."
-            },
-            {
-              "title": "Forward-thinking",
-              "body": "Ambitious and intelligent. Modern, never trend-driven."
+              "title": "Principled",
+              "body": "We hold ourselves to clear rules and explain them openly. Premium in our standards, never exclusive in who we serve."
             },
             {
               "title": "Trustworthy",
               "body": "Dependable and consistent. We take people’s money seriously and we are here for the long term."
             },
             {
-              "title": "Principled",
-              "body": "We hold ourselves to clear rules and explain them openly. Premium in our standards, never exclusive in who we serve."
+              "title": "Forward-thinking",
+              "body": "Ambitious and intelligent. Modern, never trend-driven."
+            },
+            {
+              "title": "Clear",
+              "body": "We make complex financial information easy to understand, without jargon."
+            },
+            {
+              "title": "Human",
+              "body": "Approachable, warm and relatable. We speak to people as individuals, not financial experts."
+            },
+            {
+              "title": "Confident",
+              "body": "We know our subject and speak with conviction. Never arrogant or intimidating."
             }
-          ]
+          ],
+          "tag": "internal"
         }
       ],
       "tabs": [
@@ -430,9 +441,10 @@
       "blocks": [
         {
           "type": "statement",
-          "id": "tagline",
-          "text": "Trade. Invest. Build.",
-          "tone": "mint"
+          "id": "core-message",
+          "text": "Build wealth in line with your faith",
+          "caption": "Our core message.",
+          "tag": "external"
         },
         {
           "type": "cards",
@@ -465,18 +477,18 @@
           "items": [
             {
               "title": "One line",
-              "body": "TIB makes it possible to build wealth in line with faith."
-            },
-            {
-              "title": "Short",
-              "body": "TIB makes it possible to build wealth in line with faith, with intelligent financial tools, global opportunities and complete transparency."
-            },
-            {
-              "title": "Long",
-              "body": "TIB, The Islamic Brokerage, makes it possible to build wealth in line with faith. That means intelligent financial tools, global opportunities and complete transparency that put the value back in people’s hands. Trade, invest and save in one place, wherever you are on your financial journey."
+              "body": "TIB is where to build wealth in line with your faith using intelligent financial tools."
             }
           ],
-          "body": "The positioning, at three lengths."
+          "body": "Use as written.",
+          "tag": "external"
+        },
+        {
+          "type": "text",
+          "id": "about-us",
+          "heading": "About us",
+          "tag": "external",
+          "body": "TIB makes ethical finance the easiest choice.\n\nRooted in timeless Shariah principles, TIB is here to eliminate the Halal Tax, the premium you pay for sticking to your ethics. For too long, brokers and banks have been benefitting by charging you for practicing your faith through your finances. So you’ve been paying a premium for sticking to your ethics, because that is what’s best for you and your legacy.\n\nTIB is here to stop that.\n\nShariah-compliant trading, investing and saving should be fairly priced and accessible to all. So TIB brings you the platform that unites access to the world of options with transparent pricing to build a portfolio you are proud of.\n\nTrade, Invest and Build all in one place. Access only Shariah-compliant options, and build wealth you’re glad to see grow.\n\nTIB is where your ethics are great for your wealth."
         },
         {
           "type": "text",
@@ -4066,8 +4078,20 @@
           "id": "changes",
           "items": [
             {
+              "date": "10 Dec 2026",
+              "title": "Positioning update",
+              "items": [
+                "Copy in Positioning is now tagged Internal or External.",
+                "Mission and vision now show the options under review.",
+                "Promise settled on “Financial possibilities grounded in timeless principles.”",
+                "Removed “Rooted in Islamic principles. Designed for everyone.”",
+                "New core message, one-line boilerplate and About us copy.",
+                "Reordered Why people choose TIB (Principles first) and Personality."
+              ]
+            },
+            {
               "date": "7 Dec 2026",
-              "title": "Current version",
+              "title": "First version",
               "items": [
                 "The guideline as it stands today. New changes are listed here from now on."
               ]

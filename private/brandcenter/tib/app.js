@@ -35,13 +35,15 @@
   };
 
   // ---------- blocks
-  const head = b => `${b.heading ? `<h2 id="${b.id}">${esc(b.heading)}</h2>` : (b.id ? `<span id="${b.id}"></span>` : '')}${b.body ? b.body.split('\n\n').map(p => `<p class="body">${txt(p)}</p>`).join('') : ''}`;
+  const head = b => `${b.heading ? `<h2 id="${b.id}">${esc(b.heading)}${tag(b.tag)}</h2>` : (b.id ? `<span id="${b.id}"></span>` : '')}${b.body ? b.body.split('\n\n').map(p => `<p class="body">${txt(p)}</p>`).join('') : ''}`;
+  const tag = t => t === 'external' || t === 'internal' ? `<span class="tag ${t}">${t === 'external' ? 'External' : 'Internal'}</span>` : '';
   const cap = (s, cls = '') => s ? `<p class="cap ${cls}">${txt(s)}</p>` : '';
   const copyBtn = h => `<button type="button" class="hex-copy" data-copy="${esc(h)}" aria-label="Copy ${esc(h)}">${esc(h)}</button>`;
   const verdict = (ok, label) => `<div class="verdict ${ok ? 'do' : 'dont'}"></div><p class="cap">${ok ? 'Do' : 'Don’t'} · ${esc(label)}</p>`;
 
   const B = {
     text: b => head(b),
+    legend: b => head(b) + `<div class="legend">${b.items.map(i => `<p>${tag(i.tag)}<span>${txt(i.body)}</span></p>`).join('')}</div>`,
     resources: b => `<h3 id="${b.id}">${esc(b.heading)}</h3><p class="t2" style="margin-top:8px">${txt(b.body)}</p>`,
     link: b => `<a id="${b.id}" class="anchors" style="display:inline-block;margin:0" href="${esc(b.href)}"><span style="display:block;padding:8px 16px;font-weight:500">${esc(b.label)}  →</span></a>`,
 
@@ -63,7 +65,7 @@
 
     buttons: b => head(b) + `<div class="content btns">${b.items.map(i => `<a class="btn" href="${esc(i.href)}" target="_blank" rel="noopener"><span>${esc(i.label)}</span><span>→</span></a>`).join('')}</div>`,
 
-    rules: b => head(b) + `<div class="content cols c3" style="row-gap:64px">${b.items.map((i, n) => `<div>${b.numbered ? `<div style="font:400 80px/80px var(--f-display);color:var(--sand);margin-bottom:32px">0${n + 1}</div>` : ''}<div class="rule"><h3>${esc(i.title)}</h3><p>${txt(i.body)}</p></div></div>`).join('')}</div>`,
+    rules: b => head(b) + `<div class="content cols c3" style="row-gap:64px">${b.items.map((i, n) => `<div>${b.numbered ? `<div style="font:400 80px/80px var(--f-display);color:var(--sand);margin-bottom:32px">0${n + 1}</div>` : ''}<div class="rule"><h3>${esc(i.title)}${tag(i.tag)}</h3><p>${txt(i.body)}</p></div></div>`).join('')}</div>`,
 
     'type-scale': b => `<table class="scale"><tr><th>Token</th><th>Size / line height</th><th>Family</th><th>Example</th></tr>${b.rows.map(r => `<tr><td class="tk">${esc(r.token)}</td><td class="t2">${esc(r.spec)}</td><td class="t2">${esc(r.family)}</td><td style="font:400 ${r.size}px/${r.lh}px ${fontVar[r.font]};${r.tracking ? `letter-spacing:${r.tracking}em` : ''}">${esc(r.sample || 'Trade. Invest. Build.')}</td></tr>`).join('')}</table>${b.note ? `<p class="t2" style="margin-top:24px;font-size:14px">${esc(b.note)}</p>` : ''}`,
 
@@ -215,13 +217,13 @@
 
     phones: b => head(b) + `<div class="content" style="display:grid;grid-template-columns:${b.items.length > 3 ? 'repeat(6,minmax(0,1fr))' : 'repeat(3,minmax(0,320px))'};gap:${b.items.length > 3 ? 32 : 64}px">${b.items.map(i => `<figure><div class="phone" style="aspect-ratio:${b.items.length > 3 ? '224/560' : '320/640'}"><img src="${esc(i.src)}" alt="${esc(i.caption)}" loading="lazy"></div>${cap(i.caption)}</figure>`).join('')}</div>`,
 
-    cards: b => head(b) + `<div class="content cols c${b.columns || 3}">${b.items.map(i => `<${i.href ? `a href="${esc(i.href)}"` : 'div'} class="card">${i.label ? `<p class="cap" style="margin:0 0 8px">${esc(i.label)}</p>` : ''}<h4>${esc(i.title)}</h4><p>${esc(i.body)}</p>${i.meta ? `<p class="cap">${esc(i.meta)}</p>` : ''}${i.href ? '<span class="arrow">→</span>' : ''}</${i.href ? 'a' : 'div'}>`).join('')}</div>`,
+    cards: b => head(b) + `<div class="content cols c${b.columns || 3}">${b.items.map(i => `<${i.href ? `a href="${esc(i.href)}"` : 'div'} class="card">${i.label ? `<p class="cap" style="margin:0 0 8px">${esc(i.label)}</p>` : ''}<h4>${esc(i.title)}${tag(i.tag)}</h4><p>${esc(i.body)}</p>${i.meta ? `<p class="cap">${esc(i.meta)}</p>` : ''}${i.href ? '<span class="arrow">→</span>' : ''}</${i.href ? 'a' : 'div'}>`).join('')}</div>`,
 
     table: b => head(b) + `<div class="content tbl-wrap"><table class="gen"><tr>${b.columns.map((c, j) => `<th style="width:${j === 0 ? 2 : 1}fr">${esc(c)}</th>`).join('')}</tr>${b.rows.map(r => `<tr>${r.map((v, j) => `<td class="${j ? 't2' : 'k'}">${esc(v)}</td>`).join('')}</tr>`).join('')}</table></div>${cap(b.caption)}`,
 
     compare: b => head(b) + `<div class="content cols c2">${[[b.left, 0, 'do'], [b.right, 1, 'dont']].map(([lab, k, cls]) => `<div><div class="verdict ${cls}"></div><p style="font-size:14px;font-weight:500;margin:8px 0 12px">${esc(lab)}</p>${b.rows.map(r => `<p class="cmp ${k ? 't2' : ''}">${esc(r[k])}</p>`).join('')}</div>`).join('')}</div>`,
 
-    statement: b => `<div class="statement ${b.tone || 'mint'}"><p class="lat">${esc(b.text)}</p>${b.arabic ? `<p class="ar" dir="rtl">${esc(b.arabic)}</p>` : ''}<span class="sym">${svg('symbol', b.tone === 'dark' ? '#886835' : '#634F2E', 56)}</span></div>${cap(b.caption)}`,
+    statement: b => `<div class="statement"${b.id ? ` id="${b.id}"` : ''}><p class="lat">${esc(b.text)}</p>${b.arabic ? `<p class="ar" dir="rtl">${esc(b.arabic)}</p>` : ''}</div>${b.tag || b.caption ? `<div class="statement-cap">${tag(b.tag)}${cap(b.caption)}</div>` : ''}`,
 
     faq: b => head(b) + `<div class="content">${b.items.map(i => `<div class="faq grid"><h3>${esc(i.q)}</h3><p>${esc(i.a)}</p></div>`).join('')}</div>`,
 
