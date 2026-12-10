@@ -3060,64 +3060,25 @@
             {
               "src": "assets/v4/ov-type-portrait.jpg",
               "title": "Premium portraits",
-              "body": "Quiet conviction. One person, eye level, warm side light.",
+              "body": "Calm, confident, inspired. Real people photographed as individuals, not models: eye level, a present gaze and one warm side light.",
               "position": "center"
             },
             {
               "src": "assets/v4/ov-type-closeup.jpg",
               "title": "Close-up",
-              "body": "Closeness. Tight crops that let us feel the person.",
+              "body": "Closeness. Crop into the face and let the shadow do the framing.",
               "position": "center"
             },
             {
               "src": "assets/v4/ov-type-detail.jpg",
               "title": "Detail",
-              "body": "Hands, fabrics and objects of value, in the same light.",
+              "body": "Hands, fabric and objects of value in the same light, so a set of images reads as one story.",
               "position": "center"
             },
             {
               "src": "assets/v4/ov-type-context.jpg",
               "title": "Context",
               "body": "The brand in the world: print, product and places.",
-              "position": "center"
-            }
-          ]
-        },
-        {
-          "type": "image-grid",
-          "id": "portraiture",
-          "heading": "Calm, confident, inspired.",
-          "body": "Real customers and people like them, photographed as individuals, not as models. A relaxed posture, a gaze that is present, and one warm light that shapes the face.",
-          "columns": 2,
-          "aspect": "736 / 640",
-          "items": [
-            {
-              "src": "assets/v4/ov-portrait-1.jpg",
-              "position": "center"
-            },
-            {
-              "src": "assets/v4/ov-portrait-2.jpg",
-              "position": "center"
-            }
-          ],
-          "caption": "Portraiture · low key, warm, eye level"
-        },
-        {
-          "type": "image-grid",
-          "id": "close-up",
-          "heading": "Close-up and detail",
-          "body": "Close-ups crop into the face and let the shadow do the framing. Details show hands, fabric and objects of value in the same light, so a set of images reads as one story.",
-          "columns": 2,
-          "aspect": "736 / 640",
-          "items": [
-            {
-              "src": "assets/v4/ov-closeup.jpg",
-              "caption": "Close-up",
-              "position": "center"
-            },
-            {
-              "src": "assets/v4/ov-type-detail.jpg",
-              "caption": "Detail",
               "position": "center"
             }
           ]
