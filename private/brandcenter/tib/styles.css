@@ -31,8 +31,8 @@ img{display:block;max-width:100%}
 .site-header .lang a.ar{font-family:var(--f-ar);font-size:17px}
 
 /* Shell */
-.shell{display:grid;grid-template-columns:var(--side-w) 1fr;padding-top:var(--header-h);min-height:100vh;background:linear-gradient(90deg,#FFFFFF var(--side-w),transparent 0)}
-.side{position:sticky;top:var(--header-h);height:calc(100vh - var(--header-h));background:#FFFFFF;padding:24px 0;display:flex;flex-direction:column;overflow-y:auto}
+.shell{display:grid;grid-template-columns:var(--side-w) 1fr;padding-top:var(--header-h);min-height:100vh;background:linear-gradient(90deg,#F6F5F3 var(--side-w),transparent 0)}
+.side{position:sticky;top:var(--header-h);height:calc(100vh - var(--header-h));background:#F6F5F3;padding:24px 0;display:flex;flex-direction:column;overflow-y:auto}
 .side .titular{display:block;color:inherit;text-decoration:none;padding:0 24px;font:300 20px/20px var(--f-text);white-space:pre-line;min-height:112px}
 .side ul{list-style:none;margin-top:24px}
 .side li a{display:block;height:32px;line-height:32px;padding-left:24px;font-size:14px;position:relative}
@@ -372,3 +372,4 @@ table.gen td{padding:14px 16px 14px 0}
 .statement-cap .tag{margin-left:0}.statement-cap .cap{margin:0}
 .legend{display:flex;flex-direction:column;gap:12px;margin-top:24px}
 .legend p{display:flex;align-items:center;gap:12px}.legend .tag{margin:0;min-width:84px;text-align:center}
+.page-top:has(+ .hero-full) .tabs:empty{border-bottom:0}

@@ -1479,25 +1479,6 @@
           "tight": true
         },
         {
-          "type": "phones",
-          "id": "color-in-action-product",
-          "tight": true,
-          "items": [
-            {
-              "src": "assets/screen-light-1.jpg",
-              "caption": "Product · light"
-            },
-            {
-              "src": "assets/screen-dark-1.jpg",
-              "caption": "Product · dark"
-            },
-            {
-              "src": "assets/apps/v2/st-3.jpg",
-              "caption": "Mint · Story"
-            }
-          ]
-        },
-        {
           "type": "image-grid",
           "id": "tone-on-tone",
           "tight": true,
@@ -1882,70 +1863,6 @@
                 100
               ],
               "body": "Plum 10 to 100 is the interface family; Night Plum stays the brand color."
-            },
-            {
-              "heading": "Product colors",
-              "summary": "Status colors for gains and losses",
-              "body": "Full tokens will live in the Product design system.",
-              "rows": [
-                [
-                  "Success",
-                  "#91BE9F",
-                  "Gains and confirmations, on dark"
-                ],
-                [
-                  "Error",
-                  "#D29886",
-                  "Losses and errors, on dark"
-                ]
-              ]
-            },
-            {
-              "heading": "Photography and gradient colors",
-              "summary": "Not brand colors",
-              "body": "Only inside graded photography, tone-on-tone symbols and the gradient. Never for text or backgrounds.",
-              "rows": [
-                [
-                  "Night",
-                  "#111221",
-                  "Gradient base"
-                ],
-                [
-                  "Plum glow",
-                  "#4A2E6B",
-                  "Gradient"
-                ],
-                [
-                  "Amber",
-                  "#986831",
-                  "Gradient"
-                ],
-                [
-                  "Gold (gradient)",
-                  "#D8B15D",
-                  "Gradient"
-                ],
-                [
-                  "Skin 04",
-                  "#A37251",
-                  "Photography palette · symbol on Ochre 70"
-                ],
-                [
-                  "Skin 06",
-                  "#BF9672",
-                  "Photography palette"
-                ],
-                [
-                  "Sage 05",
-                  "#6E847B",
-                  "Photography palette"
-                ],
-                [
-                  "Plum layer",
-                  "#391D3D",
-                  "Tone-on-tone symbol"
-                ]
-              ]
             }
           ],
           "caption": "*Calculated, indicative CMYK. Proof Gold, Ochre and Night Plum before print; use metallic foil for Gold where possible.",
