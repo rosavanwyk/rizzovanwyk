@@ -65,7 +65,7 @@
 
     buttons: b => head(b) + `<div class="content btns">${b.items.map(i => `<a class="btn" href="${esc(i.href)}" target="_blank" rel="noopener"><span>${esc(i.label)}</span><span>→</span></a>`).join('')}</div>`,
 
-    rules: b => head(b) + `<div class="content cols c3" style="row-gap:64px">${b.items.map((i, n) => `<div>${b.numbered ? `<div style="font:400 80px/80px var(--f-display);color:var(--sand);margin-bottom:32px">0${n + 1}</div>` : ''}<div class="rule"><h3>${esc(i.title)}${tag(i.tag)}</h3><p>${txt(i.body)}</p></div></div>`).join('')}</div>`,
+    rules: b => head(b) + `<div class="content cols c3" style="row-gap:64px">${b.items.map((i, n) => `<div>${b.numbered ? `<div aria-hidden="true" style="font:400 80px/80px var(--f-display);color:var(--gold);margin-bottom:32px">0${n + 1}</div>` : ''}<div class="rule"><h3>${esc(i.title)}${tag(i.tag)}</h3><p>${txt(i.body)}</p></div></div>`).join('')}</div>`,
 
     'type-scale': b => `<table class="scale"><tr><th>Token</th><th>Size / line height</th><th>Family</th><th>Example</th></tr>${b.rows.map(r => `<tr><td class="tk">${esc(r.token)}</td><td class="t2">${esc(r.spec)}</td><td class="t2">${esc(r.family)}</td><td style="font:400 ${r.size}px/${r.lh}px ${fontVar[r.font]};${r.tracking ? `letter-spacing:${r.tracking}em` : ''}">${esc(r.sample || 'Trade. Invest. Build.')}</td></tr>`).join('')}</table>${b.note ? `<p class="t2" style="margin-top:24px;font-size:14px">${esc(b.note)}</p>` : ''}`,
 
@@ -126,8 +126,8 @@
     balance: b => head(b) + `<div class="content bal">${b.segments.map(s => `<div style="flex:${s.weight}"><div class="bal-bar" style="${s.image ? `background:url('${esc(s.image)}') center/cover` : ''}">${(s.parts || []).map(h => `<i style="background:${h}"></i>`).join('')}</div><p class="bal-n">${esc(s.value)}</p><p class="ch-role">${esc(s.label)}</p><p class="t2">${esc(s.body)}</p></div>`).join('')}</div>${cap(b.caption, 'mt')}`,
 
     a11y: b => {
-      const grade = r => r >= 4.5 ? ['Text', 'Normal text', 'g-text'] : r >= 3 ? ['Large', 'Large text only', 'g-large'] : ['Deco', 'Decorative only', 'g-deco'];
-      return head(b) + `<div class="content"><ul class="a11y-key">${[['g-text', 'Normal text', '4.5:1 or more'], ['g-large', 'Large text only', '3:1 to 4.5:1 · 24 px and up, or 19 px bold; also icons and the symbol'], ['g-deco', 'Decorative only', 'below 3:1 · never for text or meaning']].map(([c, t, d]) => `<li><span class="gb ${c}">${t}</span><span class="t2">${d}</span></li>`).join('')}</ul>
+      const grade = r => r >= 4.5 ? ['Text', 'Normal text', 'g-text'] : r >= 3 ? ['Large', 'Large text only', 'g-large'] : ['Deco', 'Not for text', 'g-deco'];
+      return head(b) + `<div class="content"><ul class="a11y-key">${[['g-text', 'Normal text', '4.5:1 or more'], ['g-large', 'Large text only', '3:1 to 4.5:1 · 24 px and up, or 19 px bold; also icons and the symbol'], ['g-deco', 'Not for text', 'below 3:1 · never for text or meaning']].map(([c, t, d]) => `<li><span class="gb ${c}">${t}</span><span class="t2">${d}</span></li>`).join('')}</ul>
         <div class="a11y">${b.groups.map(g => `<div><h3>On ${esc(g.name)}</h3><table>${g.rows.map(([n, h]) => { const r = ratio(g.bg, h), [, t, c] = grade(r); return `<tr><td><span class="aa" style="background:${g.bg};color:${h}">Aa</span></td><td>${esc(n)}</td><td class="t2">${r.toFixed(1)}:1</td><td><span class="gb ${c}">${t}</span></td></tr>`; }).join('')}</table></div>`).join('')}</div>
         <h3 class="sub-h">${esc(b.blindnessHeading)}</h3><p class="body">${esc(b.blindness)}</p><div class="chips" style="margin-top:24px">${b.chips.map(c => `<span class="chip" style="background:#021208;color:${c.color};padding:8px 16px;border-radius:12px">${esc(c.text)}</span>`).join(' ')}</div></div>`;
     },
@@ -292,7 +292,7 @@
       return grp + `<li class="sec${ind} ${on ? 'on' : ''}"><a href="#${k}" class="${on && single ? 'on' : ''}">${esc(s.section)}</a>${chev}</li>${!single ? s.pages.map(p => `<li class="sub${ind}" data-k="${k}"${open ? '' : ' hidden'}><a href="#${H(p)}" class="${p === page.slug ? 'on' : ''}">${esc(bySlug(p)?.navLabel || p)}${bySlug(p)?.navBadge ? `<small class="nbadge">${esc(bySlug(p).navBadge)}</small>` : ''}</a></li>`).join('') : ''}`;
     }).join('')}</ul><p class="updated">${esc(site.updated)}</p>`;
 
-    const anchors = '' && page.blocks.filter(b => b.heading && b.id).map(b => `<li><a href="#${H(page.slug)}" data-s="${b.id}">${esc(b.heading)}</a></li>`).join('');
+    const anchors = (page.jump || []).map(j => `<li><a href="#${H(page.slug)}" data-s="${esc(j.id)}">${esc(j.label)}</a></li>`).join('');
     const tabs = false && page.tabs ? `<div class="tabs">${page.tabs.map(t => `<a href="#${H(t)}" class="${t === page.slug ? 'on' : ''}">${esc(bySlug(t)?.navLabel || t)}</a>`).join('')}</div>` : '';
     const lead = page.lead ? `<p class="lead">${txt(page.lead)}</p>` : '';
 

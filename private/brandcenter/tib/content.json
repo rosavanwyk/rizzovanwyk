@@ -2087,7 +2087,7 @@
           "sections": [
             {
               "heading": "Extended tonal palette",
-              "summary": "5 families × 5 steps",
+              "summary": "Green, Sand, Gold, Ochre and Plum · 10 to 100",
               "families": {
                 "Green": [
                   "#C5DACD",
@@ -2136,10 +2136,28 @@
             }
           ],
           "caption": "*Calculated, indicative CMYK. Proof Gold, Ochre and Night Plum before print; use metallic foil for Gold where possible.",
-          "resources": "Figma: TIB_03 color styles. Palette as .ase and .clr on request."
+          "resources": "Colour styles live in the TIB_03 Figma file. Swatch files for Adobe apps (.ase) and Mac (.clr) on request."
         }
       ],
-      "area": "brand"
+      "area": "brand",
+      "jump": [
+        {
+          "id": "green-at-the-core",
+          "label": "Palette"
+        },
+        {
+          "id": "color-combinations",
+          "label": "Using colour"
+        },
+        {
+          "id": "accessibility",
+          "label": "Accessibility"
+        },
+        {
+          "id": "specifications",
+          "label": "Specifications"
+        }
+      ]
     },
     {
       "slug": "logo/tib-lockup",
@@ -4255,7 +4273,9 @@
                 "Removed “Rooted in Islamic principles. Designed for everyone.”",
                 "New core message, one-line boilerplate and About us copy.",
                 "Reordered Why people choose TIB (Principles first) and Personality.",
-                "Colour page: light-led hero, why these colours, full palette grid and the Gold rule are back; old product screens, tone-on-tone row, product and gradient colour tables removed."
+                "Colour page: light-led hero, why these colours, full palette grid and the Gold rule are back; old product screens, tone-on-tone row, product and gradient colour tables removed.",
+                "Accessibility: list numbers now in Gold so they pass contrast; “Decorative only” is now “Not for text”.",
+                "Colour page: jump links to Palette, Using colour, Accessibility and Specifications."
               ]
             },
             {
