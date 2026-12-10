@@ -97,7 +97,7 @@
         ${b.groups.map(g => `<h3 class="sub-h">${esc(g.heading)}</h3><p class="body">${esc(g.body)}</p>${row(g.items, g.size || '')}`).join('')}
         <h3 class="sub-h">${esc(x.heading)}</h3><p class="body">${esc(x.body)}</p>
         <div class="ch-fams">${Object.entries(x.families).map(([n, a]) => `<div><div class="ch-fam">${a.map(h => `<i style="background:${h}"></i>`).join('')}</div><p class="cap">${esc(n)} 10–100</p></div>`).join('')}</div>
-        <p style="margin-top:24px">${x.linkPage ? `<a class="ch-link" href="#${H(x.linkPage)}">${esc(x.link)}  →</a>` : `<a class="ch-link" href="#" data-s="${esc(x.linkTo)}">${esc(x.link)}  ↓</a>`}</p></div>`;
+        <p style="margin-top:24px">${x.linkPage ? `<a class="ch-link" href="#${esc(x.linkPage.replace(/\//g, '-'))}">${esc(x.link)}  →</a>` : `<a class="ch-link" href="#" data-s="${esc(x.linkTo)}">${esc(x.link)}  ↓</a>`}</p></div>`;
     },
 
     'color-combos': b => head(b) + `<div class="content combos">${b.items.map(i => {
@@ -125,7 +125,7 @@
       return head(b) + `<div class="content principles">${b.items.map((i, n) => `<div>${demo[i.demo] || ''}<div class="rule" style="margin-top:20px"><h3>0${n + 1}  ${esc(i.title)}</h3><p>${esc(i.body)}</p></div></div>`).join('')}</div>`;
     },
 
-    balance: b => head(b) + `<div class="content bal">${b.segments.map(s => `<div style="flex:${s.weight}"><div class="bal-bar" style="${s.image ? `background:url('${esc(s.image)}') center/cover` : ''}">${(s.parts || []).map(h => `<i style="background:${h}"></i>`).join('')}</div><p class="bal-n">${esc(s.value)}</p><p class="ch-role">${esc(s.label)}</p><p class="t2">${esc(s.body)}</p></div>`).join('')}</div>${cap(b.caption, 'mt')}`,
+    balance: b => head(b) + `<div class="content bal">${b.segments.map(s => `<div style="flex:${s.weight}"><div class="bal-bar" style="${s.image ? `background:url('${esc(s.image)}') center/cover` : ''}">${(s.parts || []).map(h => `<i style="background:${h}"></i>`).join('')}</div><p class="bal-n"><span>${esc(s.value)}</span></p><p class="ch-role">${esc(s.label)}</p><p class="t2">${esc(s.body)}</p></div>`).join('')}</div>${cap(b.caption, 'mt')}`,
 
     a11y: b => {
       const grade = r => r >= 4.5 ? ['Text', 'Normal text', 'g-text'] : r >= 3 ? ['Large', 'Large text only', 'g-large'] : ['Deco', 'Not for text', 'g-deco'];

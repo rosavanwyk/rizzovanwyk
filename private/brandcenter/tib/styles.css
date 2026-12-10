@@ -331,7 +331,9 @@ table.gen td{padding:14px 16px 14px 0}
 .bal{display:flex;gap:4px}
 .bal>div{min-width:0}
 .bal-bar{height:120px;display:flex;margin-bottom:20px}.bal-bar i{flex:1}
-.bal-n{font:400 40px/1 var(--f-display);margin-bottom:10px}
+.bal-n{font:400 20px/1 var(--f-display);margin:-8px 0 14px;padding-top:14px;border-top:1px solid var(--deep-green);position:relative}
+.bal-n::before,.bal-n::after{content:"";position:absolute;top:-6px;width:1px;height:11px;background:var(--deep-green)}.bal-n::before{left:0}.bal-n::after{right:0}
+.bal>div{padding-right:0}
 .bal .t2{padding-right:16px}
 .a11y-key{list-style:none;display:flex;flex-wrap:wrap;gap:16px 40px;margin-bottom:40px}
 .a11y-key li{display:flex;gap:12px;align-items:center;font-size:14px}
