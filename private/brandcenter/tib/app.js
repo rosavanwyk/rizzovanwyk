@@ -77,6 +77,8 @@
       return head(b) + `<div class="content palette2" style="grid-template-columns:304fr repeat(${cols.length - 1},240fr)">${cols.map(([n, items]) => `<div class="pcol"><div class="ph">${esc(n)}</div><div class="pcells">${items.map(([nm, h]) => `<div class="cell" style="background:${h};color:${ink(h)}"><span>${esc(nm)}</span><span>${h}</span></div>`).join('')}</div></div>`).join('')}</div>${cap(b.caption, 'mt')}`;
     },
 
+    'core-mosaic': b => head(b) + `<div class="content mosaic">${b.cells.map(c => `<div class="mc" style="background:${c.hex};color:${ink(c.hex)};grid-column:${c.col};grid-row:${c.row}"><span>${esc(c.name)}</span>${c.hideHex ? '' : `<span class="mh">${esc(c.hex)}</span>`}</div>`).join('')}</div>${cap(b.caption, 'mt')}`,
+    'field-cards': b => head(b) + `<div class="content cols fields">${b.items.map(i => `<div><div class="fsw" style="background:${i.hex};color:${ink(i.hex)}"><span>${esc(i.name)}</span></div><h3>${esc(i.title)}</h3><p class="t2">${esc(i.body)}</p></div>`).join('')}</div>`,
     'spec-tables': (b, ctx) => {
       const fam = ctx.families || {};
       return head(b) + `<div class="content cols c2">${b.families.map(n => `<table><tr><th></th><th>Name</th><th>HEX</th><th>RGB</th><th>CMYK</th></tr>${(fam[n] || []).map((h, i) => `<tr><td style="width:64px"><span class="sw lg" style="background:${h}"></span></td><td>${n} ${ctx.steps[i]}</td><td>${h}</td><td>${rgb(h).join(' ')}</td><td>${cmyk(h)}</td></tr>`).join('')}</table>`).join('')}</div>${cap(b.caption)}`;

@@ -1141,17 +1141,189 @@
       "navLabel": "Color",
       "title": "Color",
       "lead": "Deep Green is our signature. Everyday work is light, warm and editorial, and richer colors add depth and emphasis when a piece needs them.",
-      "hero": {
-        "type": "image",
-        "src": "assets/v6/color-hero.jpg",
-        "alt": "The TIB palette in proportion: about 70% light in Craft, Snow and Mint, then Sand, with Deep Green and the symbol"
-      },
       "blocks": [
         {
-          "type": "text",
-          "id": "color-philosophy",
-          "heading": "Color philosophy",
-          "body": "An oasis at dusk: a green so deep it reads as permanence, warm light neutrals, and the plum, gold and earth tones of late light. Private and premium, never bright fintech.\n\nGreen speaks of Islam and growth; gold and ochre of the metals money has always trusted. The neutrals come from our photography: desert, wood and skin in natural light."
+          "type": "core-mosaic",
+          "id": "green-at-the-core",
+          "heading": "Green at the core",
+          "body": "Deep Green leads. Night Plum and Gold are the signatures, Deep Dark adds depth, and Craft, Snow and Sand are the neutrals, with Mint (Green 10) as the soft field. Five families of five steps extend them for interface and print, from 10 (lightest) to 100 (darkest).",
+          "cells": [
+            {
+              "name": "Deep Green",
+              "hex": "#021208",
+              "col": "1 / 4",
+              "row": "1"
+            },
+            {
+              "name": "Green 100",
+              "hex": "#031C0D",
+              "col": "4",
+              "row": "1"
+            },
+            {
+              "name": "Green 70",
+              "hex": "#122B1C",
+              "col": "5",
+              "row": "1"
+            },
+            {
+              "name": "Green 50",
+              "hex": "#447558",
+              "col": "6",
+              "row": "1"
+            },
+            {
+              "name": "Green 30",
+              "hex": "#93B3A0",
+              "col": "7",
+              "row": "1"
+            },
+            {
+              "name": "Green 10 · Mint",
+              "hex": "#C5DACD",
+              "col": "8",
+              "row": "1"
+            },
+            {
+              "name": "Night Plum",
+              "hex": "#170D23",
+              "col": "1 / 4",
+              "row": "2"
+            },
+            {
+              "name": "Plum 100",
+              "hex": "#1F122F",
+              "col": "4",
+              "row": "2"
+            },
+            {
+              "name": "Plum 70",
+              "hex": "#3A2B4C",
+              "col": "5",
+              "row": "2"
+            },
+            {
+              "name": "Plum 50",
+              "hex": "#8977A0",
+              "col": "6",
+              "row": "2"
+            },
+            {
+              "name": "Plum 30",
+              "hex": "#C1B3D3",
+              "col": "7",
+              "row": "2"
+            },
+            {
+              "name": "Plum 10",
+              "hex": "#D8CEE4",
+              "col": "8",
+              "row": "2"
+            },
+            {
+              "name": "Gold",
+              "hex": "#634F2E",
+              "col": "1 / 4",
+              "row": "3"
+            },
+            {
+              "name": "Deep Dark",
+              "hex": "#0F0200",
+              "col": "4",
+              "row": "3"
+            },
+            {
+              "name": "Gold 100",
+              "hex": "#251700",
+              "col": "5",
+              "row": "3"
+            },
+            {
+              "name": "Gold 70",
+              "hex": "#7F5E27",
+              "col": "6",
+              "row": "3"
+            },
+            {
+              "name": "Gold 50",
+              "hex": "#886835",
+              "col": "7",
+              "row": "3"
+            },
+            {
+              "name": "Gold 30",
+              "hex": "#C7AA7E",
+              "col": "8",
+              "row": "3"
+            },
+            {
+              "name": "Sand",
+              "hex": "#999187",
+              "col": "1 / 4",
+              "row": "4"
+            },
+            {
+              "name": "Craft",
+              "hex": "#F0EBE3",
+              "col": "4 / 7",
+              "row": "4"
+            },
+            {
+              "name": "Snow",
+              "hex": "#F6F5F3",
+              "col": "7 / 9",
+              "row": "4"
+            },
+            {
+              "name": "Sand 100",
+              "hex": "#332718",
+              "col": "1",
+              "row": "5"
+            },
+            {
+              "name": "Sand 70",
+              "hex": "#78654D",
+              "col": "2",
+              "row": "5"
+            },
+            {
+              "name": "Sand 50",
+              "hex": "#A79885",
+              "col": "3",
+              "row": "5"
+            },
+            {
+              "name": "Ochre 100",
+              "hex": "#452311",
+              "col": "4",
+              "row": "5"
+            },
+            {
+              "name": "Ochre 70",
+              "hex": "#673B24",
+              "col": "5",
+              "row": "5"
+            },
+            {
+              "name": "Ochre 50",
+              "hex": "#794D36",
+              "col": "6",
+              "row": "5"
+            },
+            {
+              "name": "Ochre 30",
+              "hex": "#A07863",
+              "col": "7",
+              "row": "5"
+            },
+            {
+              "name": "Ochre 10",
+              "hex": "#CAAC9D",
+              "col": "8",
+              "row": "5"
+            }
+          ],
+          "caption": "Core colours are the brand; families exist for interface states and print. Chroma stays low at both ends, so no tint turns pastel and no shade turns muddy."
         },
         {
           "type": "theory",
@@ -1446,6 +1618,44 @@
               "accentName": "Night Plum",
               "symbol": true,
               "title": "Build wealth in line with faith."
+            }
+          ]
+        },
+        {
+          "type": "field-cards",
+          "id": "colour-rules",
+          "heading": "Colour rules",
+          "body": "One field leads, text reads, Gold is earned. Every piece has one background with a clear role, text that reads without effort, and Gold kept for what matters.",
+          "items": [
+            {
+              "name": "Deep Green",
+              "hex": "#021208",
+              "title": "The brand, markets and data",
+              "body": "News, figures, charts, product and institutional pieces."
+            },
+            {
+              "name": "Deep Dark",
+              "hex": "#0F0200",
+              "title": "Editorial",
+              "body": "Photography covers, campaigns and the manifesto."
+            },
+            {
+              "name": "Night Plum",
+              "hex": "#170D23",
+              "title": "Reflection",
+              "body": "Islamic finance, terms, community questions and section dividers. Never figures, charts or news."
+            },
+            {
+              "name": "Craft",
+              "hex": "#F0EBE3",
+              "title": "Clarity",
+              "body": "The default field. Long reads, investing and savings guides, comparisons and light versions of figures. Snow for product and print."
+            },
+            {
+              "name": "Sand",
+              "hex": "#999187",
+              "title": "Support",
+              "body": "Secondary fields, cards and photo frames. Never the lead."
             }
           ]
         },
@@ -1813,94 +2023,6 @@
               "color": "#D29886"
             }
           ]
-        },
-        {
-          "type": "palette-grid",
-          "id": "green-at-the-core",
-          "heading": "Core colours and families",
-          "body": "Eight core colours carry the brand: Deep Green, Night Plum and Gold as signatures, Deep Dark for depth, and Sand, Craft, Mint and Snow as light fields and neutrals. Five families of five steps extend them for interface and print, from 10 (lightest) to 100 (darkest).",
-          "core": [
-            [
-              "Deep Green",
-              "#021208"
-            ],
-            [
-              "Night Plum",
-              "#170D23"
-            ],
-            [
-              "Gold",
-              "#634F2E"
-            ],
-            [
-              "Deep Dark",
-              "#0F0200"
-            ],
-            [
-              "Sand",
-              "#999187"
-            ],
-            [
-              "Craft",
-              "#F0EBE3"
-            ],
-            [
-              "Mint",
-              "#C5DACD"
-            ],
-            [
-              "Snow",
-              "#F6F5F3"
-            ]
-          ],
-          "families": {
-            "Green": [
-              "#C5DACD",
-              "#93B3A0",
-              "#447558",
-              "#122B1C",
-              "#031C0D"
-            ],
-            "Sand": [
-              "#E6E2DC",
-              "#D2C5B5",
-              "#A79885",
-              "#78654D",
-              "#332718"
-            ],
-            "Gold": [
-              "#EBDCC7",
-              "#C7AA7E",
-              "#886835",
-              "#7F5E27",
-              "#251700"
-            ],
-            "Ochre": [
-              "#CAAC9D",
-              "#A07863",
-              "#794D36",
-              "#673B24",
-              "#452311"
-            ],
-            "Plum": [
-              "#D8CEE4",
-              "#C1B3D3",
-              "#8977A0",
-              "#3A2B4C",
-              "#1F122F"
-            ]
-          },
-          "caption": "8 core colours and 5 families × 5 steps. Mint is Green 10 promoted to a core light field. Core colours are the brand; families exist for interface states and print. Chroma stays low at both ends, so no tint turns pastel and no shade turns muddy.",
-          "steps": [
-            10,
-            30,
-            50,
-            70,
-            100
-          ],
-          "headers": {
-            "Plum": "Night Plum"
-          }
         },
         {
           "type": "color-specs",
