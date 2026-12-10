@@ -3770,6 +3770,30 @@
           "toggle": true
         },
         {
+          "type": "rules",
+          "id": "motion",
+          "heading": "Motion",
+          "body": "Icons can move when it helps someone follow what happened. The movement is the line being drawn, never a bounce or a spin.",
+          "items": [
+            {
+              "title": "Draw the line",
+              "body": "The stroke draws on along its path, the way a pen would. The accent point lands last."
+            },
+            {
+              "title": "Short and soft",
+              "body": "300 to 500 ms with an ease-out curve. Progress icons fill to their value once, then stay still."
+            },
+            {
+              "title": "One at a time",
+              "body": "Animate one icon per view, on arrival or after an action, never on a loop."
+            },
+            {
+              "title": "Respect reduced motion",
+              "body": "When the device asks for reduced motion, show the finished icon with no animation."
+            }
+          ]
+        },
+        {
           "type": "link",
           "id": "download",
           "label": "Download the icon library (Figma, SVG)",
@@ -3910,20 +3934,6 @@
           "caption": "Feed rhythm · example · Instagram · Profile grid",
           "heading": "Two light rows, one colour row.",
           "body": "Rows one and two are light: two pieces on Craft, Snow or white and one photograph in natural light, moving position each row. Row three is the color row: one dark anchor in Deep Green, Deep Dark or Night Plum, flanked by a Mint piece and a warm photograph. One dark piece per nine, never more than one per row. Publish in sets of three, one full row at a time."
-        },
-        {
-          "type": "image-grid",
-          "id": "feed-rhythm-diagram",
-          "tight": true,
-          "columns": 2,
-          "aspect": "1 / 1",
-          "items": [
-            {
-              "src": "assets/v5/colour-feed.jpg",
-              "caption": "Feed rhythm: two light rows, then one color row with a single dark anchor.",
-              "alt": "Nine-post grid: Craft, Snow and photography in rows one and two; warm photography, Deep Dark and Mint in row three"
-            }
-          ]
         },
         {
           "type": "image-grid",
@@ -4269,7 +4279,8 @@
                 "Typography: Marcellus SC retired; labels use Marcellus in uppercase, tracked +80. Type tester readout fixed.",
                 "Messaging: copy buttons on all external copy; boilerplate and About us in copy-ready blocks.",
                 "Color is now three pages: Our colors, Working with color (balance, combinations and use), and Technical considerations.",
-                "Photography: Who we photograph shows the UAE population mix as a casting guide; Cream and Snow join the photo palette; a lighter Do example."
+                "Photography: Who we photograph shows the UAE population mix as a casting guide; Cream and Snow join the photo palette; a lighter Do example.",
+                "Iconography: new Motion guidance for line icons."
               ]
             },
             {
