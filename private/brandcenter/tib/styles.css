@@ -409,8 +409,7 @@ table.gen td{padding:14px 16px 14px 0}
 [style*="background:#F6F5F3"],[style*="background:#f6f5f3"],[style*="background: #F6F5F3"]{outline:1px solid var(--line);outline-offset:-1px}
 .statement .st-copy{position:absolute;top:24px;right:32px}
 .hero-full.legacy .hero-logo{aspect-ratio:1632/557}
-.mix-bar{display:flex;height:56px;gap:2px;margin-bottom:24px}.mix-bar i{min-width:4px}
-.mix-list{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px var(--gutter);font-size:15px;line-height:22px}
-.mix-list li{display:flex;gap:10px;align-items:flex-start}.mix-list li>i{flex:none;width:12px;height:12px;margin-top:5px}
-.mix-list b{font-weight:500;margin-right:4px}
-@media (max-width:900px){.mix-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mix-list{list-style:none;max-width:720px;font-size:16px;line-height:24px}
+.mix-list li{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:12px 0;border-top:1px solid var(--line)}
+.mix-list li:last-child{border-bottom:1px solid var(--line)}
+.mix-list b{font-weight:500}
