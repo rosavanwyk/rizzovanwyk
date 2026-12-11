@@ -3315,40 +3315,6 @@
         },
         {
           "type": "image-grid",
-          "id": "who-we-photograph-people",
-          "columns": 4,
-          "aspect": "4 / 5",
-          "items": [
-            {
-              "src": "assets/v5/mood/m01.jpg",
-              "position": "38% center"
-            },
-            {
-              "src": "assets/v5/mood/m04.jpg"
-            },
-            {
-              "src": "assets/v5/mood/m05.jpg"
-            },
-            {
-              "src": "assets/v5/mood/m02.jpg",
-              "position": "62% center"
-            },
-            {
-              "src": "assets/v5/mood/m07.jpg"
-            },
-            {
-              "src": "assets/v5/mood/m09.jpg"
-            },
-            {
-              "src": "assets/v5/mood/m06.jpg"
-            },
-            {
-              "src": "assets/v5/mood/m10.jpg"
-            }
-          ]
-        },
-        {
-          "type": "image-grid",
           "id": "dress-references",
           "body": "Cultural references only, not a tonal moodboard. They show what people wear and how they wear it. Light, grading and expression still follow our photography rules: golden light, contained smiles, very few devices.",
           "columns": 4,
