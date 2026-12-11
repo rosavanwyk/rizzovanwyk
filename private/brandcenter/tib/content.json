@@ -3,7 +3,7 @@
     "brand": "TIB",
     "name": "Digital Brand Book",
     "sidebarTitle": "The\nIslamic\nBrokerage",
-    "updated": "Last updated 10 December 2026",
+    "updated": "Last updated 11 December 2026",
     "topNav": [
       {
         "label": "Brand center",
@@ -1744,6 +1744,15 @@
               "body": "Behind long text, on buttons and on light backgrounds."
             }
           ]
+        },
+        {
+          "type": "media-text",
+          "id": "feed-rhythm",
+          "image": "assets/v5/feed-rhythm.jpg",
+          "aspect": "736/919",
+          "caption": "Feed rhythm · example · Instagram · Profile grid",
+          "heading": "Two light rows, one colour row.",
+          "body": "Rows one and two are light: two pieces on Craft, Snow or white and one photograph in natural light, moving position each row. Row three is the color row: one dark anchor in Deep Green, Deep Dark or Night Plum, flanked by a Mint piece and a warm photograph. One dark piece per nine, never more than one per row. Publish in sets of three, one full row at a time."
         }
       ],
       "tabs": [
@@ -3841,7 +3850,7 @@
       "section": "Brand applications",
       "navLabel": "Brand applications",
       "title": "Brand applications",
-      "lead": "Finished pieces that show the system at work: social, presentations, product and campaigns. They set the bar every new piece should meet.",
+      "lead": "Sample pieces that show the system at work: campaigns, product, digital and print. Use them as a reference for every new piece.",
       "hero": {
         "type": "image",
         "src": "assets/apps/v2/hero.jpg",
@@ -3849,244 +3858,71 @@
       },
       "blocks": [
         {
-          "type": "text",
-          "id": "social-media",
-          "heading": "Social media",
-          "body": "How TIB shows up on Instagram and LinkedIn: the kinds of post we make, how they sit together in the grid, and how each one is built."
-        },
-        {
-          "type": "media-text",
-          "id": "feed-rhythm",
-          "image": "assets/v5/feed-rhythm.jpg",
-          "aspect": "736/919",
-          "caption": "Feed rhythm · example · Instagram · Profile grid",
-          "heading": "Two light rows, one colour row.",
-          "body": "Rows one and two are light: two pieces on Craft, Snow or white and one photograph in natural light, moving position each row. Row three is the color row: one dark anchor in Deep Green, Deep Dark or Night Plum, flanked by a Mint piece and a warm photograph. One dark piece per nine, never more than one per row. Publish in sets of three, one full row at a time."
-        },
-        {
           "type": "image-grid",
-          "id": "social-posts",
-          "columns": 3,
-          "aspect": "4 / 5",
-          "items": [
-            {
-              "src": "assets/apps/v2/s-carousel.jpg",
-              "caption": "How do I start investing in the UAE? · Instagram · Carousel cover"
-            },
-            {
-              "src": "assets/apps/v2/s-single.jpg",
-              "caption": "4.25% · Instagram · Single post"
-            },
-            {
-              "src": "assets/apps/v2/s-term.jpg",
-              "caption": "Sukuk · Word of the week · Instagram · Term explainer"
-            }
-          ]
-        },
-        {
-          "type": "image-grid",
-          "id": "social-posts-2",
-          "columns": 4,
-          "aspect": "4 / 5",
-          "items": [
-            {
-              "src": "assets/apps/v2/s-number.jpg",
-              "caption": "AED 125% · Instagram · Big number"
-            },
-            {
-              "src": "assets/apps/v2/s-photo.jpg",
-              "caption": "Photo-led post · Instagram · Photography"
-            },
-            {
-              "src": "assets/apps/v2/s-reflection.jpg",
-              "caption": "Chapter 02 · Instagram · Reflection"
-            },
-            {
-              "src": "assets/apps/v2/s-pattern.jpg",
-              "caption": "Pattern post · Instagram · Brand moment"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "id": "stories",
-          "heading": "Stories",
-          "body": "Vertical stories built on the same type, colour and chart system as the feed."
-        },
-        {
-          "type": "image-grid",
-          "id": "story-set",
-          "columns": 4,
-          "aspect": "352 / 762",
-          "items": [
-            {
-              "src": "assets/apps/v2/st-1-tib.jpg",
-              "caption": "The Islamic Brokerage · Instagram · Story"
-            },
-            {
-              "src": "assets/apps/v2/st-2.jpg",
-              "caption": "Gold beat every major index · Instagram · Story"
-            },
-            {
-              "src": "assets/apps/v2/st-3.jpg",
-              "caption": "Trade. Invest. Build. · light · Instagram · Story"
-            },
-            {
-              "src": "assets/apps/v2/st-4.jpg",
-              "caption": "Gold beat every major index · photo · Instagram · Story"
-            },
-            {
-              "src": "assets/apps/v2/st-5.jpg",
-              "caption": "Gold beat every major index · light · Instagram · Story"
-            },
-            {
-              "src": "assets/apps/v2/st-6.jpg",
-              "caption": "Tagline + photo · Instagram · Story"
-            },
-            {
-              "src": "assets/apps/v2/st-7.jpg",
-              "caption": "Start with one ETF · Instagram · Story"
-            },
-            {
-              "src": "assets/apps/v2/st-8.jpg",
-              "caption": "Story on device · Mockup"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "id": "presentations",
-          "heading": "Presentations",
-          "body": "Covers and key slides from TIB decks."
-        },
-        {
-          "type": "image-grid",
-          "id": "decks",
-          "columns": 3,
+          "id": "samples",
+          "columns": 2,
           "aspect": "16 / 9",
           "items": [
             {
-              "src": "assets/apps/v2/p-cover.jpg",
-              "caption": "Presentation cover · Keynote · 16:9"
+              "placeholder": "Roadside billboard, Arabic and English together.",
+              "placeholderTitle": "Rosa to add image 1 here",
+              "white": true
             },
             {
-              "src": "assets/apps/v2/p-title.jpg",
-              "caption": "Title slide · Keynote · 16:9"
+              "placeholder": "Two faces wrapping a building corner at dusk.",
+              "placeholderTitle": "Rosa to add image 2 here",
+              "white": true
             },
             {
-              "src": "assets/apps/v2/p-editorial.jpg",
-              "caption": "Key slide · editorial · Keynote · 16:9"
+              "placeholder": "Portrait poster in a wall lightbox, photo-led.",
+              "placeholderTitle": "Rosa to add image 3 here",
+              "white": true
+            },
+            {
+              "placeholder": "Arrivals or departures, light artwork.",
+              "placeholderTitle": "Rosa to add image 4 here",
+              "white": true
+            },
+            {
+              "placeholder": "The TIB app in hand, light UI.",
+              "placeholderTitle": "Rosa to add image 5 here",
+              "white": true
+            },
+            {
+              "placeholder": "Close crop, TIB icon in focus.",
+              "placeholderTitle": "Rosa to add image 6 here",
+              "white": true
+            },
+            {
+              "placeholder": "Homepage hero, light.",
+              "placeholderTitle": "Rosa to add image 7 here",
+              "white": true
+            },
+            {
+              "placeholder": "A light post in a real feed.",
+              "placeholderTitle": "Rosa to add image 8 here",
+              "white": true
+            },
+            {
+              "placeholder": "A light post in a real feed.",
+              "placeholderTitle": "Rosa to add image 9 here",
+              "white": true
+            },
+            {
+              "placeholder": "Welcome or first-deposit email with “Add funds”.",
+              "placeholderTitle": "Rosa to add image 10 here",
+              "white": true
+            },
+            {
+              "placeholder": "Mall screen or story in hand.",
+              "placeholderTitle": "Rosa to add image 11 here",
+              "white": true
+            },
+            {
+              "placeholder": "Business card, letterhead and email signature.",
+              "placeholderTitle": "Rosa to add image 12 here",
+              "white": true
             }
-          ]
-        },
-        {
-          "type": "text",
-          "id": "campaigns",
-          "heading": "Campaigns",
-          "body": "Digital banners and launch posters."
-        },
-        {
-          "type": "figure",
-          "id": "banner-dark",
-          "src": "assets/apps/v2/ban-dark.jpg",
-          "aspect": "1504 / 400",
-          "caption": "Icon outline · dark · Digital banner · Web",
-          "alt": "TIB web banner on Deep Green"
-        },
-        {
-          "type": "figure",
-          "id": "banner-light",
-          "src": "assets/apps/v2/ban-light-tib.jpg",
-          "aspect": "1504 / 400",
-          "caption": "Icon outline · light · Digital banner · Web",
-          "alt": "TIB web banner on Craft"
-        },
-        {
-          "type": "image-grid",
-          "id": "posters",
-          "columns": 4,
-          "aspect": "352 / 445",
-          "items": [
-            {
-              "src": "assets/apps/v2/po-1-tib.jpg",
-              "caption": "The Islamic Brokerage · Poster"
-            },
-            {
-              "src": "assets/apps/v2/po-2.jpg",
-              "caption": "Trade. Invest. Build. · symbol · Poster"
-            },
-            {
-              "src": "assets/apps/v2/po-3.jpg",
-              "caption": "Trade Halal · Poster"
-            },
-            {
-              "src": "assets/apps/v2/po-4-label.jpg",
-              "caption": "78% · 32% · Poster"
-            }
-          ]
-        },
-        {
-          "type": "image-grid",
-          "id": "large-posters",
-          "columns": 2,
-          "aspect": "736 / 920",
-          "items": [
-            {
-              "src": "assets/apps/v2/po-launch.jpg",
-              "caption": "Trade. Invest. Build. · launch · Poster · Large format"
-            },
-            {
-              "src": "assets/apps/v2/po-rings.jpg",
-              "caption": "Trade. Invest. Build. · rings · Poster · Large format"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "id": "formats",
-          "heading": "Formats",
-          "body": "Standard sizes.",
-          "columns": [
-            "Format",
-            "Size",
-            "Notes"
-          ],
-          "rows": [
-            [
-              "Instagram post",
-              "1080 × 1350 px",
-              "One message, symbol bottom corner"
-            ],
-            [
-              "Instagram story",
-              "1080 × 1920 px",
-              "Keep 250 px clear top and bottom"
-            ],
-            [
-              "LinkedIn banner",
-              "1584 × 396 px",
-              "Lockup left, photo right"
-            ],
-            [
-              "Business card",
-              "85 × 55 mm",
-              "Deep Green or Night Plum front"
-            ],
-            [
-              "Letterhead",
-              "A4",
-              "Lockup top left, 20 mm margins"
-            ],
-            [
-              "Presentation",
-              "1920 × 1080 px",
-              "Cover, divider, content, closing"
-            ],
-            [
-              "Email signature",
-              "600 px wide",
-              "Lockup 24 px high, no images of text"
-            ]
           ]
         }
       ]
