@@ -1756,8 +1756,8 @@
           "image": "assets/v5/feed-rhythm.jpg",
           "aspect": "736/919",
           "caption": "Feed rhythm · example · Instagram · Profile grid",
-          "heading": "Two light rows, one colour row.",
-          "body": "Rows one and two are light: two pieces on Craft, Snow or white and one photograph in natural light, moving position each row. Row three is the color row: one dark anchor in Deep Green, Deep Dark or Night Plum, flanked by a Mint piece and a warm photograph. One dark piece per nine, never more than one per row. Publish in sets of three, one full row at a time."
+          "heading": "Mostly light, with a dark piece to stand out.",
+          "body": "Keep the feed about 70% light. Most posts sit on Sand, Craft, Snow or white, or use photography in warm, natural light. Every so often, add a darker piece in Deep Green, Deep Dark or Night Plum so it stands out. Never put two dark pieces next to each other."
         }
       ],
       "tabs": [
@@ -3852,7 +3852,7 @@
       "section": "Brand applications",
       "navLabel": "Brand applications",
       "title": "Brand applications",
-      "lead": "Sample pieces that show the system at work: campaigns, product, digital and print. Use them as a reference for every new piece.",
+      "lead": "Sample pieces that show the system at work: campaigns, product, digital and print. Use them as a reference when creating new material. Social templates can be found in the [Resources](#resources-downloads) section.",
       "hero": {
         "type": "image",
         "src": "assets/apps/v2/hero.jpg",
@@ -3913,11 +3913,6 @@
             {
               "placeholder": true,
               "placeholderTitle": "RVW to add image – Welcome email",
-              "white": true
-            },
-            {
-              "placeholder": true,
-              "placeholderTitle": "RVW to add image – Ramadan",
               "white": true
             },
             {

@@ -415,7 +415,7 @@ table.gen td{padding:14px 16px 14px 0}
 .mix-list li{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:12px 0;border-top:1px solid var(--line)}
 .mix-list li:last-child{border-bottom:1px solid var(--line)}
 .mix-list b{font-weight:500}
-.mtext{align-items:start}.mtext-copy{min-width:0}.mtext-copy h2{margin-top:-6px;overflow-wrap:break-word}.mtext-copy p{margin-top:24px;max-width:56ch}
+.mtext{align-items:start}.mtext-copy{min-width:0}.mtext-copy h3{overflow-wrap:break-word}.mtext-copy p{margin-top:12px;max-width:56ch}
 @media (max-width:1000px){.mtext>div{grid-column:1/-1!important}.mtext-copy{margin-top:32px}}
 .card.dl{background:#FFFFFF}.card.dl:hover{background:var(--cream)}
 
