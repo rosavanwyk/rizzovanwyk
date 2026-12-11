@@ -420,3 +420,8 @@ table.gen td{padding:14px 16px 14px 0}
 /* White boxes instead of sand: Messaging and Typeface pages */
 #main[data-page="brand/messaging"],#main[data-page="typography/typeface"]{--panel:#FFFFFF;--panel-active:#F2EEE8}
 #main[data-page="brand/messaging"] .statement{background:#FFFFFF}
+
+/* Brand story: rules shown as white boxes, matching Messaging */
+#main[data-page="brand/story"] .content.cols>div:has(>.rule){background:#FFFFFF;padding:32px;min-height:200px}
+#main[data-page="brand/story"] .content.cols{row-gap:24px!important}
+#main[data-page="brand/story"] .rule{border-top:0;padding-top:0}
