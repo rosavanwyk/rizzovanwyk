@@ -304,6 +304,7 @@
     const heroFull = page.hero && page.hero.type === 'image'
       ? `<figure class="hero-full"><img src="${esc(page.hero.src)}" alt="${esc(page.hero.alt || '')}" style="object-position:${page.hero.position || 'center'}"></figure>`
       : (page.hero ? `<div class="hero-full legacy">${hero(page.hero)}</div>` : '');
+    $('#main').dataset.page = page.slug;
     $('#main').innerHTML = `<div class="page page-top"><header class="page-head"><h1>${esc(page.title)}</h1>${tabs || '<div class="tabs"></div>'}</header></div>${heroFull}<div class="page page-body">${lead ? `<div class="grid head-body">${lead}${anchors ? `<ul class="anchors">${anchors}</ul>` : ''}</div>` : ''}
       ${page.blocks.map((b, i) => `<section class="section" ${b.tight ? 'style="margin-top:48px"' : ''} ${i === 0 && !lead ? 'style="margin-top:0"' : (i === 0 && page.firstGap != null ? `style="margin-top:${page.firstGap}px"` : '')} data-block="${b.type}">${(B[b.type] || (() => `<p>Unknown block: ${b.type}</p>`))(b, ctx)}</section>`).join('')}
       </div><nav class="pager">${prev ? `<a class="prev" href="#${H(prev.slug)}"><small>Previous</small><span>←  ${esc(prev.navLabel || prev.title)}</span></a>` : '<span class="prev"></span>'}${next ? `<a class="next" href="#${H(next.slug)}"><small>Next</small><span>${esc(next.navLabel || next.title)}  →</span></a>` : '<span class="next"></span>'}</nav>`;
