@@ -1746,6 +1746,11 @@
           ]
         },
         {
+          "type": "text",
+          "id": "social-feeds",
+          "heading": "How to apply colors to social media feeds"
+        },
+        {
           "type": "media-text",
           "id": "feed-rhythm",
           "image": "assets/v5/feed-rhythm.jpg",
@@ -2354,11 +2359,7 @@
             {
               "src": "assets/v3/lockup--photo-do.jpg",
               "do": true,
-              "caption": "lockup in a quiet, dark area with full clear space",
-              "logo": {
-                "fg": "#D2C5B5",
-                "position": "bottom-left"
-              }
+              "caption": "lockup in a quiet, dark area with full clear space"
             },
             {
               "src": "assets/photo-bangs.jpg",
@@ -2369,7 +2370,8 @@
                 "position": "top-center"
               }
             }
-          ]
+          ],
+          "aspect": "736/460"
         },
         {
           "type": "misuse",
@@ -2415,7 +2417,7 @@
           "type": "resources",
           "id": "resources",
           "heading": "Files",
-          "body": "Master artwork: the TIB lockup and symbol in SVG, PDF and PNG, in Deep Green, Gold and Craft. Download them from Resources → Downloads."
+          "body": "Master artwork: the TIB lockup and symbol in SVG, PDF and PNG, in Deep Green, Gold and Craft. Download them from [Resources → Downloads](#resources-downloads)."
         }
       ],
       "area": "brand"
@@ -2619,7 +2621,7 @@
           "type": "resources",
           "id": "resources",
           "heading": "Files",
-          "body": "Master artwork: the TIB lockup and symbol in SVG, PDF and PNG, in Deep Green, Gold and Craft. Download them from Resources → Downloads."
+          "body": "Master artwork: the TIB lockup and symbol in SVG, PDF and PNG, in Deep Green, Gold and Craft. Download them from [Resources → Downloads](#resources-downloads)."
         }
       ],
       "area": "brand"
@@ -3864,63 +3866,63 @@
           "aspect": "16 / 9",
           "items": [
             {
-              "placeholder": "Roadside billboard, Arabic and English together.",
-              "placeholderTitle": "Rosa to add image 1 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – Billboard",
               "white": true
             },
             {
-              "placeholder": "Two faces wrapping a building corner at dusk.",
-              "placeholderTitle": "Rosa to add image 2 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – Corner billboards",
               "white": true
             },
             {
-              "placeholder": "Portrait poster in a wall lightbox, photo-led.",
-              "placeholderTitle": "Rosa to add image 3 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – Street poster",
               "white": true
             },
             {
-              "placeholder": "Arrivals or departures, light artwork.",
-              "placeholderTitle": "Rosa to add image 4 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – Airport lightbox",
               "white": true
             },
             {
-              "placeholder": "The TIB app in hand, light UI.",
-              "placeholderTitle": "Rosa to add image 5 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – App in hand",
               "white": true
             },
             {
-              "placeholder": "Close crop, TIB icon in focus.",
-              "placeholderTitle": "Rosa to add image 6 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – App icon",
               "white": true
             },
             {
-              "placeholder": "Homepage hero, light.",
-              "placeholderTitle": "Rosa to add image 7 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – Website",
               "white": true
             },
             {
-              "placeholder": "A light post in a real feed.",
-              "placeholderTitle": "Rosa to add image 8 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – Instagram post",
               "white": true
             },
             {
-              "placeholder": "A light post in a real feed.",
-              "placeholderTitle": "Rosa to add image 9 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – LinkedIn post",
               "white": true
             },
             {
-              "placeholder": "Welcome or first-deposit email with “Add funds”.",
-              "placeholderTitle": "Rosa to add image 10 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – Welcome email",
               "white": true
             },
             {
-              "placeholder": "Mall screen or story in hand.",
-              "placeholderTitle": "Rosa to add image 11 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – Ramadan",
               "white": true
             },
             {
-              "placeholder": "Business card, letterhead and email signature.",
-              "placeholderTitle": "Rosa to add image 12 here",
+              "placeholder": true,
+              "placeholderTitle": "RVW to add image – Stationery",
               "white": true
             }
           ]
@@ -3953,6 +3955,12 @@
               "href": "downloads/TIB-icons.zip"
             },
             {
+              "title": "Patterns",
+              "body": "Outline and Solid patterns built from the symbol and our line icons. RVW will add the files here.",
+              "formats": [],
+              "comingSoon": true
+            },
+            {
               "title": "Fonts",
               "body": "Marcellus, Readex Pro and Markazi Text, all under the SIL Open Font License.",
               "formats": [],
@@ -3968,7 +3976,7 @@
             },
             {
               "title": "Photography",
-              "body": "The TIB photography library. Esraa will link it here.",
+              "body": "The TIB Marketing / Design team will add a link to selected images here.",
               "formats": [],
               "comingSoon": true
             }
