@@ -1622,8 +1622,8 @@
             },
             {
               "name": "Quiet neutral",
-              "bg": "#999187",
-              "bgName": "Sand",
+              "bg": "#D2C5B5",
+              "bgName": "Sand 30",
               "fg": "#021208",
               "fgName": "Deep Green",
               "accent": "#170D23",
@@ -1637,37 +1637,37 @@
           "type": "field-cards",
           "id": "colour-rules",
           "heading": "Colour rules",
-          "body": "One field leads, text reads, Gold is earned. Every piece has one background with a clear role, text that reads without effort, and Gold kept for what matters.",
+          "body": "Use one background colour per piece. Choose it by what the piece is about, keep the text easy to read, and save Gold for the details that matter.",
           "items": [
             {
               "name": "Deep Green",
               "hex": "#021208",
-              "title": "The brand, markets and data",
-              "body": "News, figures, charts, product and institutional pieces."
+              "title": "Brand and markets",
+              "body": "News, numbers, charts, product and company pieces."
             },
             {
               "name": "Deep Dark",
               "hex": "#0F0200",
-              "title": "Editorial",
-              "body": "Photography covers, campaigns and the manifesto."
+              "title": "Photography and campaigns",
+              "body": "Photo-led covers, campaigns and the manifesto."
             },
             {
               "name": "Night Plum",
               "hex": "#170D23",
-              "title": "Reflection",
-              "body": "Islamic finance, terms, community questions and section dividers. Never figures, charts or news."
+              "title": "Faith and learning",
+              "body": "Islamic finance explainers, glossary terms, community questions and section dividers. Not for numbers, charts or news."
             },
             {
               "name": "Craft",
               "hex": "#F0EBE3",
-              "title": "Clarity",
-              "body": "The default field. Long reads, investing and savings guides, comparisons and light versions of figures. Snow for product and print."
+              "title": "Everyday default",
+              "body": "Use for most things: long reads, investing and savings guides, comparisons and light versions of charts. In the app and in print, use Snow instead."
             },
             {
               "name": "Sand",
               "hex": "#999187",
-              "title": "Support",
-              "body": "Secondary fields, cards and photo frames. Never the lead."
+              "title": "Supporting colour",
+              "body": "Secondary backgrounds, cards and photo frames. Never the main background."
             }
           ]
         },
