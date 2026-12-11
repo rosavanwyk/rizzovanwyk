@@ -3909,52 +3909,6 @@
         },
         {
           "type": "text",
-          "id": "how-a-post-is-built",
-          "heading": "How a post is built",
-          "body": "The build guides behind the posts above: the kit of parts every post draws on, then how logo, type, colour, data and photography come together into finished feed posts."
-        },
-        {
-          "type": "figure",
-          "id": "guide-kit",
-          "src": "assets/apps/v2/g-kit.jpg",
-          "aspect": "1504 / 963",
-          "caption": "Kit of parts · Social · Build guide",
-          "alt": "Logo, type, colour, data and photography that TIB posts are built from"
-        },
-        {
-          "type": "figure",
-          "id": "guide-single",
-          "src": "assets/apps/v2/g-single.jpg",
-          "aspect": "1504 / 963",
-          "caption": "Single posts and carousel covers · Social · Build guide",
-          "alt": "How single posts and carousel covers are built"
-        },
-        {
-          "type": "figure",
-          "id": "guide-photo",
-          "src": "assets/apps/v2/g-photo.jpg",
-          "aspect": "1504 / 963",
-          "caption": "Photo-led posts · Social · Build guide",
-          "alt": "How photo-led posts are built"
-        },
-        {
-          "type": "image-grid",
-          "id": "guide-more",
-          "columns": 2,
-          "aspect": "736 / 471",
-          "items": [
-            {
-              "src": "assets/apps/v2/g-formats.jpg",
-              "caption": "Formats together · Social · Build guide"
-            },
-            {
-              "src": "assets/apps/v2/g-profile.jpg",
-              "caption": "On the profile grid · Instagram · Profile"
-            }
-          ]
-        },
-        {
-          "type": "text",
           "id": "stories",
           "heading": "Stories",
           "body": "Vertical stories built on the same type, colour and chart system as the feed."
