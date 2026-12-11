@@ -3861,33 +3861,71 @@
       "blocks": [
         {
           "type": "image-grid",
+          "id": "samples-ooh",
+          "layout": "row",
+          "items": [
+            {
+              "src": "assets/apps/v3/billboard.jpg",
+              "aspect": "2200 / 1464",
+              "alt": "Bilingual Trade. Invest. Build. billboard on a concrete wall"
+            },
+            {
+              "src": "assets/apps/v3/corner.jpg",
+              "aspect": "2200 / 1540",
+              "alt": "Corner billboards with the symbol and Start with one ETF"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "samples-mixed",
+          "layout": "row",
+          "tight": true,
+          "items": [
+            {
+              "src": "assets/apps/v3/phone.jpg",
+              "aspect": "1128 / 1984",
+              "alt": "TIB on a phone in hand"
+            },
+            {
+              "src": "assets/apps/v3/poster.jpg",
+              "aspect": "1881 / 1888",
+              "alt": "How do I start investing in the UAE? poster in a lift"
+            },
+            {
+              "src": "assets/apps/v3/box-tib.jpg",
+              "aspect": "2200 / 1540",
+              "alt": "TIB brand box in Deep Green"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "id": "samples-boxes",
+          "layout": "row",
+          "tight": true,
+          "items": [
+            {
+              "src": "assets/apps/v3/box-fair.jpg",
+              "aspect": "2200 / 1540",
+              "alt": "Brand box with photography and cover"
+            },
+            {
+              "src": "assets/apps/v3/box-pattern.jpg",
+              "aspect": "2200 / 1540",
+              "alt": "Brand box with pattern cover"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
           "id": "samples",
           "columns": 2,
           "aspect": "16 / 9",
           "items": [
             {
               "placeholder": true,
-              "placeholderTitle": "RVW to add image – Billboard",
-              "white": true
-            },
-            {
-              "placeholder": true,
-              "placeholderTitle": "RVW to add image – Corner billboards",
-              "white": true
-            },
-            {
-              "placeholder": true,
-              "placeholderTitle": "RVW to add image – Street poster",
-              "white": true
-            },
-            {
-              "placeholder": true,
               "placeholderTitle": "RVW to add image – Airport lightbox",
-              "white": true
-            },
-            {
-              "placeholder": true,
-              "placeholderTitle": "RVW to add image – App in hand",
               "white": true
             },
             {
@@ -3913,11 +3951,6 @@
             {
               "placeholder": true,
               "placeholderTitle": "RVW to add image – Welcome email",
-              "white": true
-            },
-            {
-              "placeholder": true,
-              "placeholderTitle": "RVW to add image – Stationery",
               "white": true
             }
           ]
