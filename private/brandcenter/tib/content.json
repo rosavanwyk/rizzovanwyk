@@ -1634,44 +1634,6 @@
           ]
         },
         {
-          "type": "field-cards",
-          "id": "colour-rules",
-          "heading": "Colour rules",
-          "body": "Use one background colour per piece. Choose it by what the piece is about, keep the text easy to read, and save Gold for the details that matter.",
-          "items": [
-            {
-              "name": "Deep Green",
-              "hex": "#021208",
-              "title": "Brand and markets",
-              "body": "News, numbers, charts, product and company pieces."
-            },
-            {
-              "name": "Deep Dark",
-              "hex": "#0F0200",
-              "title": "Photography and campaigns",
-              "body": "Photo-led covers, campaigns and the manifesto."
-            },
-            {
-              "name": "Night Plum",
-              "hex": "#170D23",
-              "title": "Faith and learning",
-              "body": "Islamic finance explainers, glossary terms, community questions and section dividers. Not for numbers, charts or news."
-            },
-            {
-              "name": "Craft",
-              "hex": "#F0EBE3",
-              "title": "Everyday default",
-              "body": "Use for most things: long reads, investing and savings guides, comparisons and light versions of charts. In the app and in print, use Snow instead."
-            },
-            {
-              "name": "Sand",
-              "hex": "#999187",
-              "title": "Supporting colour",
-              "body": "Secondary backgrounds, cards and photo frames. Never the main background."
-            }
-          ]
-        },
-        {
           "type": "principles",
           "id": "working-with-color",
           "heading": "Working with color",
